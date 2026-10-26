@@ -295,7 +295,7 @@ vascular plants;Brassicaceae;arab bell;Arabis bellidifolia s.str.;-;-;-;-;-;-;;;
 vascular plants;Brassicaceae;arab caer;Arabis caerulea;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Blaue Gänsekresse;Arabis caerulea;THL
 vascular plants;Brassicaceae;arab cili;Arabis ciliata;9;2;4;5;9;3;;;sensu Fischer et al. 2008;;Schirm-Gänsekresse;Arabis ciliata;SES
 vascular plants;Brassicaceae;arab hall;Arabidopsis halleri;8;4;4;6;3;x;Karrer;;sensu Fischer et al. 2008;;Kriech-Schaumkresse;Arabidopsis halleri subsp. halleri;MOL
-vascular plants;Brassicaceae;arab hirs;Arabis hirsuta s.str.;7;5;3;4;8;x;;;sensu Fischer et al. 2008;;Bauern-Tabak;Arabis hirsuta;FES+GER
+vascular plants;Brassicaceae;arab hirs;Arabis hirsuta s.str.;7;5;3;4;8;x;;;sensu Fischer et al. 2008;;Rauhaar-Gänsekresse;Arabis hirsuta;FES+GER
 vascular plants;Brassicaceae;arab hirs aggr;Arabis hirsuta agg.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
 vascular plants;Brassicaceae;arab nemo;Arabis nemorensis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Auen-Gänsekresse;;
 vascular plants;Brassicaceae;arab petr;Arabidopsis petraea;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Felsen-Schaumkresse;Arabidopsis petraea;ASP
@@ -1506,7 +1506,7 @@ vascular plants;Poaceae;fest rubr;Festuca rubra;x;x;x;x;x;x;Karrer2024;;sensu Fi
 vascular plants;Poaceae;fest rubr aggr;Festuca rubra agg.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Rot-Schwingel Artengruppe;;
 vascular plants;Poaceae;fest rubr junc;Festuca rubra ssp. juncea;8;6;4;6;7;5;Karrer;as Festuca rubra ssp. litoralis;sensu Fischer et al. 2008;;Binsenartiger Ausläufer-Rot-Schwingel;Festuca rubra subsp. juncea;TRI
 vascular plants;Poaceae;fest rubr rubr;Festuca rubra ssp. rubra;x;x;5;6;6;x;;;sensu Fischer et al. 2008;;Eigentlicher Ausläufer-Rot-Schwingel;Festuca rubra subsp. rubra;MOL
-vascular plants;Poaceae;fest rubr slat;Festuca rubra s.lat.;x;x;5;6;6;x;;;sensu Fischer et al. 2008;;;;
+vascular plants;Poaceae;fest rubr slat;Festuca rubra s.lat.;x;x;5;6;6;x;;;sensu Fischer et al. 2008;;Rot-Schwingel;;
 vascular plants;Poaceae;fest rupi cola;Festuca rupicola;9;7;7;3;8;2;Karrer;;sensu Fischer et al. 2008;;Furchen-Schwingel;Festuca rupicola;FES+GER
 vascular plants;Poaceae;fest rupi rina;Festuca rupicaprina;8;1;4;5;8;2;Karrer;;sensu Fischer et al. 2008;;Gämsen-Schwingel;Festuca rupicaprina;THL
 vascular plants;Poaceae;fest spec ies;Festuca sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;Schwingel-Art;;
