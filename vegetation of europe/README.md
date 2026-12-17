@@ -68,7 +68,13 @@ Occurrence of 1115 alliances of vascular plant vegetation (EVC1) in 82 European 
 
 Alliances occurring in Austria (territorial units *Austria Alps* and *Austria Continental*) with class, order, German name and verbal diagnosis. Status is `verified` if at least one unit is `1`, otherwise `uncertain`.
 
-Database join of `evc1 alliances preislerova2022.xlsx` with `evc1 alliances.csv` and `evc1 alliances bergmeier2020.csv` by EVC code is documented in `MergeEVC1AlliancesAustria.R`. *Sphagno baltici-Trichophorion cespitosi* (OXY-02C) occurs in Austria but is missing in `evc1 alliances.csv`.
+Database join of `evc1 alliances preislerova2022.xlsx` with `List_of_European_vegetation_units_version_4.xlsx` and `evc1 alliances bergmeier2020.csv` by EVC code is documented in `MergeEVC1AlliancesAustria.R`. Names, authors, classes, orders and verbal diagnoses follow EuroVegChecklist version 4. The distribution data match version 3; the changes in version 4 (new Caucasian units, renamed Mediterranean units) do not affect alliances occurring in Austria. *Sphagno baltici-Trichophorion cespitosi* (OXY-02C) occurs in Austria but is missing in `evc1 alliances.csv`.
+
++ `List_of_European_vegetation_units_version_4.xlsx`
+
+EuroVegChecklist version 4 (2025-06-12), list of classes, orders and alliances according to Mucina et al. (2016) with updates approved by the European Vegetation Classification Committee. Codes as `AA01A (PAP-01A)`, names and authors of the original checklist and of version 4, verbal diagnoses.
+
+[Original source](https://floraveg.eu/download/)
 
 *References*
 
