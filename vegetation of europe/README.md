@@ -50,6 +50,26 @@ Vegetation of Europe Classes and Alliances
 
 [Original source](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Favsc.12257&file=avsc12257-sup-0007-AppendixS6-ESL1.csv)
 
-+ `evc alliances.csv`
++ `evc1 alliances.csv`
 
 [Original source](https://www.synbiosys.alterra.nl/evc/Docs/EuropeanVegetationClassification.csv)
+
++ `evc1 alliances bergmeier2020.csv`
+
+Same as `evc1 alliances.csv`, with German names of alliances (column `GermanName`) after Bergmeier 2020, Beilage S1.
+
++ `evc1 alliances preislerova2022.xlsx`
+
+Occurrence of 1115 alliances of vascular plant vegetation (EVC1) in 82 European territorial units (`1` verified, `U` uncertain, empty absent). Data version 2 (2024-06-12), matching EuroVegChecklist version 3 ([FloraVeg.EU](https://floraveg.eu/download/)). Renamed from `Distribution-maps-of-vegetation-alliances-in-Europe_ver-2_2024-06-12_database.xlsx`.
+
+[Original source](https://zenodo.org/records/11580949)
+
++ `evc1 alliances austria.csv`
+
+Alliances occurring in Austria (territorial units *Austria Alps* and *Austria Continental*) with class, order, German name and verbal diagnosis. Status is `verified` if at least one unit is `1`, otherwise `uncertain`.
+
+Database join of `evc1 alliances preislerova2022.xlsx` with `evc1 alliances.csv` and `evc1 alliances bergmeier2020.csv` by EVC code is documented in `MergeEVC1AlliancesAustria.R`. *Sphagno baltici-Trichophorion cespitosi* (OXY-02C) occurs in Austria but is missing in `evc1 alliances.csv`.
+
+*References*
+
+Preislerová Z., Jiménez-Alfaro B., Mucina L. et al. 2022. Distribution maps of vegetation alliances in Europe. Applied Vegetation Science 25: e12642. https://doi.org/10.1111/avsc.12642
