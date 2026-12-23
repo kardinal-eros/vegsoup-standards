@@ -69,6 +69,7 @@ Note, we do not code the type of subspecific rank here (in the previous example,
 In order to prevent overlaps for some taxa (e.g. *Galeopsis speciosa* and *Galeopsis* sp.), we use `spec ies` instead of `spec` for taxa that are determined only at the level of genus.
 In some rare cases, the genus has to be extended by another four letters (in this case, the last four letters of the genus) to make it unique.
 Consider the following two species as an example. *Euphorbia* sp. `euph rbia spec ies` versus *Euphrasia* sp. `euph asia spec ies`.
+Abbreviations are pure ASCII. Hybrids are therefore coded without `×` and like any other taxon (*Aconitum* × *cammarum* equals `acon camm`), and letters such as `ë` are replaced (*Aëthionema saxatile* equals `aeth saxa`).
 
 <!---
 The codes used in column `law.sbg` (protection by law of the state of Salzburg) are as follows.
