@@ -1126,7 +1126,7 @@ vascular plants;Solanaceae;datu stra;Datura stramonium;-;-;-;-;-;-;;;sensu Fisch
 vascular plants;Solanaceae;datu wrig;Datura wrightii;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Wright-Stechapfel;;
 vascular plants;Apiaceae;dauc caro caro;Daucus carota ssp. carota;8;6;5;4;x;4;Karrer;;sensu Fischer et al. 2008;;(Wilde) Möhre;Daucus carota subsp. carota;ART+MOL
 vascular plants;Apiaceae;dauc laci;Daucosma laciniata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schlitzblättriger Möhrenduft;;
-vascular plants;Poaceae;deant decu deci;Danthonia decumbens ssp. decipiens;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Danthonia decumbens subsp. decipiens;FES
+vascular plants;Poaceae;dant decu deci;Danthonia decumbens ssp. decipiens;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Danthonia decumbens subsp. decipiens;FES
 vascular plants;Ranunculaceae;delp cult;Delphinium × cultorum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Garten-Rittersporn;;
 vascular plants;Ranunculaceae;delp elat aust;Delphinium elatum ssp. austriacum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
 vascular plants;Ranunculaceae;delp elat slat;Delphinium elatum s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
@@ -3892,6 +3892,7 @@ vascular plants;Leguminosae;trif rube;Trifolium rubens;-;-;-;-;-;-;;;sensu Fisch
 vascular plants;Leguminosae;trif spec ies;Trifolium sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Leguminosae;trif spad;Trifolium spadiceum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Moor-Klee;Trifolium spadiceum;FAG+MOL
 vascular plants;Leguminosae;trif suav;Trifolium suaveolens;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Hohlstängliger Klee;Trifolium resupinatum;MOL
+vascular plants;Leguminosae;trif thal;Trifolium thalii;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Alm-Klee;Trifolium thalii;SES
 vascular plants;Leguminosae;trig caer;Trigonella caerulea;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Echter Schabzigerklee;Trigonella caerulea;CHE
 vascular plants;Juncaginaceae;trig palu;Triglochin palustre;8;x;x;9;x;1;;;sensu Fischer et al. 2008;;Sumpf-Dreizack;Triglochin palustris;SCH
 vascular plants;Leguminosae;trig proc;Trigonella procumbens;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Wilder Schabzigerklee;;
