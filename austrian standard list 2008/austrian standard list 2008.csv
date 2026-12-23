@@ -379,7 +379,7 @@ vascular plants;Aspleniaceae;aspl tric tric;Asplenium trichomanes ssp. trichoman
 vascular plants;Aspleniaceae;aspl viri;Asplenium viride;5;4;3;6;8;x;Karrer;;sensu Fischer et al. 2008;;Grüner Streifenfarn;Asplenium viride;ASP
 vascular plants;Aspleniaceae;aspl ×alt;Asplenium × alternifolium nsubsp. alternifolium (= A. septentrionale ssp. septentrionale × A. trichomanes ssp. trichomanes);-;-;-;-;-;-;;;Wulfen;;;;
 vascular plants;Aspleniaceae;aspl ×heu;Asplenium × alternifolium nsubsp. heufleri (= A. septentrionale ssp. septentrionale × A. trichomanes ssp. quadrivalens);-;-;-;-;-;-;;;Reichard;;;;
-vascular plants;Aspleniaceae;aspl ×adu;Asplenium × adulteriniforme (=A. trichomanes ssp. inexpectans × A. viride) ;-;-;-;-;-;-;;;Lovis; Melzer & Reichst.;;;
+vascular plants;Aspleniaceae;aspl ×adu;Asplenium × adulteriniforme (=A. trichomanes ssp. inexpectans × A. viride) ;-;-;-;-;-;-;;;Lovis, Melzer & Reichst.;;;;
 vascular plants;Aspleniaceae;aspl ×pro;Asplenium × protoadulterinum (=A. trichomanes ssp. trichomanes × A. viride);-;-;-;-;-;-;;;Lovis & Reichst.;;;;
 vascular plants;Aspleniaceae;aspl ×bav;Asplenium × bavaricum (=A. trichomanes ssp. quadrivalens × A. viride);-;-;-;-;-;-;;;D.E. Meyer;;;;
 vascular plants;Aspleniaceae;aspl ×pos;Asplenium × poscharskyanum (=A. adulterinum × A. viride);5;4;4;5;6;1;Karrer;as Asplenium adiantum-nigrum;(Hofm.) Preissmann;;;;
@@ -1215,7 +1215,7 @@ vascular plants;Brassicaceae;drab sili;Draba siliquosa;-;-;-;-;-;-;;;sensu Fisch
 vascular plants;Brassicaceae;drab spec ies;Draba sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Brassicaceae;drab stel;Draba stellata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Sternhaar-Felsenblümchen;Draba stellata;ASP
 vascular plants;Brassicaceae;drab tome;Draba tomentosa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Filz-Felsenblümchen;Draba tomentosa subsp. tomentosa;ASP
-vascular plants;Brassicaceae;drab vern aggr;Draba verna agg.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;incl. D. verna; D. berhaavii (=E. spathulata) & D. praecox;;
+vascular plants;Brassicaceae;drab vern aggr;Draba verna agg.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;incl. D. verna, D. berhaavii (=E. spathulata) & D. praecox;;;
 vascular plants;Brassicaceae;drab vern;Draba verna s.str.;8;6;3;x;x;2;Karrer;;sensu Fischer et al. 2008;;Schmalfrüchtiges Hungerblümchen;Draba verna;SED
 vascular plants;Brassicaceae;drab ×stu;Draba × sturii;-;-;-;-;-;-;;;Strobl;;;;
 vascular plants;Droseraceae;dros angl;Drosera anglica;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Langblättriger Sonnentau;Drosera anglica;SCH
@@ -3907,7 +3907,7 @@ vascular plants;Poaceae;trit aest aest;Triticum aestivum ssp. aestivum;-;-;-;-;-
 vascular plants;Poaceae;trit dico;Triticum dicoccon;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Emmer;add-hoc;PAR
 vascular plants;Poaceae;trit duru;Triticum durum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Hart-Weizen;add-hoc;PAR
 vascular plants;Poaceae;trit mono;Triticum monococcum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Einkorn;Triticum monococcum;CHE
-vascular plants;Poaceae;trit rimp;Triticosecale rimpaui;-;-;-;-;-;-;;;C. Yen & J.L. Yang;× Triticosecale rimpaui; ×Triticosecale;add-hoc;CHE
+vascular plants;Poaceae;trit rimp;Triticosecale rimpaui;-;-;-;-;-;-;;;C. Yen & J.L. Yang;× Triticosecale rimpaui, ×Triticosecale;Triticale;add-hoc;CHE
 vascular plants;Poaceae;trit cale;×Triticosecale;-;-;-;-;-;-;;;;;Triticale;add-hoc;CHE
 vascular plants;Poaceae;trit spel;Triticum spelta;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Dinkel;add-hoc;CHE
 vascular plants;Poaceae;trit turg;Triticum turgidum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kamut;add-hoc;CHE
@@ -4194,9 +4194,9 @@ lichen;;chae tric;Chaenotheca trichialis;-;-;-;-;-;-;;;(Ach.) Th. Fr.;;;;
 lichen;;chry cand;Chrysothrix candelaris;-;-;-;-;-;-;;;(L.) Laundon;;;;
 lichen;;chry chlo;Chrysothrix chlorina;-;-;-;-;-;-;;;(Ach.) Laundon;;;;
 lichen;;clad amau;Cladonia amaurocraea;-;-;-;-;-;-;;;(Flörke) Schaer.;;;Cladonia amaurocraea;TRI
-lichen;;clad arbu miti;Cladonia arbuscula ssp. mitis;-;-;-;-;-;-;;;(Wallr.) Flot. em. Ruoss; (Sandst.) Ruoss;;Cladonia arbuscula;COR+PIC+ULI
+lichen;;clad arbu miti;Cladonia arbuscula ssp. mitis;-;-;-;-;-;-;;;(Wallr.) Flot. em. Ruoss, (Sandst.) Ruoss;;;Cladonia arbuscula;COR+PIC+ULI
 lichen;;clad arbu slat;Cladonia arbuscula s.lat.;-;-;-;-;-;-;;;(Wallr.) Flot. em. Ruoss;;;Cladonia arbuscula;COR+PIC+ULI
-lichen;;clad arbu squa;Cladonia arbuscula ssp. squarrosa;-;-;-;-;-;-;;;(Wallr.) Flot. em. Ruoss; (Wallr.) Ruoss;;Cladonia silvatica auct.;COR+PIC+ULI
+lichen;;clad arbu squa;Cladonia arbuscula ssp. squarrosa;-;-;-;-;-;-;;;(Wallr.) Flot. em. Ruoss, (Wallr.) Ruoss;Cladonia silvatica auct.;;Cladonia arbuscula;COR+PIC+ULI
 lichen;;clad bell;Cladonia bellidiflora;-;-;-;-;-;-;;;(Ach.) Schaer.;;;Cladonia bellidiflora;LOI+TRI
 lichen;;clad caes;Cladonia caespiticia;-;-;-;-;-;-;;;(Pers.) Flörke;;;;
 lichen;;clad ceno;Cladonia cenotea;-;-;-;-;-;-;;;(Ach.) Schaerer;;;;
@@ -4403,7 +4403,7 @@ lichen;;plat glau;Platismatia glauca;-;-;-;-;-;-;;;(L.) Culb. & Culb.;;;;
 lichen;;prot terr;Protoblastenia terricola;-;-;-;-;-;-;;;(Anzi) Lynge;;;;
 lichen;;pseu furf slat;Pseudevernia furfuracea s.lat.;-;-;-;-;-;-;;;(L.) Zopf;;;;
 lichen;;pseu furf furf;Pseudevernia furfuracea var. furfuracea;-;-;-;-;-;-;;;(L.) Zopf;;;;
-lichen;;psev furf cera;Pseudevernia furfuracea var. ceratea;-;-;-;-;-;-;;;(L.) Zopf; (Ach.) D. Hawksw.;;;
+lichen;;psev furf cera;Pseudevernia furfuracea var. ceratea;-;-;-;-;-;-;;;(L.) Zopf, (Ach.) D. Hawksw.;;;;
 lichen;;psor deci;Psora decipiens;-;-;-;-;-;-;;;(Hedw.) Hoffm.;;;Psora decipiens;FES+SED+SES
 lichen;;psog stig;Psoroglaena stigonemoides;-;-;-;-;-;-;;;(Orange) Henssen;;;;
 lichen;;punc subr;Punctelia subrudecta;-;-;-;-;-;-;;;(Nyl.) Krog.;;;;
@@ -4519,8 +4519,8 @@ bryophytes;Bryaceae;bryu eleg ferc;Bryum elegans var. ferchelii;-;-;-;-;-;-;;;(F
 bryophytes;Bryaceae;bryu mora;Bryum moravicum;-;-;-;-;-;-;;;Podp.;Bryum flaccidum auct. non Brid.;;;
 bryophytes;Bryaceae;bryu pall;Bryum pallens;-;-;-;-;-;-;;;Sw. ex anon.;;;;
 bryophytes;Bryaceae;bryu pall aggr;Bryum pallens agg.;-;-;-;-;-;-;;;sensu Meier et al. (Checkliste der Schweizer Moose);;;;
-bryophytes;Bryaceae;bryu pseu slat;Bryum pseudotriquetrum s.lat.;-;-;-;-;-;-;;;(Hedw.) P.Gaertn.; E.Mey. & Scherb.;;;
-bryophytes;Bryaceae;bryu pseu pseu;Bryum pseudotriquetrum var. pseudotriquetrum;-;-;-;-;-;-;;;(Hedw.) P.Gaertn.; E.Mey. & Scherb.;;;
+bryophytes;Bryaceae;bryu pseu slat;Bryum pseudotriquetrum s.lat.;-;-;-;-;-;-;;;(Hedw.) P.Gaertn., E.Mey. & Scherb.;;;;
+bryophytes;Bryaceae;bryu pseu pseu;Bryum pseudotriquetrum var. pseudotriquetrum;-;-;-;-;-;-;;;(Hedw.) P.Gaertn., E.Mey. & Scherb.;;;;
 bryophytes;Bryaceae;bryu pseu bimu;Bryum pseudotriquetrum var. bimum;-;-;-;-;-;-;;;(Schreb.) Lilj.;;;;
 bryophytes;Bryaceae;bryu schl slat;Bryum schleicheri s.lat.;-;-;-;-;-;-;;;;;;Bryum schleicheri;MON
 bryophytes;Bryaceae;bryu schl lati;Bryum schleicheri var. latifolium;-;-;-;-;-;-;;;(Schwägr.) Schimp.;;;Bryum schleicheri;MON
@@ -4589,7 +4589,7 @@ bryophytes;Dicranaceae;dicr spec ies;Dicranum sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Dicranaceae;dicr spad;Dicranum spadiceum;-;-;-;-;-;-;;;J.E.Zetterst.;;;Dicranum spadiceum;SES
 bryophytes;Dicranaceae;dicr undu;Dicranum undulatum;9;2;6;6;1;n.a.;Karrer;as Dicranum bergeri;Schrad. ex Brid.;;;Dicranum undulatum;OXY
 bryophytes;Dicranaceae;dicr viri;Dicranum viride;-;-;-;-;-;-;;;;;;Dicranum viride;FAG
-bryophytes;Pottiaceae;didy aspe;Didymodon asperifolius;-;-;-;-;-;-;;;(Mitt.) H.A.Crum; Steere & L.E.Anderson;;Didymodon asperifolius;THL
+bryophytes;Pottiaceae;didy aspe;Didymodon asperifolius;-;-;-;-;-;-;;;(Mitt.) H.A.Crum, Steere & L.E.Anderson;;;Didymodon asperifolius;THL
 bryophytes;Pottiaceae;didy fall;Didymodon fallax;-;-;-;-;-;-;;;(Hedw.) R.H.Zander;;;;
 bryophytes;Pottiaceae;didy giga;Didymodon giganteus;-;-;-;-;-;-;;;(Funck) Jur.;;;;
 bryophytes;Pottiaceae;didy rigi;Didymodon rigidulus;-;-;-;-;-;-;;;Hedw.;;;;
