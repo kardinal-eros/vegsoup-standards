@@ -854,7 +854,7 @@ vascular plants;Caryophyllaceae;cera pedu;Cerastium pedunculatum;-;-;-;-;-;-;;;s
 vascular plants;Caryophyllaceae;cera pumi;Cerastium pumilum s.str.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Niedriges Hornkraut;Cerastium pumilum;SED+TRA
 vascular plants;Caryophyllaceae;cera pumi aggr;Cerastium pumilum agg.;-;-;-;-;-;-;;;sensu Ehrendorfer 1973;;;;
 vascular plants;Caryophyllaceae;cera semi semi;Cerastium semidecandrum ssp. semidecandrum;8;6;3;3;6;x;;;sensu Fischer et al. 2008;;Sand-Hornkraut;Cerastium semidecandrum;COR+SED+TRA+TUB
-vascular plants;Ceratophyllaceae;cera spec ies;Cerastium sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
+vascular plants;Caryophyllaceae;cera spec ies;Cerastium sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Ceratophyllaceae;cera subm subm;Ceratophyllum submersum ssp. submersum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Glattes Hornblatt;Ceratophyllum submersum;POT
 vascular plants;Caryophyllaceae;cera sylv;Cerastium sylvaticum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Wald-Hornkraut;Cerastium sylvaticum;FAG
 vascular plants;Caryophyllaceae;cera teno;Cerastium tenoreanum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Tenore-Hornkraut;Cerastium brachypetalum subsp. tenoreanum;SED+TRA
@@ -1843,7 +1843,7 @@ vascular plants;Compositae;hier neop;Hieracium neoplatyphyllum;-;-;-;-;-;-;;;sen
 vascular plants;Compositae;hier nigr;Hieracium nigrescens;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schwärzliches Habichtskraut;;
 vascular plants;Compositae;hier norr;Hieracium norrliniiforme;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Norrlinähnliches Mausohrhabichtskraut;;
 vascular plants;Compositae;hier obsc;Hieracium obscuratum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Rotstängliges Habichtskraut;;
-vascular plants;Compositae;hier odor;Hierochloë odorata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Duft-Mariengras;;
+vascular plants;Poaceae;hier odor;Hierochloë odorata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Duft-Mariengras;;
 vascular plants;Compositae;hier olig;Hieracium oligodon;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Wenigzähniges Habichtskraut;;
 vascular plants;Compositae;hier oxyo;Hieracium oxyodon;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Spitzzähniges Habichtskraut;;
 vascular plants;Compositae;hier pall;Hieracium pallescens;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Bleichgrünes Habichtskraut;;
@@ -2034,7 +2034,7 @@ vascular plants;Cupressaceae;juni comm slat;Juniperus communis s.lat.;9;x;x;4;x;
 vascular plants;Cupressaceae;juni sabi;Juniperus sabina;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Sebenstrauch;Juniperus sabina;ERI+SAB
 vascular plants;Cupressaceae;juni spec ies;Juniperus sp.;-;-;-;-;-;-;;;;;Wacholder;;
 vascular plants;Cupressaceae;juni tama;Juniperus tamariscifolia;-;-;-;-;-;-;;;K.Koch;;;;
-vascular plants;Cupressaceae;juri cyan;Jurinea cyanoides;-;-;-;-;-;-;;;(L.) Rchb.;;;;
+vascular plants;Compositae;juri cyan;Jurinea cyanoides;-;-;-;-;-;-;;;(L.) Rchb.;;;;
 vascular plants;Compositae;juri moll;Jurinea mollis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Weiche Silberscharte;Jurinea mollis;FES
 vascular plants;Ericaceae;kalm angu;Kalmia angustifolia;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schmalblättrige Lorbeerrose;Kalmia angustifolia;OXY
 vascular plants;Brassicaceae;kern saxa;Kernera saxatilis;9;3;2;3;9;2;Karrer;;sensu Fischer et al. 2008;;Kugelschötchen;Kernera saxatilis subsp. saxatilis;ASP
@@ -2052,7 +2052,7 @@ vascular plants;Caprifoliaceae;knau maxi;Knautia maxima ssp. maxima;5;4;4;6;6;6;
 vascular plants;Caprifoliaceae;knau ress;Knautia ressmannii;-;-;-;-;-;-;;;(Pacher) Briq.;;;Knautia ressmannii;ERI
 vascular plants;Cyperaceae;kobr myos;Kobresia myosuroides;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Nacktried;Kobresia myosuroides;KOB
 vascular plants;Cyperaceae;kobr simp;Kobresia simpliciuscula;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schuppenried;Kobresia simpliciuscula;SCH
-vascular plants;Cyperaceae;koel hirs;Koeleria hirsuta;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Koeleria hirsuta;TRI
+vascular plants;Poaceae;koel hirs;Koeleria hirsuta;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Koeleria hirsuta;TRI
 vascular plants;Poaceae;koel macr;Koeleria macrantha;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Steppen-Schillergras;Koeleria macrantha;FES+SAC
 vascular plants;Poaceae;koel loba;Koeleria lobata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Koeleria lobata;DAP+DRY+FES+RUM
 vascular plants;Poaceae;koel pyra pubi;Koeleria pyramidata var. pubiculmis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Serpentin-Schillergras;;
@@ -2809,7 +2809,7 @@ vascular plants;Polemoniaceae;pole caer;Polemonium caeruleum;-;-;-;-;-;-;;;sensu
 vascular plants;Dryopteridaceae;poly acul;Polystichum aculeatum s.str.;3;6;2;6;6;7;;;sensu Fischer et al. 2008;;Gewöhnlicher Schildfarn;Polystichum aculeatum;FAG
 vascular plants;Polygalaceae;poly alpe alpe;Polygala alpestris ssp. alpestris;8;2;4;4;7;2;;;sensu Fischer et al. 2008;;Alpen-Kreuzblume;Polygala alpestris subsp. alpestris;SES
 vascular plants;Polygalaceae;poly alpe slat;Polygala alpestris s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
-vascular plants;Paeoniaceae;poly amar amar;Polygala amara ssp. amara;8;3;4;4;8;2;;;sensu Fischer et al. 2008;;;Polygala amara subsp. amara;SES
+vascular plants;Polygalaceae;poly amar amar;Polygala amara ssp. amara;8;3;4;4;8;2;;;sensu Fischer et al. 2008;;;Polygala amara subsp. amara;SES
 vascular plants;Polygalaceae;poly amar brac;Polygala amara ssp. brachyptera;8;3;4;4;8;2;;;sensu Fischer et al. 2008;;Kurzflüglige Bittere Kreuzblume;Polygala amara subsp. brachyptera;SES
 vascular plants;Polygalaceae;poly amar ella;Polygala amarella;9;x;4;9;9;1;;;sensu Fischer et al. 2008;;Sumpf-Kreuzblume;Polygala amarella;FES+SCH
 vascular plants;Polygalaceae;poly amar slat;Polygala amara s.lat.;8;3;4;4;8;2;;;sensu Fischer et al. 2008;;;;
@@ -3471,7 +3471,7 @@ vascular plants;Compositae;scor pseu;Scorzoneroides pseudotaraxaci;-;-;-;-;-;-;;
 vascular plants;Compositae;scor purp;Scorzonera purpurea;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Purpurlila Schwarzwurzel;Podospermum purpureum;FES+ONO
 vascular plants;Compositae;scor rose;Scorzonera rosea;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Rosa schwarzwurzel;Podospermum roseum;SES
 vascular plants;Compositae;scor vill;Scorzonera villosa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Zottige Schwarzwurzel;Scorzonera villosa;FES
-vascular plants;Compositae;scro cani;Scrophularia canina;-;-;-;-;-;-;;;L.;;;Scrophularia canina subsp. canina;THL
+vascular plants;Scrophulariaceae;scro cani;Scrophularia canina;-;-;-;-;-;-;;;L.;;;Scrophularia canina subsp. canina;THL
 vascular plants;Scrophulariaceae;scro jura;Scrophularia juratensis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Scrophularia canina subsp. hoppii;THL
 vascular plants;Scrophulariaceae;scro nodo;Scrophularia nodosa;4;5;3;6;6;7;;;sensu Fischer et al. 2008;;Knoten-Braunwurz;Scrophularia nodosa;FAG+POP
 vascular plants;Scrophulariaceae;scro umbr nees;Scrophularia umbrosa ssp. neesii;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gekerbte Flügel-Braunwurz;Scrophularia umbrosa subsp. neesii;PHR
