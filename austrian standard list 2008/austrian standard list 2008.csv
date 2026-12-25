@@ -21,7 +21,7 @@ vascular plants;Compositae;achi mill;Achillea millefolium s.str.;8;x;x;4;x;5;;;s
 vascular plants;Compositae;achi mill aggr;Achillea millefolium agg.;8;x;x;4;x;5;;;sensu Fischer et al. 2008;;Gewöhnliche Schafgarbe Artengruppe;Achillea millefolium subsp. millefolium;ART+BRA+MOL
 vascular plants;Compositae;achi mill sude;Achillea millefolium ssp. sudetica;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Achillea millefolium subsp. sudetica;MOL+MUL
 vascular plants;Compositae;achi macr;Achillea macrophylla;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Achillea macrophylla;VIR
-vascular plants;Compositae;achi mosc;Achillea moschata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Achillea erba-rotta subsp. moschata ;
+vascular plants;Compositae;achi mosc;Achillea moschata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Achillea erba-rotta subsp. moschata;THL
 vascular plants;Compositae;achi nobi slat;Achillea nobilis (s.lat.);-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Achillea nobilis subsp. nobilis;FES
 vascular plants;Compositae;achi oxyl;Achillea oxyloba;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Dolomiten-Schafgarbe;Achillea oxyloba subsp. oxyloba;THL
 vascular plants;Compositae;achi pann;Achillea pannonica;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Pannonische Schafgarbe;Achillea pannonica;FES
@@ -72,7 +72,7 @@ vascular plants;Lamiaceae;agas foen;Agastache foeniculum;-;-;-;-;-;-;;;sensu Fis
 vascular plants;Compositae;ager hous;Ageratum houstonianum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gewöhnlicher Leberbalsam;;
 vascular plants;Rosaceae;agri eupa eupa;Agrimonia eupatoria;7;6;4;4;8;4;Karrer;;sensu Fischer et al. 2008;;Echter Odermennig;Agrimonia eupatoria;GER
 vascular plants;Rosaceae;agri proc;Agrimonia procera;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Duft-Odermennig;Agrimonia procera;GER
-vascular plants;Poaceae;agro agro;Agrostis agrostiflora;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schilf-Straußgras;Agrostis schraderiana ;
+vascular plants;Poaceae;agro agro;Agrostis agrostiflora;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schilf-Straußgras;Agrostis schraderiana;TRI
 vascular plants;Poaceae;agro alpi;Agrostis alpina s.str.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Alpen-Straußgras;Agrostis alpina;SES
 vascular plants;Poaceae;agro cani;Agrostis canina s.str.;9;5;5;9;3;2;Karrer;;sensu Fischer et al. 2008;;Sumpf-Straußgras;Agrostis canina subsp. canina;ALN+SCH
 vascular plants;Poaceae;agro capi;Agrostis capillaris;7;x;3;x;4;4;;;sensu Fischer et al. 2008;;Rotes Straußgras;Agrostis capillaris;GER+MOL+NAR
@@ -254,7 +254,7 @@ vascular plants;Compositae;ante spec ies;Antennaria sp.;-;-;-;-;-;-;;;;;;;
 vascular plants;Poaceae;anth alpi;Anthoxanthum alpinum;8;3;3;x;4;2;Karrer;;sensu Fischer et al. 2008;;Alpen-Ruchgras;Anthoxanthum nipponicum;TRI
 vascular plants;Poaceae;anth aris;Anthoxanthum aristatum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Grannen-Ruchgras;Anthoxanthum aristatum;COR+PAR+TUB
 vascular plants;Compositae;anth arve arve;Anthemis arvensis ssp. arvensis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Acker-Hundskamille;Anthemis arvensis subsp. arvensis;PAR
-vascular plants;Compositae;anth aust;Anthemis austriaca;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Österreichische Hundskamille;Cota austriaca ;
+vascular plants;Compositae;anth aust;Anthemis austriaca;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Österreichische Hundskamille;Cota austriaca;PAR
 vascular plants;Apiaceae;anth cauc;Anthriscus caucalis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Hunds-Kerbel;Anthriscus caucalis;EPI+SIS
 vascular plants;Apiaceae;anth cere cere;Anthriscus cerefolium var. cerefolium;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Garten-Kerbel;Anthriscus cerefolium;EPI
 vascular plants;Apiaceae;anth cere long;Anthriscus cerefolium var. longirostris;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Wilder Echter Kerbel;Anthriscus cerefolium;EPI
@@ -319,11 +319,11 @@ vascular plants;Rosaceae;arem agri agri;Aremonia agrimonoides ssp. agrimonoides;
 vascular plants;Caryophyllaceae;aren bifl;Arenaria biflora;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Zweiblütiges Sandkraut;Arenaria biflora;HER
 vascular plants;Caryophyllaceae;aren cili;Arenaria ciliata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Wimper-Sandkraut;Arenaria ciliata subsp. ciliata;KOB
 vascular plants;Caryophyllaceae;aren gran;Arenaria grandiflora;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Großblütiges Sandkraut;Arenaria grandiflora subsp. grandiflora;ONO
-vascular plants;Caryophyllaceae;yren hute;Arenaria huteri;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Arenaria huteri;ASP
+vascular plants;Caryophyllaceae;aren hute;Arenaria huteri;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Arenaria huteri;ASP
 vascular plants;Caryophyllaceae;aren lept;Arenaria leptoclados;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Zartes Sandkraut;Arenaria leptoclados;FES+SED+TRA
 vascular plants;Caryophyllaceae;aren mars;Arenaria marschlinsii;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Arenaria marschlinsii;COR+TRI
 vascular plants;Caryophyllaceae;aren serp;Arenaria serpyllifolia s.str.;8;x;x;4;7;x;;;sensu Fischer et al. 2008;;Quendel-Sandkraut;Arenaria serpyllifolia;SED+TRA
-vascular plants;Caryophyllaceae;aren sep aggr;Arenaria serpyllifolia agg.;8;x;x;4;7;x;;;sensu Ehrendorfer 1973;;;;
+vascular plants;Caryophyllaceae;aren serp aggr;Arenaria serpyllifolia agg.;8;x;x;4;7;x;;;sensu Ehrendorfer 1973;;;;
 vascular plants;Caryophyllaceae;aren tene;Arenaria tenella;-;-;-;-;-;-;;;Kit.;;;;
 vascular plants;Aristolochiaceae;aris clem;Aristolochia clematitis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Echte Osterluzei;Aristolochia clematitis;EPI+POP
 vascular plants;Plumbaginaceae;arme alpi;Armeria alpina;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Alpen-Grasnelke;Armeria alpina subsp. alpina;TRI
@@ -338,7 +338,7 @@ vascular plants;Compositae;arte annu;Artemisia annua;-;-;-;-;-;-;;;sensu Fischer
 vascular plants;Compositae;arte aust;Artemisia austriaca;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Österreichischer Wermut;Artemisia austriaca;ART+FES
 vascular plants;Compositae;arte camp;Artemisia campestris;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Feld-Wermut;Artemisia campestris subsp. campestris;COR+FES+SED
 vascular plants;Compositae;arte drac;Artemisia dracunculus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Estragon;Artemisia dracunculus;ART
-vascular plants;Compositae;arte eri;Artemisia eriantha;-;-;-;-;-;-;;;Ten.;;;Artemisia umbelliformis subsp. eriantha;ASP+TRI
+vascular plants;Compositae;arte eria;Artemisia eriantha;-;-;-;-;-;-;;;Ten.;;;Artemisia umbelliformis subsp. eriantha;ASP+TRI
 vascular plants;Compositae;arte geni;Artemisia genipi;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Artemisia genipi;THL
 vascular plants;Compositae;arte mute;Artemisia mutellina;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Artemisia umbelliformis subsp. umbelliformis;ASP
 vascular plants;Compositae;arte pont;Artemisia pontica;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Pontischer Wermut;Artemisia pontica;FES
@@ -467,7 +467,7 @@ vascular plants;Betulaceae;betu pend plus pube;Betula pendula/pubescens;-;-;-;-;
 vascular plants;Betulaceae;betu pube slat;Betula pubescens s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
 vascular plants;Betulaceae;betu pube carp;Betula pubescens ssp. carpatica s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gebirgs-Birke;Betula pubescens var. glabrata;FAG+PIC
 vascular plants;Betulaceae;betu pube pube;Betula pubescens ssp. pubescens;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Eigentliche Moor-Birke;Avenula pubescens subsp. pubescens;FES+MOL
-vascular plants;Betulaceae;betu xaur;Betula pendula x pubescens = B. x aurata;-;-;-;-;-;-;;;Borkh.;;;;
+vascular plants;Betulaceae;betu aura;Betula pendula x pubescens = B. x aurata;-;-;-;-;-;-;;;Borkh.;;;;
 vascular plants;Compositae;bide cern;Bidens cernua;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Nickender Zweizahn;Bidens cernua;BID
 vascular plants;Compositae;bide feru;Bidens ferulifolia;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gold-Zweizahn;;
 vascular plants;Compositae;bide fron;Bidens frondosa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schwarzfrüchtiger Zweizahn;Bidens frondosa;BID
@@ -601,6 +601,7 @@ vascular plants;Campanulaceae;camp patu slat;Campanula patula s.lat;8;6;4;5;7;5;
 vascular plants;Campanulaceae;camp patu jaho;Campanula patula ssp. jahorinae;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Jahorina-Wiesen-Glockenblume;Campanula patula subsp. jahorinae;MOL
 vascular plants;Campanulaceae;camp patu patu;Campanula patula ssp. patula;8;6;4;5;7;5;Karrer;;sensu Fischer et al. 2008;;Gewöhnliche Wiesen-Glockenblume;Campanula patula subsp. patula;GER+MOL
 vascular plants;Campanulaceae;camp pers;Campanula persicifolia;5;5;4;4;8;3;Karrer;;sensu Fischer et al. 2008;;Wald-Glockenblume;Campanula persicifolia;GER+PUB
+vascular plants;Campanulaceae;camp pich;Campanula pichleri Vis.;-;-;-;-;-;-;;;Vis.;;;;
 vascular plants;Campanulaceae;camp port;Campanula portenschlagiana;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Dalmatiner Glockenblume;Campanula portenschlagiana;ASP
 vascular plants;Campanulaceae;camp posc;Campanula poscharskyana;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Poscharsky-Glockenblume;Campanula poscharskyana;ASP
 vascular plants;Campanulaceae;camp prae;Campanula praesignis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Campanula praesignis;ASP
@@ -682,7 +683,7 @@ vascular plants;Cyperaceae;care brun viti;Carex brunnescens var. vitilis;-;-;-;-
 vascular plants;Cyperaceae;care buek;Carex buekii;8;6;8;9;7;6;Karrer2024;;sensu Fischer et al. 2008;;Banater Segge;Carex buekii;PHR
 vascular plants;Cyperaceae;care buxb;Carex buxbaumii s.str.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Moor-Segge;Carex buxbaumii;PHR+SCH
 vascular plants;Cyperaceae;care cane cane;Carex canescens ssp. canescens;7;4;x;9;4;2;Karrer;;sensu Fischer et al. 2008;;Grau-Segge;Armeria canescens subsp. canescens;FES
-vascular plants;Cyperaceae;care capi;Carex capillaris;8;1;?;8;8;2;Karrer;;sensu Fischer et al. 2008;;Haarstiel-Segge;Carex capillaris;KOB
+vascular plants;Cyperaceae;care capi;Carex capillaris;8;1;n.a.;8;8;2;Karrer;;sensu Fischer et al. 2008;;Haarstiel-Segge;Carex capillaris;KOB
 vascular plants;Cyperaceae;care capi tata;Carex capitata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
 vascular plants;Cyperaceae;care cary;Carex caryophyllea;8;x;3;4;x;2;;;sensu Fischer et al. 2008;;Frühlings-Segge;Carex caryophyllea;FES+PIL
 vascular plants;Cyperaceae;care cesp;Carex cespitosa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Rasen-Segge;Carex cespitosa;MOL+PHR
@@ -758,7 +759,7 @@ vascular plants;Cyperaceae;care poly;Carex polyphylla;5;6;3;4;6;6;Karrer;as Care
 vascular plants;Cyperaceae;care prae;Carex praecox;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Früh-Segge;Carex praecox;COR+FES
 vascular plants;Cyperaceae;care pseu;Carex pseudocyperus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Große Zypergras-Segge;Carex pseudocyperus;PHR
 vascular plants;Cyperaceae;care puli;Carex pulicaris;8;4;2;9;4;2;Karrer;;sensu Fischer et al. 2008;;Floh-Segge;Carex pulicaris;SCH
-vascular plants;Cyperaceae;care punc;Carex punctata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Punktierte Segge;Carex punctata;
+vascular plants;Cyperaceae;care punc;Carex punctata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Punktierte Segge;Carex punctata var. laevicaulis;LAU+TOL
 vascular plants;Cyperaceae;care rand;Carex randalpina;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Alpenrand-Segge;Carex randalpina;PHR
 vascular plants;Cyperaceae;care remo remo;Carex remota ssp. remota;3;5;3;8;x;x;;;sensu Fischer et al. 2008;;Winkel-Segge;Carex remota;MON+POP
 vascular plants;Cyperaceae;care ripa;Carex riparia;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Ufer-Segge;Carex riparia;PHR
@@ -888,7 +889,7 @@ vascular plants;Characeae;char spec ies;Chara sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;
 vascular plants;Characeae;char vulg;Chara vulgaris;-;-;-;-;-;-;;;L.;;Gewöhnliche Armleuchteralge;;
 vascular plants;Characeae;char glob;Chara globularis;-;-;-;-;-;-;;;Thuill.;;Zerbrechliche Armleuchteralge;;
 vascular plants;Papaveraceae;chel maju;Chelidonium majus;6;6;x;5;x;8;Karrer;;sensu Fischer et al. 2008;;Schöllkraut;Chelidonium majus;CYM+EPI+ROB
-vascular plants;Amaranthaceae;chen albu slat;Chenopodium album s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Weißer Gänsefuß;;SIS
+vascular plants;Amaranthaceae;chen albu slat;Chenopodium album s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Weißer Gänsefuß;Chenopodium album subsp. album;SIS
 vascular plants;Amaranthaceae;chen albu albu;Chenopodium album ssp. album;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Eigentlicher Weißer Gänsefuß;Chenopodium album subsp. album;SIS
 vascular plants;Amaranthaceae;chen albu borb;Chenopodium album ssp. borbasii;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Borbás' Weißer Gänsefuß;Chenopodium album subsp. borbasii;SIS
 vascular plants;Amaranthaceae;chen albu pedu;Chenopodium album ssp. pedunculare;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gestielter Weißer Gänsefuß;Chenopodium album subsp. pedunculare;SIS
@@ -1417,7 +1418,7 @@ vascular plants;Euphorbiaceae;euph dulc inco;Euphorbia dulcis ssp. incompta;-;-;
 vascular plants;Euphorbiaceae;euph esul;Euphorbia esula s.str.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Esels-Wolfsmilch;Euphorbia esula subsp. esula;ART+FES
 vascular plants;Euphorbiaceae;euph exig;Euphorbia exigua;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kleine Wolfsmilch;Euphorbia exigua;PAR+TRA
 vascular plants;Euphorbiaceae;euph falc;Euphorbia falcata s.str.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Bläulichgrüne Sichel-Wolfsmilch;Euphorbia falcata;PAR+TRA
-vascular plants;Euphorbiaceae;euph glar;Euphorbia glareosa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Pannonische Wolfsmilch;Euphorbia nicaeensis;
+vascular plants;Euphorbiaceae;euph glar;Euphorbia glareosa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Pannonische Wolfsmilch;Euphorbia nicaeensis subsp. glareosa;FES
 vascular plants;Euphorbiaceae;euph heli;Euphorbia helioscopia;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Sonnen-Wolfsmilch;Euphorbia helioscopia;PAR
 vascular plants;Euphorbiaceae;euph humi;Euphorbia humifusa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Boden-Wolfsmilch;Euphorbia humifusa;DIG
 vascular plants;Orobanchaceae;euph kern;Euphrasia kerneri;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kerners Augentrost;Euphrasia kerneri;MOL
@@ -1460,7 +1461,7 @@ vascular plants;Polygonaceae;fago tata;Fagopyrum tataricum;-;-;-;-;-;-;;;sensu F
 vascular plants;Fagaceae;fagu sylv;Fagus sylvatica;3;5;2;5;x;x;;;sensu Fischer et al. 2008;;Rot-Buche;Fagus sylvatica subsp. sylvatica;FAG+QUE
 vascular plants;Fagaceae;fagu sylv atro;Fagus sylvatica fo. Atropurpurea;-;-;-;-;-;-;;;(Aiton) C.K. Schneid.;;;;
 vascular plants;Apiaceae;falc vulg;Falcaria vulgaris;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Sicheldolde;Falcaria vulgaris;ART
-vascular plants;Polygonaceae;fall bohe;Fallopia × bohemica;7;6;i;7;6;8;Karrer2024;as Reynoutria x bohemica;sensu Fischer et al. 2008;;Bastard-Flügelknöterich;;
+vascular plants;Polygonaceae;fall bohe;Fallopia × bohemica;7;6;x;7;6;8;Karrer2024;as Reynoutria x bohemica;sensu Fischer et al. 2008;;Bastard-Flügelknöterich;;
 vascular plants;Polygonaceae;fall conv;Fallopia convolvulus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Acker-Flügelknöterich;Fallopia convolvulus;PAR
 vascular plants;Polygonaceae;fall dume;Fallopia dumetorum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Hecken-Flügelknöterich;Fallopia dumetorum;EPI
 vascular plants;Polygonaceae;fall japo;Fallopia japonica;7;5;4;7;6;8;Karrer2024;as Reynoutria japonica;sensu Fischer et al. 2008;;Japanischer Flügelknöterich;Fallopia japonica;EPI
@@ -1495,7 +1496,6 @@ vascular plants;Poaceae;fest ovin aggr;Festuca ovina agg.;-;-;-;-;-;-;;;sensu Eh
 vascular plants;Poaceae;fest pall;Festuca pallens;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Bleicher Schaf-Schwingel;Festuca pallens;FES+SES
 vascular plants;Poaceae;fest pani;Festuca paniculata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Patzkea paniculata subsp. paniculata;NAR+TRI
 vascular plants;Poaceae;fest pict;Festuca picturata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Bunter Violett-Schwingel;Festuca picturata;TRI
-vascular plants;Poaceae;fest prat appe;Festuca appenina;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Appeninen Wiesen-Schwingel;;
 vascular plants;Poaceae;fest prat aggr;Festuca pratensis agg.;-;-;-;-;-;-;;;sensu Ehrendorfer 1973;;;;
 vascular plants;Poaceae;fest prat prat;Festuca pratensis s.str.;8;3;3;6;7;7;;;sensu Fischer et al. 2008;;Eigentlicher Wiesen-Schwingel;Schedonorus pratensis subsp. pratensis;MOL
 vascular plants;Poaceae;fest pseu dura;Festuca pseudodura;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Festuca pseudodura;TRI
@@ -1516,7 +1516,7 @@ vascular plants;Poaceae;fest sten;Festuca stenantha;-;-;-;-;-;-;;;sensu Fischer 
 vascular plants;Poaceae;fest stri slat;Festuca stricta s.lat.;-;-;-;-;-;-;;;sensu Pils 1984;;;;
 vascular plants;Poaceae;fest stri stri;Festuca stricta ssp. stricta;-;-;-;-;-;-;;;sensu Pils 1984;;Steif-Schwingel;Festuca stricta subsp. stricta;FES
 vascular plants;Poaceae;fest stri sulc;Festuca stricta ssp. sulcata;9;7;7;3;8;2;Karrer;;sensu Pils 1984;;Furchen-Schwingel;Festuca rupicola;FES+GER
-vascular plants;Poaceae;fest stri trac;Festuca stricta ssp. trachyphylla;8;6;6;3;x;2;Karrer;;sensu Pils 1984;;Raublättriger Schaf-Schwingel ;Festuca brevipila;COR+FES
+vascular plants;Poaceae;fest stri trac;Festuca stricta ssp. trachyphylla;8;6;6;3;x;2;Karrer;;sensu Pils 1984;;Raublättriger Schaf-Schwingel;Festuca brevipila;COR+FES
 vascular plants;Poaceae;fest supi;Festuca supina;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Festuca ovina subsp. supina;TRI
 vascular plants;Poaceae;fest tric;Festuca trichophylla;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Festuca trichophylla subsp. trichophylla;MOL
 vascular plants;Poaceae;fest vagi;Festuca vaginata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Scheiden-Schaf-Schwingel;Festuca vaginata;COR
@@ -1657,7 +1657,7 @@ vascular plants;Gentianaceae;gent pumi;Gentiana pumila;-;-;-;-;-;-;;;sensu Fisch
 vascular plants;Gentianaceae;gent punc;Gentiana punctata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Tüpfel-Enzian;Gentiana punctata;TRI
 vascular plants;Gentianaceae;gent terg;Gentiana terglouensis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Gentiana terglouensis subsp. terglouensis;SES
 vascular plants;Gentianaceae;gent utri;Gentiana utriculosa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schlauch-Enzian;Gentiana utriculosa;SES
-vascular plants;Gentianaceae;gent iana spec ies;Gentiana sp.;-;-;-;-;-;-;;;;;Enzian;Gentiana sp.;
+vascular plants;Gentianaceae;gent iana spec ies;Gentiana sp.;-;-;-;-;-;-;;;;;Enzian;;
 vascular plants;Gentianaceae;gent amar;Gentianella amarella;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Bitterer Kranzenzian;Gentianella amarella;FES
 vascular plants;Gentianaceae;gent anis;Gentianella anisodonta;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Gentianella anisodonta;SES
 vascular plants;Gentianaceae;gent aspe;Gentianella aspera;8;3;4;4;9;2;Karrer;;sensu Fischer et al. 2008;;Rauer Kranzenzian;Gentianella aspera;SES
@@ -2236,7 +2236,7 @@ vascular plants;Leguminosae;lupi angu;Lupinus angustifolius;-;-;-;-;-;-;;;sensu 
 vascular plants;Leguminosae;lupi poly;Lupinus polyphyllus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Stauden-Lupine;Lupinus polyphyllus;EPI
 vascular plants;Juncaceae;luzu alpi losa;Luzula alpinopilosa s.str.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Braune Hainsimse;Luzula alpinopilosa;HER
 vascular plants;Juncaceae;luzu alpi na;Luzula alpina;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Alpen-Hainsimse;Luzula alpina;TRI
-vascular plants;Juncaceae;luzu camp agg.;Luzula campestris agg.;-;-;-;-;-;-;;;sensu Ehrendorfer 1973;;;;
+vascular plants;Juncaceae;luzu camp aggr;Luzula campestris agg.;-;-;-;-;-;-;;;sensu Ehrendorfer 1973;;;;
 vascular plants;Juncaceae;luzu camp;Luzula campestris s.str.;7;x;3;4;3;3;;;sensu Fischer et al. 2008;;Wiesen-Hainsimse;Luzula campestris;FES+NAR+SAC+ULI
 vascular plants;Juncaceae;luzu divu;Luzula divulgata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Luzula divulgata;FAG
 vascular plants;Juncaceae;luzu fors;Luzula forsteri;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Forster-Hainsimse;Luzula forsteri subsp. forsteri;FAG+PUB+QUE+QUI
@@ -2299,7 +2299,7 @@ vascular plants;Malvaceae;malv vert;Malva verticillata;-;-;-;-;-;-;;;sensu Fisch
 vascular plants;Lamiaceae;marr pere;Marrubium peregrinum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Grauer Andorn;Marrubium peregrinum;ART+FES
 vascular plants;Lamiaceae;marr vulg;Marrubium vulgare;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Echter Andorn;Marrubium vulgare;ART
 vascular plants;Marsileaceae;mars quad;Marsilea quadrifolia;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gewöhnlicher Kleefarn;Marsilea quadrifolia;LIT
-vascular plants;Compositae;matr cham;Matricaria chamomilla;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Echte Kamille;add-hoc;PAR
+vascular plants;Compositae;matr cham;Matricaria chamomilla;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Echte Kamille;Matricaria recutita;PAR+SIS
 vascular plants;Compositae;matr disc;Matricaria discoidea;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Knopf-Kamille;Matricaria discoidea;POL
 vascular plants;Compositae;matr spec ies;Matricaria sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Woodsiaceae;matt stru;Matteuccia struthiopteris;5;6;4;8;7;7;Karrer;;sensu Fischer et al. 2008;;Straußenfarn;Matteuccia struthiopteris;POP
@@ -2311,7 +2311,7 @@ vascular plants;Leguminosae;medi mons;Medicago monspeliaca;-;-;-;-;-;-;;;sensu F
 vascular plants;Leguminosae;medi mini;Medicago minima;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Zwerg-Schneckenklee;Medicago minima;SED+TRA+TUB
 vascular plants;Leguminosae;medi pros;Medicago prostrata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Medicago prostrata;FES
 vascular plants;Leguminosae;medi sati;Medicago sativa s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Echte Luzerne;;
-vascular plants;Leguminosae;medi vari;Medicago falcata × varia;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
+vascular plants;Leguminosae;medi vari;Medicago × varia;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
 vascular plants;Orobanchaceae;mela arve;Melampyrum arvense;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Acker-Wachtelweizen;Melampyrum arvense;FES+PAR
 vascular plants;Orobanchaceae;mela barb;Melampyrum barbatum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Bart-Wachtelweizen;Melampyrum barbatum subsp. barbatum;PAR
 vascular plants;Orobanchaceae;mela cris;Melampyrum cristatum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kamm-Wachtelweizen;Melampyrum cristatum;GER+PUB
@@ -2409,7 +2409,7 @@ vascular plants;Boraginaceae;myos disc;Myosotis discolor;-;-;-;-;-;-;;;sensu Fis
 vascular plants;Boraginaceae;myos laxa;Myosotis laxa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schlaffes Vergissmeinnicht;Myosotis laxa;PHR
 vascular plants;Ranunculaceae;myos mini;Myosurus minimus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gewöhnlicher Mäuseschwanz;Myosurus minimus;ISO
 vascular plants;Boraginaceae;myos nemo;Myosotis nemorosa;7;5;4;8;5;5;;;sensu Fischer et al. 2008;;Hain-Vergissmeinnicht;Myosotis nemorosa;MOL
-vascular plants;Boraginaceae;myos palu aggr;Myosotis palustris agg.;6;x;6;8;6;6;Karrer2024;as Myosotis scorpioides ;sensu Fischer et al. 2008;;Artengruppe Sumpf-Vergissmeinnicht;;
+vascular plants;Boraginaceae;myos palu aggr;Myosotis palustris agg.;6;x;6;8;6;6;Karrer2024;as Myosotis scorpioides;sensu Fischer et al. 2008;;Artengruppe Sumpf-Vergissmeinnicht;;
 vascular plants;Boraginaceae;myos ramo ramo;Myosotis ramosissima ssp. ramosissima;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Hügel-Vergissmeinnicht;Myosotis ramosissima;COR+SED
 vascular plants;Boraginaceae;myos rehs;Myosotis rehsteineri;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Bodensee-Vergissmeinnicht;Myosotis rehsteineri;LIT
 vascular plants;Boraginaceae;myos scor scor;Myosotis scorpioides ssp. scorpioides;6;x;6;8;6;6;Karrer2024;;sensu Fischer et al. 2008;;Sumpf-Vergissmeinnicht ieS;Myosotis scorpioides;ALN+PHR
@@ -2870,8 +2870,8 @@ vascular plants;Potamogetonaceae;pota nata;Potamogeton natans;-;-;-;-;-;-;;;sens
 vascular plants;Potamogetonaceae;pota nite;Potamogeton × nitens;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schimmerndes Laichkraut;;
 vascular plants;Potamogetonaceae;pota nodo;Potamogeton nodosus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Knoten-Laichkraut;Potamogeton nodosus;POT
 vascular plants;Potamogetonaceae;pota obtu;Potamogeton obtusifolius;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Stumpfblättriges Laichkraut;Potamogeton obtusifolius;POT
-vascular plants;Potamogetonaceae;pota pect bala;Potamogeton pectinatus ssp. balatonicus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Plattensee-Kamm-Laichkraut;Potamogeton filiformis;
-vascular plants;Potamogetonaceae;pota pect pect;Potamogeton pectinatus ssp. pectinatus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gewöhnliches Kamm-Laichkraut;Potamogeton filiformis;
+vascular plants;Potamogetonaceae;pota pect bala;Potamogeton pectinatus ssp. balatonicus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Plattensee-Kamm-Laichkraut;Stuckenia pectinata;POT
+vascular plants;Potamogetonaceae;pota pect pect;Potamogeton pectinatus ssp. pectinatus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gewöhnliches Kamm-Laichkraut;Stuckenia pectinata;POT
 vascular plants;Potamogetonaceae;pota pect slat;Potamogeton pectinatus s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
 vascular plants;Potamogetonaceae;pota perf;Potamogeton perfoliatus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Durchwachsenes Laichkraut;Potamogeton perfoliatus;POT
 vascular plants;Potamogetonaceae;pota poly;Potamogeton polygonifolius;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Knöterich-Laichkraut;Potamogeton polygonifolius;LIT+POT
@@ -3000,7 +3000,7 @@ vascular plants;Ranunculaceae;puls styr;Pulsatilla styriaca;-;-;-;-;-;-;;;sensu 
 vascular plants;Ranunculaceae;puls vern;Pulsatilla vernalis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Pulsatilla vernalis;TRI
 vascular plants;Ranunculaceae;puls vulg;Pulsatilla vulgaris;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Bayerische Küchenschelle;Pulsatilla vulgaris;FES
 vascular plants;Asparagaceae;pusc scil;Puschkinia scilloides;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Puschkinie;;
-vascular plants;Solanaceae;pyhs alke slat;Physalis alkekengi s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Alkekengi officinarum;EPI+ROB
+vascular plants;Solanaceae;phys alke slat;Physalis alkekengi s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Alkekengi officinarum;EPI+ROB
 vascular plants;Rosaceae;pyra cocc;Pyracantha coccinea;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Europäischer Feuerdorn;Pyracantha coccinea;PUB+RHA
 vascular plants;Ericaceae;pyro chlo;Pyrola chlorantha;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Grünblütiges Wintergrün;Pyrola chlorantha;ERI+PIC
 vascular plants;Ericaceae;pyro medi;Pyrola media;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Mittleres Wintergrün;Pyrola media;ERI+PIC
@@ -3265,7 +3265,7 @@ vascular plants;Rosaceae;rubu spec ies;Rubus sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;
 vascular plants;Rosaceae;rubu sten;Rubus stenopus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Zartstielige Brombeere;;
 vascular plants;Rosaceae;rubu suav;Rubus suavifolius;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Anmutige Brombeere;;
 vascular plants;Rosaceae;rubu suba;Rubus subaculeatus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Zartstachlige Brombeere;;
-vascular plants;Rosaceae;rubu sulc;Rubus sulcatus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Furchen-Brombeere;;LON
+vascular plants;Rosaceae;rubu sulc;Rubus sulcatus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Furchen-Brombeere;Rubus sulcatus;LON
 vascular plants;Rosaceae;rubu sylv;Rubus sylvulicola;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Hain-Haselblatt-Brombeere;Rubus sylvulicola;RHA
 vascular plants;Rosaceae;rubu taba;Rubus tabanimontanus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Bremberger Brombeere;;
 vascular plants;Rosaceae;rubu tere;Rubus tereticaulis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Rundstänglige Brombeere;Rubus tereticaulis;RHA
@@ -3437,7 +3437,7 @@ vascular plants;Cyperaceae;scho nigr;Schoenus nigricans;-;-;-;-;-;-;;;sensu Fisc
 vascular plants;Cyperaceae;scho enus spec ies;Schoenus sp.;-;-;-;-;-;-;;;;;Knopfbinse;;
 vascular plants;Cyperaceae;scho lacu;Schoenoplectus lacustris s.str.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Grüne Teichbinse;Schoenoplectus lacustris;PHR
 vascular plants;Cyperaceae;scho mucr;Schoenoplectus mucronatus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Spitze Teichbinse;Schoenoplectus mucronatus;ORY+PHR
-vascular plants;Cyperaceae;scho ectus spec ies;Schoenoplectus sp.;-;-;-;-;-;-;;;;;Teichbinse;;
+vascular plants;Cyperaceae;scho ctus spec ies;Schoenoplectus sp.;-;-;-;-;-;-;;;;;Teichbinse;;
 vascular plants;Cyperaceae;scho pung;Schoenoplectus pungens;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Stechende Teichbinse;Schoenoplectus pungens;PHR
 vascular plants;Cyperaceae;scho supi;Schoenoplectus supinus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Zwerg-Teichbinse;Schoenoplectus supinus;ISO+ORY
 vascular plants;Cyperaceae;scho tabe;Schoenoplectus tabernaemontani;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Graue Teichbinse;Schoenoplectus tabernaemontani;PHR
@@ -3489,9 +3489,9 @@ vascular plants;Crassulaceae;sedu acre;Sedum acre;-;-;-;-;-;-;;;sensu Fischer et
 vascular plants;Crassulaceae;sedu albu;Sedum album;9;x;2;2;x;1;Karrer;;sensu Fischer et al. 2008;;Weißer Mauerpfeffer;Sedum album;SED
 vascular plants;Crassulaceae;sedu alpe;Sedum alpestre;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Alpen-Mauerpfeffer;Sedum alpestre;GEN+HER+THL
 vascular plants;Crassulaceae;sedu annu;Sedum annuum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Einjahrs-Mauerpfeffer;Sedum annuum;COR
-vascular plants;Crassulaceae;sedu atra atra;Sedum atratum ssp. atratum;9;2;2;5;8;?;Karrer;;sensu Fischer et al. 2008;;Eigentlicher Dunkler Mauerpfeffer;Sedum atratum subsp. atratum;SES+THL
-vascular plants;Crassulaceae;sedu atra cari;Sedum atratum ssp. carinthiacum;9;2;2;5;8;?;Karrer;;sensu Fischer et al. 2008;;Kärntner Dunkler Mauerpfeffer;Sedum atratum subsp. carinthiacum;THL
-vascular plants;Crassulaceae;sedu atra slat;Sedum atratum s.lat.;9;2;2;5;8;?;Karrer;;sensu Fischer et al. 2008;;;;
+vascular plants;Crassulaceae;sedu atra atra;Sedum atratum ssp. atratum;9;2;2;5;8;n.a.;Karrer;;sensu Fischer et al. 2008;;Eigentlicher Dunkler Mauerpfeffer;Sedum atratum subsp. atratum;SES+THL
+vascular plants;Crassulaceae;sedu atra cari;Sedum atratum ssp. carinthiacum;9;2;2;5;8;n.a.;Karrer;;sensu Fischer et al. 2008;;Kärntner Dunkler Mauerpfeffer;Sedum atratum subsp. carinthiacum;THL
+vascular plants;Crassulaceae;sedu atra slat;Sedum atratum s.lat.;9;2;2;5;8;n.a.;Karrer;;sensu Fischer et al. 2008;;;;
 vascular plants;Crassulaceae;sedu dasy;Sedum dasyphyllum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Buckel-Mauerpfeffer;Sedum dasyphyllum subsp. dasyphyllum;ASP+CYM
 vascular plants;Crassulaceae;sedu hisp;Sedum hispanicum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Blaugrüner Mauerpfeffer;Sedum hispanicum;ASP+SED
 vascular plants;Crassulaceae;sedu rupe;Sedum rupestre;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Artengruppe Felsen-Mauerpfeffer;Sedum rupestre;SED
@@ -3538,7 +3538,7 @@ vascular plants;Compositae;sene vern;Senecio vernalis;-;-;-;-;-;-;;;sensu Fische
 vascular plants;Compositae;sene visc;Senecio viscosus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Klebriges Greiskraut;Senecio viscosus;THL
 vascular plants;Compositae;sene vulg;Senecio vulgaris;7;x;x;5;x;8;Karrer;;sensu Fischer et al. 2008;;Gewöhnliches Greiskraut;Senecio vulgaris;PAR+SIS
 vascular plants;Compositae;serr tinc;Serratula tinctoria s.str.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Echte Färberscharte;Serratula tinctoria subsp. tinctoria;MOL+NAR+QUE
-vascular plants;Compositae;serr tinc macro;Serratula tinctoria ssp. monticola;-;-;-;-;-;-;;;(Boreu) Berher;;;Serratula tinctoria subsp. monticola;NAR
+vascular plants;Compositae;serr tinc acro;Serratula tinctoria ssp. monticola;-;-;-;-;-;-;;;(Boreu) Berher;;;Serratula tinctoria subsp. monticola;NAR
 vascular plants;Apiaceae;sese annu;Seseli annuum s.str.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Steppen-Sesel;Seseli annuum subsp. annuum;FES
 vascular plants;Apiaceae;sese aust;Seseli austriacum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Österreichischer Sesel;Seseli austriacum;FES
 vascular plants;Apiaceae;sese hipp;Seseli hippomarathrum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Pferde-Sesel;Seseli hippomarathrum;FES
@@ -3593,7 +3593,7 @@ vascular plants;Caryophyllaceae;sile tata;Silene tatarica;-;-;-;-;-;-;;;sensu Fi
 vascular plants;Caryophyllaceae;sile vese;Silene veselskyi;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
 vascular plants;Caryophyllaceae;sile visc;Silene viscosa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Klebriges Leimkraut;Silene viscosa;COR+FEP
 vascular plants;Caryophyllaceae;sile vulg ante;Silene vulgaris ssp. antelopum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gämsen-Blasen-Leimkraut;;
-vascular plants;Caryophyllaceae;sile vulg glar;Silene vulgaris ssp. glareosa;9;2;?;5;8;2;;;sensu Fischer et al. 2008;;Schutt-Blasen-Leimkraut;Silene vulgaris subsp. glareosa;MOL+THL
+vascular plants;Caryophyllaceae;sile vulg glar;Silene vulgaris ssp. glareosa;9;2;n.a.;5;8;2;;;sensu Fischer et al. 2008;;Schutt-Blasen-Leimkraut;Silene vulgaris subsp. glareosa;MOL+THL
 vascular plants;Caryophyllaceae;sile vulg slat;Silene vulgaris s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
 vascular plants;Caryophyllaceae;sile vulg vulg;Silene vulgaris ssp. vulgaris;8;x;x;4;7;4;;;sensu Fischer et al. 2008;;Gewöhnliches Blasen-Leimkraut;Silene vulgaris subsp. vulgaris;ART
 vascular plants;Caryophyllaceae;sile hamp;Silene × hampeana;-;-;-;-;-;-;;;Meusel & K.Werner;;;;
@@ -3663,7 +3663,7 @@ vascular plants;Typhaceae;spar erec slat;Sparganium erectum s.lat.;-;-;-;-;-;-;;
 vascular plants;Typhaceae;spar nata;Sparganium natans;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Zwerg-Igelkolben;Sparganium natans;LIT
 vascular plants;Caryophyllaceae;sper arve arve;Spergula arvensis ssp. arvensis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Gewöhnlicher Acker-Spörgel;Spergula arvensis;PAR
 vascular plants;Caryophyllaceae;sper arve sati;Spergula arvensis ssp. sativa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Flachs-Acker-Spörgel;Spergula arvensis;PAR
-vascular plants;Caryophyllaceae;sper mori;Spergula morisonii;-;-;-;-;;-;;;Boreau;;;;
+vascular plants;Caryophyllaceae;sper mori;Spergula morisonii;-;-;-;-;-;-;;;Boreau;;;;
 vascular plants;Caryophyllaceae;sper mari;Spergularia marina;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Salz-Schuppenmiere;;
 vascular plants;Caryophyllaceae;sper pent;Spergula pentandra;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Fünfmänniger Spörgel;Spergula pentandra;CHE+SED
 vascular plants;Caryophyllaceae;sper rubr;Spergularia rubra;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Acker-Schuppenmiere;Spergularia rubra var. rubra;ISO+POL
@@ -3707,7 +3707,7 @@ vascular plants;Caryophyllaceae;stel pall;Stellaria pallida;-;-;-;-;-;-;;;sensu 
 vascular plants;Caryophyllaceae;stel palu;Stellaria palustris;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Sumpf-Sternmiere;Stellaria palustris;PHR
 vascular plants;Rosaceae;step inci;Stephanandra incisa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kleine Kranzspiere;;
 vascular plants;Poaceae;stip capi;Stipa capillata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Pfriemengras;Stipa capillata;FES
-vascular plants;Poaceae;stip dasi;Stipa dasyphylla;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Stipa dasyphylla;FES
+vascular plants;Poaceae;stip dasy;Stipa dasyphylla;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Stipa dasyphylla;FES
 vascular plants;Poaceae;stip erio;Stipa eriocaulis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Stipa eriocaulis subsp. eriocaulis;FES+ONO
 vascular plants;Poaceae;stip penn aggr;Stipa pennata agg.;-;-;-;-;-;-;;;sensu Ehrendorfer 1973;;;;
 vascular plants;Poaceae;stip penn;Stipa pennata s.str.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Grauscheiden-Federgras;Stipa pennata subsp. pennata;FES
@@ -3856,7 +3856,7 @@ vascular plants;Compositae;trag orie;Tragopogon orientalis;7;x;5;5;7;6;Karrer;;s
 vascular plants;Compositae;trag porr porr;Tragopogon porrifolius ssp. porrifolius;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Haferwurz(el);Tragopogon porrifolius subsp. porrifolius;FES+MOL
 vascular plants;Compositae;trag prat mino;Tragopogon pratensis ssp. minor;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kleiner Wiesen-Bocksbart;Tragopogon pratensis;FES+MOL
 vascular plants;Compositae;trag prat prat;Tragopogon pratensis ssp. pratensis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Mittlerer Wiesen-Bocksbart;Tragopogon pratensis;FES+MOL
-vascular plants;Compositae;trag prat slat;Tragopogon pratensis s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;; Wiesen-Bocksbart;Tragopogon pratensis;FES+MOL
+vascular plants;Compositae;trag prat slat;Tragopogon pratensis s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Wiesen-Bocksbart;Tragopogon pratensis;FES+MOL
 vascular plants;Poaceae;trag race;Tragus racemosus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Trauben-Klettengras;Tragus racemosus;DIG
 vascular plants;Lythraceae;trap nata;Trapa natans;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Wassernuss;Trapa natans;POT
 vascular plants;Orchidaceae;trau glob;Traunsteinera globosa;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kugelständel;Traunsteinera globosa;SES
@@ -3906,13 +3906,13 @@ vascular plants;Poaceae;tris flav flav;Trisetum flavescens ssp. flavescens;7;x;5
 vascular plants;Poaceae;tris spic ovat;Trisetum spicatum ssp. ovatipanicuatum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Trisetum spicatum;ARC+THL
 vascular plants;Poaceae;trit aest slat;Triticum aestivum s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Weich-Weizen;Triticum aestivum subsp. aestivum;CHE
 vascular plants;Poaceae;trit aest aest;Triticum aestivum ssp. aestivum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;Triticum aestivum subsp. aestivum;CHE
-vascular plants;Poaceae;trit dico;Triticum dicoccon;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Emmer;add-hoc;PAR
-vascular plants;Poaceae;trit duru;Triticum durum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Hart-Weizen;add-hoc;PAR
+vascular plants;Poaceae;trit dico;Triticum dicoccon;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Emmer;Triticum turgidum subsp. dicoccon;CHE
+vascular plants;Poaceae;trit duru;Triticum durum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Hart-Weizen;Triticum turgidum subsp. durum;CHE
 vascular plants;Poaceae;trit mono;Triticum monococcum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Einkorn;Triticum monococcum;CHE
 vascular plants;Poaceae;trit rimp;Triticosecale rimpaui;-;-;-;-;-;-;;;C. Yen & J.L. Yang;× Triticosecale rimpaui, ×Triticosecale;Triticale;add-hoc;CHE
 vascular plants;Poaceae;trit cale;×Triticosecale;-;-;-;-;-;-;;;;;Triticale;add-hoc;CHE
-vascular plants;Poaceae;trit spel;Triticum spelta;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Dinkel;add-hoc;CHE
-vascular plants;Poaceae;trit turg;Triticum turgidum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kamut;add-hoc;CHE
+vascular plants;Poaceae;trit spel;Triticum spelta;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Dinkel;Triticum aestivum subsp. spelta;CHE
+vascular plants;Poaceae;trit turg;Triticum turgidum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kamut;Triticum turgidum subsp. turgidum;CHE
 vascular plants;Ranunculaceae;trol euro;Trollius europaeus;6;5;4;8;4;4;Karrer;;sensu Fischer et al. 2008;;Europäische Trollblume;Trollius europaeus;BRA+MOL
 vascular plants;Tropaeolaceae;trop maju;Tropaeolum majus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kapuzinerkresse;Tropaeolum majus;EPI
 vascular plants;Pinaceae;tsug cana;Tsuga canadensis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kanadische Hemlocktanne;;
@@ -3920,7 +3920,7 @@ vascular plants;Pinaceae;tsug hete;Tsuga heterophylla;-;-;-;-;-;-;;;sensu Fische
 vascular plants;Liliaceae;tuli hybr;Tulipa -Hybriden;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Garten-Tulpe;;
 vascular plants;Liliaceae;tuli sylv;Tulipa sylvestris;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Wild-Tulpe;Tulipa sylvestris;CHE
 vascular plants;Apiaceae;turg lati;Turgenia latifolia;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Klettendolde;Turgenia latifolia;CHE
-vascular plants;Brassicaceae;turr glab;Turritis glabra;8;6;2;3;8;5;Karrer;;sensu Fischer et al. 2008;;Gewöhnliche Turmkresse;n.a.;
+vascular plants;Brassicaceae;turr glab;Turritis glabra;8;6;2;3;8;5;Karrer;;sensu Fischer et al. 2008;;Gewöhnliche Turmkresse;;
 vascular plants;Compositae;tuss farf;Tussilago farfara;8;x;3;6;8;x;;;sensu Fischer et al. 2008;;Huflattich;Tussilago farfara;ART
 vascular plants;Typhaceae;typh angu;Typha angustifolia;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schmalblättriger Rohrkolben;Typha angustifolia;PHR
 vascular plants;Typhaceae;typh lati;Typha latifolia;8;6;5;10;7;8;;;sensu Fischer et al. 2008;;Breitblättriger Rohrkolben;Typha latifolia;PHR
@@ -3931,7 +3931,7 @@ vascular plants;Ulmaceae;ulmu glab;Ulmus glabra;4;5;3;6;7;7;;;sensu Fischer et a
 vascular plants;Ulmaceae;ulmu laev;Ulmus laevis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Flatter-Ulme;Ulmus laevis;POP+ROB
 vascular plants;Ulmaceae;ulmu mino mino;Ulmus minor ssp. minor;6;7;5;x;7;x;;;sensu Fischer et al. 2008;;Feld-Ulme;Ulmus minor;FAG+POP+ROB
 vascular plants;Ulmaceae;ulmu spec ies;Ulmus sp.;-;-;-;-;-;-;;;;;Ulme;;
-vascular plants;Urticaceae;urti dioc slat;Urtica dioica s.lat.;x;x;x;6;7;9;;;sensu Fischer et al. 2008;;Große Brennnessel;;
+vascular plants;Urticaceae;urti dioi slat;Urtica dioica s.lat.;x;x;x;6;7;9;;;sensu Fischer et al. 2008;;Große Brennnessel;;
 vascular plants;Urticaceae;urti dioi dioi;Urtica dioica ssp. dioica;x;x;x;6;7;9;;;sensu Fischer et al. 2008;;Gewöhnliche Große Brennnessel;Urtica dioica subsp. dioica;EPI+POP+ROB
 vascular plants;Urticaceae;urti dioi subi;Urtica dioica ssp. subinermis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Harmlose Große Brennnessel;Urtica dioica subsp. subinermis;FAG+PUR
 vascular plants;Urticaceae;urti pilu;Urtica pilulifera;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Pillen-Brennnessel;Urtica pilulifera;ART+CHE
@@ -4037,14 +4037,14 @@ vascular plants;Plantaginaceae;vero vind;Veronica vindobonensis;-;-;-;-;-;-;;;se
 vascular plants;Adoxaceae;vibu budd;Viburnum buddleifolium;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Buddlejablättriger Schneeball;;
 vascular plants;Adoxaceae;vibu lant;Viburnum lantana;7;5;2;4;8;4;Karrer;;sensu Fischer et al. 2008;;Filz-Schneeball;Viburnum lantana;POP+RHA
 vascular plants;Adoxaceae;vibu opul;Viburnum opulus;6;5;3;x;7;6;Karrer;;sensu Fischer et al. 2008;;Gewöhnlicher Schneeball;Viburnum opulus;POP+RHA
-vascular plants;Adoxaceae;vibu bodn;Viburnum × bodnantense (=V. farreri × grandiflorum);-;-;-;-;-;-;;;Aberc. ex Stearn;;Bodnant-Schneeball ;;
+vascular plants;Adoxaceae;vibu bodn;Viburnum × bodnantense (=V. farreri × grandiflorum);-;-;-;-;-;-;;;Aberc. ex Stearn;;Bodnant-Schneeball;;
 vascular plants;Adoxaceae;vibu rhyt;Viburnum rhytidophyllum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Runzelblättriger Schneeball;Viburnum rhytidophyllum;RHA
 vascular plants;Leguminosae;vici angu angu;Vicia angustifolia ssp. angustifolia;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Eigentliche Schmalblatt-Wicke;Vicia angustifolia subsp. angustifolia;PAR+SIS
 vascular plants;Leguminosae;vici angu sege;Vicia angustifolia ssp. segetalis;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Acker-Schmalblatt-Wicke;Vicia angustifolia subsp. segetalis;PAR
 vascular plants;Leguminosae;vici angu slat;Vicia angustifolia s.lat.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Schmalblättrige Wicke;;
 vascular plants;Leguminosae;vici arti;Vicia articulata;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Einblütige Wicke;Vicia articulata;CHE
 vascular plants;Leguminosae;vici cass;Vicia cassubica;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Kaschuben-Wicke;Vicia cassubica;GER
-vascular plants;Leguminosae;vivi crac inca;Vicia cracca ssp. incana;-;-;-;-;-;-;;;(Gouan) Rouy;;;Vicia cracca subsp. incana;FAG+GER
+vascular plants;Leguminosae;vici crac inca;Vicia cracca ssp. incana;-;-;-;-;-;-;;;(Gouan) Rouy;;;Vicia cracca subsp. incana;FAG+GER
 vascular plants;Leguminosae;vici crac;Vicia cracca s.str.;7;5;x;6;x;x;;;sensu Fischer et al. 2008;;Gewöhnliche Vogel-Wicke;Vicia cracca subsp. cracca;MOL
 vascular plants;Leguminosae;vici crac aggr;Vicia cracca agg.;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;;;
 vascular plants;Leguminosae;vici dume;Vicia dumetorum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Hecken-Wicke;Vicia dumetorum;GER
@@ -4178,12 +4178,12 @@ lichen;;calo herb;Caloplaca herbidella;-;-;-;-;-;-;;;(Hue) H. Magnusson;;;;
 lichen;;calo sina;Caloplaca sinapisperma;-;-;-;-;-;-;;;(Lam. & DC.) Maheu & Gillet;;;;
 lichen;;calo spec ies;Caloplaca sp.;-;-;-;-;-;-;;;Th. Fr.;;;;
 lichen;;calo stil;Caloplaca stillicidiorum;-;-;-;-;-;-;;;(Vahl) Lynge;;;Caloplaca stillicidiorum;SAX
-lichen;;calo xant;Caloplaca xanthostigmoidea;-;-;-;-;-;-;;; (Räsänen) Zahlbr.;;;;
+lichen;;calo xant;Caloplaca xanthostigmoidea;-;-;-;-;-;-;;;(Räsänen) Zahlbr.;;;;
 lichen;;calo tiro;Caloplaca tiroliensis;-;-;-;-;-;-;;;Zahlbr.;;;;
 lichen;;cata cine;Catapyrenium cinereum;-;-;-;-;-;-;;;(Pers.) Körb.;;;;
-lichen;;cete cetr;Cetrelia cetrarioides;-;-;-;-;-;-;;;(Delise ex Duby) W. L. Club. & C. F. Club.;;;;
-lichen;;cete mona;Cetrelia monachorum;-;-;-;-;-;-;;;W. L. Club. & C. F. Club.;;;;
-lichen;;cete oliv;Cetrelia olivetorum;-;-;-;-;-;-;;;(NYL.) Culb. & Culb.;;;;
+lichen;;cetr cetr;Cetrelia cetrarioides;-;-;-;-;-;-;;;(Delise ex Duby) W. L. Club. & C. F. Club.;;;;
+lichen;;cetr mona;Cetrelia monachorum;-;-;-;-;-;-;;;W. L. Club. & C. F. Club.;;;;
+lichen;;cetr oliv;Cetrelia olivetorum;-;-;-;-;-;-;;;(NYL.) Culb. & Culb.;;;;
 lichen;;cetr acul;Cetraria aculeata;-;-;-;-;-;-;;;(Schreb.) Fr.;Coelocaulon aculeatum;;Cetraria aculeata;COR+SED
 lichen;;cetr eric;Cetraria ericetorum;-;-;-;-;-;-;;;(Schreb.) Fr.;;;Cetraria ericetorum;COR+SED
 lichen;;cetr isla slat;Cetraria islandica s.lat.;-;-;-;-;-;-;;;(L.) Ach.;;;Cetraria islandica;COR
@@ -4254,23 +4254,23 @@ lichen;;flav cape;Flavoparmelia caperata;-;-;-;-;-;-;;;(L.) Hale;Parmelia capera
 lichen;;flav cucu;Flavocetraria cucullata;-;-;-;-;-;-;;;(Bellardi) Kärnefelt;;;Flavocetraria cucullata;COC+LOI+TRI
 lichen;;flav niva;Flavocetraria nivalis;-;-;-;-;-;-;;;(L.) Kärnefelt;;;Flavocetraria nivalis;COC+LOI
 lichen;;fulg brac brac;Fulgensia bracteata var. bracteata;-;-;-;-;-;-;;;(Hoffm.) Räsänen;;;;
-lichen;;flug brac defo;Fulgensia bracteata ssp. deformis;-;-;-;-;-;-;;;(Erichsen) Poelt;;;;
+lichen;;fulg brac defo;Fulgensia bracteata ssp. deformis;-;-;-;-;-;-;;;(Erichsen) Poelt;;;;
 lichen;;grap scri;Graphis scripta;-;-;-;-;-;-;;;(L.) Ach.;;;;
 lichen;;gyal trun;Gyalecta truncigena var. truncigena;-;-;-;-;-;-;;;(Ach.) Hepp;;;;
 lichen;;hafe disc disc;Hafellia disciformis var. disciformis;-;-;-;-;-;-;;;(Fr.) Marbach & H. Mayhofer;;;;
 lichen;;hete spec;Heterodermia speciosa;-;-;-;-;-;-;;;(Wulfen) Trevisan;;;;
-lichen;;hypc scal;Hypocenomyce scalaris;-;-;-;-;-;-;;;(Ach.) Choisy;;;;
+lichen;;hypo scal;Hypocenomyce scalaris;-;-;-;-;-;-;;;(Ach.) Choisy;;;;
 lichen;;hypo bitt;Hypogymnia bitteri;-;-;-;-;-;-;;;(Lynge) Ahti;;;;
 lichen;;hypo fari;Hypogymnia farinacea;-;-;-;-;-;-;;;Zopf;;;;
 lichen;;hypo phys;Hypogymnia physodes;-;-;-;-;-;-;;;(L.) Nyl.;;;;
 lichen;;hypo spec ies;Hypogymnia sp.;-;-;-;-;-;-;;;(Nyl.) Nyl.;;;;
 lichen;;hypo tubu;Hypogymnia tubulosa;-;-;-;-;-;-;;;(Schaerer) Havaas;;;;
 lichen;;hypo vitt;Hypogymnia vittata s.lat.;-;-;-;-;-;-;;;(Ach.) Parr;;;;
-lichen;;hytr revo;Hypotrachyna revoluta;-;-;-;-;-;-;;;(Flörke) Hale;;;;
+lichen;;hypo revo;Hypotrachyna revoluta;-;-;-;-;-;-;;;(Flörke) Hale;;;;
 lichen;;imsh aleu;Imshaugia aleurites;-;-;-;-;-;-;;;(Ach.) S. F. Meyer;;;;
-lichen;;leca albl;Lecanora albella;-;-;-;-;-;-;;;(Pers.) Ach.;;;;
+lichen;;leca albe;Lecanora albella;-;-;-;-;-;-;;;(Pers.) Ach.;;;;
 lichen;;lasa pust;Lasallia pustulata;-;-;-;-;-;-;;;(L.) Mérat;;;;
-lichen;;leca cytr;Lecania cyrtella;-;-;-;-;-;-;;;(Ach.) Th. Fr.;;;;
+lichen;;leca cyrt;Lecania cyrtella;-;-;-;-;-;-;;;(Ach.) Th. Fr.;;;;
 lichen;;leca naeg;Lecania naegelii;-;-;-;-;-;-;;;(Hepp) v. d. Boom;;;;
 lichen;;leca arge;Lecanora argentata;-;-;-;-;-;-;;;(Ach.) Malme;;;;
 lichen;;leca cadu;Lecanora cadubriae;-;-;-;-;-;-;;;(Massal.) Hedl.;;;;
@@ -4289,7 +4289,7 @@ lichen;;leca thys;Lecanora thysanophora;-;-;-;-;-;-;;;R. C. Harris;;;;
 lichen;;leca vari;Lecanora varia;-;-;-;-;-;-;;;(Hoffmann) Ach.;;;;
 lichen;;leca spec ies;Lecanora sp.;-;-;-;-;-;-;;;;;;;
 lichen;;leci demi;Lecidoma demissum;-;-;-;-;-;-;;;(Rutstr.) Gotth. Schneid. & Hertel;;;;
-lichen;;leci nyla;Lecania nylanderiana;-;-;-;-;-;-;;;Massal.;;;;
+lichen;;leca nyla;Lecania nylanderiana;-;-;-;-;-;-;;;Massal.;;;;
 lichen;;leci wulf;Lecidella wulfenii;-;-;-;-;-;-;;;(Hepp) Körb.;;;;
 lichen;;leci achr;Lecidella achristotera;-;-;-;-;-;-;;;(Nyl.) Hertel & Leuckert;;;;
 lichen;;leci elae;Lecidella elaeochroma;-;-;-;-;-;-;;;(Ach.) Choisy;;;;
@@ -4314,14 +4314,14 @@ lichen;;mega verr;Megaspora verrucosa;-;-;-;-;-;-;;;(Ach.) Hafellner & V. Wirth;
 lichen;;mela exas rata;Melanohalea exasperata;-;-;-;-;-;-;;;(De Not.) O. Blanco et al.;;;;
 lichen;;mela exas tula;Melanohalea exasperatula;-;-;-;-;-;-;;;(Nyl.) O. Blanco et al.;;;;
 lichen;;mela fuli glab;Melanelixia fuliginosa ssp. glabratula;-;-;-;-;-;-;;;(Fr. ex Duby) O. Blanco et al.;;;;
-lichen;;mela subu;Melanelixia subaurifera;-;-;-;-;-;-;;;(Nyl.) O. Blanco et al.;;;;
+lichen;;mela suba;Melanelixia subaurifera;-;-;-;-;-;-;;;(Nyl.) O. Blanco et al.;;;;
 lichen;;mene tere tere;Menegazzia terebrata var. terebrata;-;-;-;-;-;-;;;(Hoffmann) Massal.;;;;
 lichen;;mica lign lign;Micarea lignaria var. lignaria;-;-;-;-;-;-;;;(Ach.) Hedl.;;;;
 lichen;;mica mela;Micarea melaena;-;-;-;-;-;-;;;(Nyl.) Hedl.;;;;
 lichen;;mica mise;Micarea misella;-;-;-;-;-;-;;;(Nyl.) Hedl.;;;;
 lichen;;miri nigr nigr;Miriquidica nigroleprosa  var. nigroleprosa;-;-;-;-;-;-;;;(Vain.) Hertel & Rambold;;;;
-lichen;;mybl affi;Mycoblastus affinis;-;-;-;-;-;-;;;(Schaerer) Schauer;;;;
-lichen;;mybl sang;Mycoblastus sanguinarius;-;-;-;-;-;-;;;(L.) Norman;;;;
+lichen;;myco affi;Mycoblastus affinis;-;-;-;-;-;-;;;(Schaerer) Schauer;;;;
+lichen;;myco sang;Mycoblastus sanguinarius;-;-;-;-;-;-;;;(L.) Norman;;;;
 lichen;;myco epix;Mycobilimbia epixanthoides;-;-;-;-;-;-;;;(Nyl.) Vitik;;;;
 lichen;;myco hypn;Mycobilimbia hypnorum;-;-;-;-;-;-;;;(Libert) Klab & Hafellner;;;;
 lichen;;myco sabu;Mycobilimbia sabuletorum;-;-;-;-;-;-;;;(Schreber) Hafellner;;;;
@@ -4344,7 +4344,7 @@ lichen;;parm trip;Parmeliella triptophylla;-;-;-;-;-;-;;;(Ach.) Müll. Arg.;;;;
 lichen;;parm loxo;Parmelia loxodes;-;-;-;-;-;-;;;Nyl.;;;;
 lichen;;parm omph slat;Parmelia omphalodes s.lat.;-;-;-;-;-;-;;;;;;;
 lichen;;parm omph omph;Parmelia omphalodes ssp. omphalodes;-;-;-;-;-;-;;;(L.) Ach.;;;;
-lichen;;parm opmp pinn;Parmelia omphalodes ssp. pinnatifida;-;-;-;-;-;-;;;(Kurok.) Skult;;;;
+lichen;;parm omph pinn;Parmelia omphalodes ssp. pinnatifida;-;-;-;-;-;-;;;(Kurok.) Skult;;;;
 lichen;;parm past;Parmelina pastillifera;-;-;-;-;-;-;;;(Harm.) Hale;;;;
 lichen;;parm tili;Parmelina tiliacea;-;-;-;-;-;-;;;(Hoffm.) Hale;;;;
 lichen;;pann cono;Pannaria conoplea;-;-;-;-;-;-;;;(Ach.) Bory;;;;
@@ -4390,13 +4390,13 @@ lichen;;phys dubi inte;Physcia dubia var. intermedia;-;-;-;-;-;-;;;(Vain.) ined.
 lichen;;phys dubi tere;Physcia dubia var. teretiuscula;-;-;-;-;-;-;;;(Ach.) Clauzade & Cl. Roux;;;;
 lichen;;phys vain;Physcia vainioi;-;-;-;-;-;-;;;Räsänen;;;;
 lichen;;phys musc slat;Physconia muscigena s.lat.;-;-;-;-;-;-;;;;;;;
-lichen;;phys musc musci;Physconia muscigena var. muscigena;-;-;-;-;-;-;;;(Ach.) Poelt;;;;
+lichen;;phys musc musc;Physconia muscigena var. muscigena;-;-;-;-;-;-;;;(Ach.) Poelt;;;;
 lichen;;phys musc baye;Physconia muscigena var. bayeri;-;-;-;-;-;-;;;(Nádv.) Poelt;;;;
 lichen;;phys caes slat;Physcia caesia s.lat.;-;-;-;-;-;-;;;;;;;
 lichen;;phys caes caes;Physcia caesia var. caesia;-;-;-;-;-;-;;;(Hoffm.) Fürnr.;;;;
 lichen;;phys caes rhae;Physcia caesia var. rhaetica;-;-;-;-;-;-;;;Frey;;;;
 lichen;;phys caes vent;Physcia caesia var. ventosa;-;-;-;-;-;-;;;(Lynge) Frey;;;;
-lichen;;phys cia spec ies;Physcia sp.;-;-;-;-;-;-;;;;;;;
+lichen;;phys spec ies;Physcia sp.;-;-;-;-;-;-;;;;;;;
 lichen;;phys onia spec ies;Physconia sp.;-;-;-;-;-;-;;;;;;;
 lichen;;phys stel;Physcia stellaris;-;-;-;-;-;-;;;(L.) Nyl.;;;;
 lichen;;phys tene;Physcia tenella;-;-;-;-;-;-;;;(Scop.) DC.;;;;
@@ -4432,7 +4432,7 @@ lichen;;solo spon;Solorina spongiosa;-;-;-;-;-;-;;;(Ach.) Anzi;;;;
 lichen;;solo spec ies;Solorina sp.;-;-;-;-;-;-;;;Ach.;;;;
 lichen;;spha frag;Sphaerophorus fragilis;-;-;-;-;-;-;;;(L.) Pers.;;;;
 lichen;;squa cart;Squamarina cartilaginea;-;-;-;-;-;-;;;(With.) P. James;;;;
-lichen;;sqam lama;Squamarina lamarckii;-;-;-;-;-;-;;;(DC.) Poelt;;;;
+lichen;;squa lama;Squamarina lamarckii;-;-;-;-;-;-;;;(DC.) Poelt;;;;
 lichen;;squa gyps;Squamarina gypsacea;-;-;-;-;-;-;;;(Sm.) Poelt;;;;
 lichen;;ster alpi alpi;Stereocaulon alpinum  var. alpinum;-;-;-;-;-;-;;;Laurer;;;;
 lichen;;ster alpi erec;Stereocaulon alpinum  var. erectum;-;-;-;-;-;-;;;Frey;;;;
@@ -4444,7 +4444,7 @@ lichen;;thel mela;Thelopsis melathelia;-;-;-;-;-;-;;;Nyl.;;;;
 lichen;;thel lepa;Thelotrema lepadinum;-;-;-;-;-;-;;;(Ach.) Ach.;;;;
 lichen;;thel musc musc;Thelenella muscorum var. muscorum;-;-;-;-;-;-;;;?;;;;
 lichen;;toni opun;Toninia opuntioides;-;-;-;-;-;-;;;(Vill.) Timdal;;;;
-lichen;;toni sedi;Toninia sedifolia;-;-;-;-;-;-;;; (scop.) Timdal;;;Toninia sedifolia;FES+SED
+lichen;;toni sedi;Toninia sedifolia;-;-;-;-;-;-;;;(scop.) Timdal;;;Toninia sedifolia;FES+SED
 lichen;;toni spec ies;Toninia sp.;-;-;-;-;-;-;;;A. Massal.;;;;
 lichen;;trap flex;Trapeliopsis flexuosa;-;-;-;-;-;-;;;(Fr.) Coppins & P. James;;;;
 lichen;;trap gela;Trapeliopsis gelatinosa;-;-;-;-;-;-;;;(Flörke) Coppins & P. James;;;;
@@ -4477,14 +4477,14 @@ bryophytes;Amblystegiaceae;ambl serp;Amblystegium serpens;-;-;-;-;-;-;;;(L. ex H
 bryophytes;Amblystegiaceae;ambl vari;Amblystegium varium;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
 bryophytes;Orthotrichaceae;amph moug;Amphidium mougeotii;-;-;-;-;-;-;;;(Schimp.) Schimp.;;;Amphidium mougeotii;ASP
 bryophytes;Anastrophyllaceae;anas orca;Anastrepta orcadensis;-;-;-;-;-;-;;;(Hook.) Schiffn.;;;;
-bryophytes;Anastrophyllaceae;anas mini;Anastrophyllum minutum;-;-;-;-;-;-;;;(Schreb.) R.M.Schust.;;;;
+bryophytes;Anastrophyllaceae;anas minu;Anastrophyllum minutum;-;-;-;-;-;-;;;(Schreb.) R.M.Schust.;;;;
 bryophytes;Aneuraceae;aneu ping;Aneura pinguis;-;-;-;-;-;-;;;(L.) Dumort.;;;Aneura pinguis;ADI
 bryophytes;Pottiaceae;anoe spec ies;Anoectangium sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Thuidiaceae;anom atte;Anomodon attenuatus;-;-;-;-;-;-;;;(Hedw.) Huebener;;;Anomodon attenuatus;FAG
-bryophytes;Thuidiaceae;anom viti;Anomodon viticulosus;-;-;-;-;-;-;;; (Hedw.) Hook. & Taylor;;;Anomodon viticulosus;POD
+bryophytes;Thuidiaceae;anom viti;Anomodon viticulosus;-;-;-;-;-;-;;;(Hedw.) Hook. & Taylor;;;Anomodon viticulosus;POD
 bryophytes;Antheliaceae;anth jura;Anthelia juratzkana;-;-;-;-;-;-;;;(Limpr.) Trevis.;;;Anthelia juratzkana;HER
 bryophytes;Metzgeriaceae;apom pube;Apometzgeria pubescens;-;-;-;-;-;-;;;(Schrank) Kuwah.;;;;
-bryophytes;Polytrichaceae;atri undu;Atrichum undulatum;-;-;-;-;-;-;;; (Hedw.) P.Beauv.;;;;
+bryophytes;Polytrichaceae;atri undu;Atrichum undulatum;-;-;-;-;-;-;;;(Hedw.) P.Beauv.;;;;
 bryophytes;Aulacomniaceae;aula palu;Aulacomnium palustre;8;1;6;2;3;n.a.;Karrer;;(Hedw.) Schwägr.;;;Aulacomnium palustre;OXY+SCH
 bryophytes;Anastrophyllaceae;barb barb;Barbilophozia barbata;-;-;-;-;-;-;;;(Schmidel ex Schreb.) Loeske;;;;
 bryophytes;Anastrophyllaceae;barb hatc;Barbilophozia hatcheri;-;-;-;-;-;-;;;(A.Evans) Loeske;;;;
@@ -4496,9 +4496,9 @@ bryophytes;Pottiaceae;barb refl;Barbula reflexa;-;-;-;-;-;-;;;;;;;
 bryophytes;Pottiaceae;barb rigi;Barbula rigidula;-;-;-;-;-;-;;;;;;;
 bryophytes;Pottiaceae;barb ungu;Barbula unguiculata;-;-;-;-;-;-;;;Hedw.;;;Barbula unguiculata;POL
 bryophytes;Bartramiaceae;bart ithy;Bartramia ithyphylla;-;-;-;-;-;-;;;Brid.;;;;
-bryophytes;Bartramiaceae;para pomi;Bartramia pomiformis;-;-;-;-;-;-;;;Hedw.;;;Bartramia pomiformis;ASP
+bryophytes;Bartramiaceae;bart pomi;Bartramia pomiformis;-;-;-;-;-;-;;;Hedw.;;;Bartramia pomiformis;ASP
 bryophytes;Lepidoziaceae;bazz tril;Bazzania trilobata;-;-;-;-;-;-;;;;;;Bazzania trilobata;PIC
-bryophytes;Pseudolepicoleaceae;blep trich;Blepharostoma trichophyllum;-;-;-;-;-;-;;;(L.) Dumort.;;;;
+bryophytes;Pseudolepicoleaceae;blep tric;Blepharostoma trichophyllum;-;-;-;-;-;-;;;(L.) Dumort.;;;;
 bryophytes;Pseudolepicoleaceae;blep tric brev;Blepharostoma trichophyllum var. brevirete;-;-;-;-;-;-;;;Bryhn & Kaal.;;;;
 bryophytes;Pseudolepicoleaceae;blep tric tric;Blepharostoma trichophyllum var. trichophyllum;-;-;-;-;-;-;;;(L.) Dumort.;;;;
 bryophytes;Seligeriaceae;blin acut;Blindia acuta;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;Blindia acuta;MON
@@ -4545,12 +4545,12 @@ bryophytes;Dicranaceae;camp grac;Campylopus gracilis;-;-;-;-;-;-;;;(Mitt.) A.Jae
 bryophytes;Dicranaceae;camp intr;Campylopus introflexus;-;-;-;-;-;-;;;(Hedw.) Brid.;;;Campylopus introflexus;COR
 bryophytes;Dicranaceae;camp pyri;Campylopus pyriformis;-;-;-;-;-;-;;;(Schultz) Brid.;;;Campylopus pyriformis;ULI
 bryophytes;Dicranaceae;camp subu schi;Campylopus subulatus var. schimperi;-;-;-;-;-;-;;;(Milde) Husn.;;;;
-bryophytes;Catoscopiaceae;cata nigr;Catoscopium nigritum;-;-;-;-;-;-;;;(Hedw.) Brid.;;;Catoscopium nigritum;MON+SCH
+bryophytes;Catoscopiaceae;cato nigr;Catoscopium nigritum;-;-;-;-;-;-;;;(Hedw.) Brid.;;;Catoscopium nigritum;MON+SCH
 bryophytes;Cephaloziaceae;ceph bicu;Cephalozia bicuspidata;-;-;-;-;-;-;;;(L.) Dumort.;;;;
-bryophytes;Cephaloziaceae;ceph macr;Cephalozia macrostachya;-;-;-;-;-;-;;;Kaal. ;;;;
+bryophytes;Cephaloziaceae;ceph macr;Cephalozia macrostachya;-;-;-;-;-;-;;;Kaal.;;;;
 bryophytes;Cephaloziaceae;ceph loit;Cephalozia loitlesbergeri;-;-;-;-;-;-;;;Schiffn.;;;Cephalozia loitlesbergeri;OXY
 bryophytes;Cephaloziaceae;ceph plen;Cephalozia pleniceps;-;-;-;-;-;-;;;(Austin) Lindb.;;;;
-bryophytes;Cephaloziaceae;ceph conn;Cephalozia connivens ;-;-;-;-;-;-;;;(Dicks.) Lindb.;;;Cephalozia connivens;OXY
+bryophytes;Cephaloziaceae;ceph conn;Cephalozia connivens;-;-;-;-;-;-;;;(Dicks.) Lindb.;;;Cephalozia connivens;OXY
 bryophytes;Cephaloziaceae;ceph ozia spec ies;Cephalozia sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Cephaloziaceae;ceph elac;Cephaloziella elachista;-;-;-;-;-;-;;;(J.B.Jack ex Gottsche & Rabenh.) Schiffn.;;;;
 bryophytes;Cephaloziaceae;ceph ella spec ies;Cephaloziella sp.;-;-;-;-;-;-;;;;;;;
@@ -4575,8 +4575,8 @@ bryophytes;Dicranaceae;dich palu;Dichodontium palustre;-;-;-;-;-;-;;;(Dicks.) M.
 bryophytes;Dicranaceae;dich pell aggr;Dichodontium pellucidum agg.;-;-;-;-;-;-;;;;;;;
 bryophytes;Dicranaceae;dich pell;Dichodontium pellucidum;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
 bryophytes;Dicranaceae;dicr cerv;Dicranella cerviculata;-;-;-;-;-;-;;;;;;;
-bryophytes;Dicranaceae;dicr hete;Dicranella heteromalla;-;-;-;-;-;-;;;(Hedw.) Schimp. ;;;;
-bryophytes;Dicranaceae;dicr vari;Dicranella varia;-;-;-;-;-;-;;;(Hedw.) Schimp. ;;;;
+bryophytes;Dicranaceae;dicr hete;Dicranella heteromalla;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
+bryophytes;Dicranaceae;dicr vari;Dicranella varia;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
 bryophytes;Dicranaceae;dicr denu;Dicranodontium denudatum;-;-;-;-;-;-;;;(Brid.) E.Britton;;;;
 bryophytes;Dicranaceae;dicr cris;Dicranoweisia crispula;-;-;-;-;-;-;;;(Hedw.) Lindb. ex Milde;;;;
 bryophytes;Dicranaceae;dicr bonj;Dicranum bonjeanii;8;3;6;7;7;n.a.;;;De Not.;;;Dicranum bonjeanii;SCH
@@ -4609,12 +4609,12 @@ bryophytes;Amblystegiaceae;drep adun;Drepanocladus aduncus;-;-;-;-;-;-;;;(Hedw.)
 bryophytes;Amblystegiaceae;drep spec ies;Drepanocladus sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Encalyptaceae;enca alpi;Encalypta alpina;-;-;-;-;-;-;;;Sm.;;;;
 bryophytes;Encalyptaceae;enca cili;Encalypta ciliata;-;-;-;-;-;-;;;Hedw.;;;;
-bryophytes;Encalyptaceae;enca rhat;Encalypta rhaptocarpa;-;-;-;-;-;-;;;Schwägr.;;;Encalypta rhaptocarpa;SED
+bryophytes;Encalyptaceae;enca rhap;Encalypta rhaptocarpa;-;-;-;-;-;-;;;Schwägr.;;;Encalypta rhaptocarpa;SED
 bryophytes;Encalyptaceae;enca spec ies;Encalypta sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Encalyptaceae;enca stre;Encalypta streptocarpa;-;-;-;-;-;-;;;Hedw.;;;Encalypta streptocarpa;ASP+POD
 bryophytes;Encalyptaceae;enca vulg;Encalypta vulgaris;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Entodontaceae;ento conc;Entodon concinnus;-;-;-;-;-;-;;;(De Not.) Paris;;;Entodon concinnus;FES
-bryophytes;Pottiaceae;eucl vert;Eucladium verticillatum;-;-;-;-;-;-;;; (With.) Bruch & Schimp.;;;Eucladium verticillatum;ADI+MON
+bryophytes;Pottiaceae;eucl vert;Eucladium verticillatum;-;-;-;-;-;-;;;(With.) Bruch & Schimp.;;;Eucladium verticillatum;ADI+MON
 bryophytes;Brachytheciaceae;eurh pulc prae;Eurhynchiastrum pulchellum var. praecox;-;-;-;-;-;-;;;(Hedw.) Ochyra & Żarnowiec;;;;
 bryophytes;Brachytheciaceae;eurh angu;Eurhynchium angustirete;-;-;-;-;-;-;;;(Broth.) T.J.Kop.;;;;
 bryophytes;Brachytheciaceae;eurh stri;Eurhynchium striatum;-;-;-;-;-;-;;;(Schreb. ex Hedw.) Schimp.;;;;
@@ -4629,7 +4629,7 @@ bryophytes;Jubulaceae;frul frag;Frullania fragilifolia;-;-;-;-;-;-;;;(Taylor) Go
 bryophytes;Jubulaceae;frul tama;Frullania tamarisci;7;3;4;4;5;n.a.;Karrer;;(L.) Dumort.;;;Frullania tamarisci;POD
 bryophytes;Funariaceae;funa hygr;Funaria hygrometrica;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Grimmiaceae;grim funa;Grimmia funalis;-;-;-;-;-;-;;;(Schwägr.) Bruch & Schimp.;;;;
-bryophytes;Grimmiaceae;grim hart;Grimmia hartmanii;-;-;-;-;-;-;;;Schimp. ;;;;
+bryophytes;Grimmiaceae;grim hart;Grimmia hartmanii;-;-;-;-;-;-;;;Schimp.;;;;
 bryophytes;Grimmiaceae;grim pulv;Grimmia pulvinata;-;-;-;-;-;-;;;(Timm. ex Hedw.) Sm.;;;;
 bryophytes;Grimmiaceae;grim sess;Grimmia sessitana;-;-;-;-;-;-;;;De Not.;;;;
 bryophytes;Grimmiaceae;grim spec ies;Grimmia sp.;-;-;-;-;-;-;;;;;;;
@@ -4645,8 +4645,8 @@ bryophytes;Brachytheciaceae;homa lute;Homalothecium lutescens;-;-;-;-;-;-;;;(Hed
 bryophytes;Brachytheciaceae;homa phil;Homalothecium philippeanum;-;-;-;-;-;-;;;(Spruce) Schimp.;;;;
 bryophytes;Brachytheciaceae;homa seri;Homalothecium sericeum;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;Homalothecium sericeum;ASP
 bryophytes;Brachytheciaceae;homa spec ies;Homalothecium sp.;-;-;-;-;-;-;;;;;;;
-bryophytes;Hookeriaceae;hook luce;Hookeria lucens;-;-;-;-;-;-;;;(Hedw.) Sm. ;;;;
-bryophytes;Amblystegiaceae;hygr luri;Hygrohypnum luridum;-;-;-;-;-;-;;;(Hedw.) Jenn. ;;;Hygrohypnum luridum;MON
+bryophytes;Hookeriaceae;hook luce;Hookeria lucens;-;-;-;-;-;-;;;(Hedw.) Sm.;;;;
+bryophytes;Amblystegiaceae;hygr luri;Hygrohypnum luridum;-;-;-;-;-;-;;;(Hedw.) Jenn.;;;Hygrohypnum luridum;MON
 bryophytes;Hylocomiaceae;hylo pyre;Hylocomium pyrenaicum;-;-;-;-;-;-;;;(Spruce) Lindb.;;;;
 bryophytes;Hylocomiaceae;hylo sple;Hylocomium splendens;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;Hylocomium splendens;PIC+POD
 bryophytes;Pottiaceae;hyme recu recu;Hymenostylium recurvirostrum var. recurvirostrum;-;-;-;-;-;-;;;(Hedw.) Dixon;;;Hymenostylium recurvirostrum;ADI
@@ -4657,7 +4657,7 @@ bryophytes;Hypnaceae;hypn cupr;Hypnum cupressiforme;-;-;-;-;-;-;;;;;;;
 bryophytes;Hypnaceae;hypn cupr slat;Hypnum cupressiforme s.lat.;-;-;-;-;-;-;;;;;;;
 bryophytes;Hypnaceae;hypn cupr cupr;Hypnum cupressiforme var. cupressiforme;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Hypnaceae;hypn cupr lacu;Hypnum cupressiforme var. lacunosum;-;-;-;-;-;-;;;Brid.;;;Hypnum cupressiforme var. lacunosum;COR+FES+SED
-bryophytes;Hypnaceae;hynu cupr subj;Hypnum cupressiforme var. subjulaceum;-;-;-;-;-;-;;;Molendo;;;;
+bryophytes;Hypnaceae;hypn cupr subj;Hypnum cupressiforme var. subjulaceum;-;-;-;-;-;-;;;Molendo;;;;
 bryophytes;Hypnaceae;hypn lind;Hypnum lindbergii;-;-;-;-;-;-;;;Mitt.;;;;
 bryophytes;Hypnaceae;hypn jutl;Hypnum jutlandicum;-;-;-;-;-;-;;;Holmen & E.Warncke;;;Hypnum jutlandicum;NAR
 bryophytes;Hypnaceae;hypn pall slat;Hypnum pallescens s.lat.;-;-;-;-;-;-;;;;;;;
@@ -4674,7 +4674,7 @@ bryophytes;Brachytheciaceae;isot alop;Isothecium alopecuroides;5;4;6;5;6;n.a.;Ka
 bryophytes;Brachytheciaceae;isot myos myos;Isothecium myosuroides ssp. myosuroides;-;-;-;-;-;-;;;Brid.;;;Isothecium myosuroides;POD
 bryophytes;Jungermanniaceae;jung atro;Jungermannia atrovirens;-;-;-;-;-;-;;;Dumort.;;;;
 bryophytes;Jungermanniaceae;jung conf;Jungermannia confertissima;-;-;-;-;-;-;;;Nees;;;;
-bryophytes;Jungermanniaceae;jung hyla;Jungermannia hyalina;-;-;-;-;-;-;;;Lyel;;;;
+bryophytes;Jungermanniaceae;jung hyal;Jungermannia hyalina;-;-;-;-;-;-;;;Lyel;;;;
 bryophytes;Jungermanniaceae;jung leia;Jungermannia leiantha;-;-;-;-;-;-;;;Grolle;;;;
 bryophytes;Jungermanniaceae;jung obov;Jungermannia obovata;-;-;-;-;-;-;;;Nees;;;;
 bryophytes;Jungermanniaceae;jung spec ies;Jungermannia sp.;-;-;-;-;-;-;;;;;;;
@@ -4695,10 +4695,10 @@ bryophytes;Dicranaceae;leuc glau;Leucobryum glaucum;-;-;-;-;-;-;;;(Hedw.) Ångst
 bryophytes;Dicranaceae;leuc juni;Leucobryum juniperoideum;-;-;-;-;-;-;;;(Brid.) Müll.Hal.;;;;
 bryophytes;Leucodontaceae;leuc sciu;Leucodon sciuroides;-;-;-;-;-;-;;;(Hedw.) Schwägr.;;;;
 bryophytes;Lophocoleaceae;loph bide;Lophocolea bidentata;-;-;-;-;-;-;;;(L.) Dumort.;;;Lophocolea bidentata;GER
-bryophytes;Lophocoleaceae;lopc hete;Lophocolea heterophylla;-;-;-;-;-;-;;;(Schrad.) Dumort.;;;;
+bryophytes;Lophocoleaceae;loph hete;Lophocolea heterophylla;-;-;-;-;-;-;;;(Schrad.) Dumort.;;;;
 bryophytes;Lophocoleaceae;loph mino;Lophocolea minor;-;-;-;-;-;-;;;Nees;;;;
 bryophytes;Jungermanniaceae;loph exci;Lophozia excisa;-;-;-;-;-;-;;;(Dicks.) Dumort.;;;;
-bryophytes;Jungermanniaceae;loph bicr;Lophozia bicrenata;-;-;-;-;-;-;;;(Schmidel ex Hoffm.) Dumort. ;;;;
+bryophytes;Jungermanniaceae;loph bicr;Lophozia bicrenata;-;-;-;-;-;-;;;(Schmidel ex Hoffm.) Dumort.;;;;
 bryophytes;Jungermanniaceae;loph laxa;Lophozia laxa;-;-;-;-;-;-;;;(Lindb.) Grolle;;;;
 bryophytes;Jungermanniaceae;loph obtu;Lophozia obtusa;-;-;-;-;-;-;;;(Lindb.) A.Evans;;;;
 bryophytes;Jungermanniaceae;loph spec ies;Lophozia sp.;-;-;-;-;-;-;;;;;;;
@@ -4718,7 +4718,7 @@ bryophytes;Mniaceae;mniu lyco;Mnium lycopodioides;-;-;-;-;-;-;;;Schwägr.;;;;
 bryophytes;Mniaceae;mniu marg;Mnium marginatum;-;-;-;-;-;-;;;(Dicks.) P.Beauv.;;;;
 bryophytes;Mniaceae;mniu spec ies;Mnium sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Mniaceae;mniu spin;Mnium spinosum;-;-;-;-;-;-;;;(Voit) Schwägr.;;;;
-bryophytes;Mniaceae;mniu stell;Mnium stellare;-;-;-;-;-;-;;;Reichard ex Hedw.;;;;
+bryophytes;Mniaceae;mniu stel;Mnium stellare;-;-;-;-;-;-;;;Reichard ex Hedw.;;;;
 bryophytes;Mniaceae;mniu thom;Mnium thomsonii;-;-;-;-;-;-;;;Schimp.;;;;
 bryophytes;Mniaceae;myli anom;Mylia anomala;-;-;-;-;-;-;;;(Hook.) Gray;;;;
 bryophytes;Theliaceae;myur jula;Myurella julacea;-;-;-;-;-;-;;;(Schwägr.) Schimp.;;;;
@@ -4799,7 +4799,7 @@ bryophytes;Polytrichaceae;poly long;Polytrichum longisetum;-;-;-;-;-;-;;;Sw. ex 
 bryophytes;Polytrichaceae;poly peri;Polytrichum perigoniale;-;-;-;-;-;-;;;Michx.;;;;
 bryophytes;Polytrichaceae;poly pili;Polytrichum piliferum;-;-;-;-;-;-;;;Schreb. ex Hedw.;;;Polytrichum piliferum;COR+SED
 bryophytes;Polytrichaceae;poly sexa;Polytrichum sexangulare;-;-;-;-;-;-;;;Flörke ex Brid.;;;;
-bryophytes;Polytrichaceae;poly stri;Polytrichum strictum;-;-;-;-;-;-;;;Menzies ex Brid. ;;;Polytrichum strictum;OXY
+bryophytes;Polytrichaceae;poly stri;Polytrichum strictum;-;-;-;-;-;-;;;Menzies ex Brid.;;;Polytrichum strictum;OXY
 bryophytes;Polytrichaceae;poly spec ies;Polytrichum sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Porellaceae;pore cord;Porella cordaeana;-;-;-;-;-;-;;;(Huebener) Moore;;;;
 bryophytes;Porellaceae;pore plat;Porella platyphylla;-;-;-;-;-;-;;;(L.) Pfeiff.;;;Porella platyphylla;POD
@@ -4871,7 +4871,7 @@ bryophytes;Brachytheciaceae;scle puru;Scleropodium purum;-;-;-;-;-;-;;;(L. ex He
 bryophytes;Amblystegiaceae;scor coss;Scorpidium cossonii;-;-;-;-;-;-;;;(Schimp.) Hedenäs;;;Scorpidium cossonii;SCH
 bryophytes;Amblystegiaceae;scor revo;Scorpidium revolvens;-;-;-;-;-;-;;;(Sw. ex anon.) Rubers;Drepanocladus revolvens;;Scorpidium revolvens;SCH
 bryophytes;Amblystegiaceae;scor scor;Scorpidium scorpioides;-;-;-;-;-;-;;;(L. ex Hedw.) Limpr.;;;Scorpidium scorpioides;SCH
-bryophytes;Sphagnaceae;spha affi;Sphagnum affine;-;-;-;-;-;-;;;Renauld & Cardot;;Verwandtes Torfmoos;Sphagnum imbricatum;SCH
+bryophytes;Sphagnaceae;spha affi;Sphagnum affine;-;-;-;-;-;-;;;Renauld & Cardot;;Verwandtes Torfmoos;Sphagnum affine;OXY
 bryophytes;Sphagnaceae;spha angu;Sphagnum angustifolium;-;-;-;-;-;-;;;(C.E.O.Jensen ex Russow) C.E.O.Jensen;;;Sphagnum angustifolium;OXY
 bryophytes;Sphagnaceae;spha auri;Sphagnum auriculatum;-;-;-;-;-;-;;;Schimp.;;;Sphagnum auriculatum;SCH
 bryophytes;Sphagnaceae;spha aust;Sphagnum austinii;-;-;-;-;-;-;;;Sull.;;;Sphagnum austinii;OXY
@@ -4887,7 +4887,7 @@ bryophytes;Sphagnaceae;spha fusc;Sphagnum fuscum;-;-;-;-;-;-;;;(Schimp.) H.Kling
 bryophytes;Sphagnaceae;spha girg;Sphagnum girgensohnii;-;-;-;-;-;-;;;Russow;;Girgensons Torfmoos;;
 bryophytes;Sphagnaceae;spha inun;Sphagnum inundatum;-;-;-;-;-;-;;;Russow;;;Sphagnum inundatum;SCH
 bryophytes;Sphagnaceae;spha lind;Sphagnum lindbergii;-;-;-;-;-;-;;;Schimp. ex Lindb.;;;Sphagnum lindbergii;SCH
-bryophytes;Sphagnaceae;spha mage;Sphagnum magellanicum;-;-;-;-;-;-;;;Brid.  ;;;Sphagnum magellanicum;OXY
+bryophytes;Sphagnaceae;spha mage;Sphagnum magellanicum;-;-;-;-;-;-;;;Brid.;;;Sphagnum magellanicum;OXY
 bryophytes;Sphagnaceae;spha maju;Sphagnum majus;-;-;-;-;-;-;;;(Russow) C.E.O.Jensen;;;;
 bryophytes;Sphagnaceae;spha moll;Sphagnum molle;-;-;-;-;-;-;;;Sull.;;;Sphagnum molle;OXY+SCH
 bryophytes;Sphagnaceae;spha obtu;Sphagnum obtusum;-;-;-;-;-;-;;;Warnst.;;;Sphagnum obtusum;SCH
@@ -4898,22 +4898,22 @@ bryophytes;Sphagnaceae;spha quin;Sphagnum quinquefarium;-;-;-;-;-;-;;;(Lindb. ex
 bryophytes;Sphagnaceae;spha ripa;Sphagnum riparium;-;-;-;-;-;-;;;Ångstr.;;;Sphagnum riparium;PIC+SCH
 bryophytes;Sphagnaceae;spha rube;Sphagnum rubellum;-;-;-;-;-;-;;;Wilson;;;Sphagnum rubellum;OXY
 bryophytes;Sphagnaceae;spha russ;Sphagnum russowii;-;-;-;-;-;-;;;Warnst.;;;Sphagnum russowii;OXY+PIC+SCH
-bryophytes;Sphagnaceae;spha sect acut;Sphagnum Sectio Acutifolia;-;-;-;-;-;-;;;;;;;
-bryophytes;Sphagnaceae;spha sect cusp;Sphagnum Sectio Cuspidata;-;-;-;-;-;-;;;;;;;
-bryophytes;Sphagnaceae;spha sect rigi;Sphagnum Sectio Rigida;-;-;-;-;-;-;;;;;;;
-bryophytes;Sphagnaceae;spha sect spha;Sphagnum Sectio Sphagnum;-;-;-;-;-;-;;;;;;;
-bryophytes;Sphagnaceae;spha sect squa;Sphagnum Sectio Squrrosa;-;-;-;-;-;-;;;;;;;
+bryophytes;Sphagnaceae;spha sect acut;Sphagnum sect. Acutifolia;-;-;-;-;-;-;;;;;;;
+bryophytes;Sphagnaceae;spha sect cusp;Sphagnum sect. Cuspidata;-;-;-;-;-;-;;;;;;;
+bryophytes;Sphagnaceae;spha sect rigi;Sphagnum sect. Rigida;-;-;-;-;-;-;;;;;;;
+bryophytes;Sphagnaceae;spha sect spha;Sphagnum sect. Sphagnum;-;-;-;-;-;-;;;;;;;
+bryophytes;Sphagnaceae;spha sect squa;Sphagnum sect. Squarrosa;-;-;-;-;-;-;;;;;;;
 bryophytes;Sphagnaceae;spha sect subs;Sphagnum Sectio Subsecunda;-;-;-;-;-;-;;;;;;;
 bryophytes;Sphagnaceae;spha spec ies;Sphagnum sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Sphagnaceae;spha squa;Sphagnum squarrosum;-;-;-;-;-;-;;;Crome;;;Sphagnum squarrosum;ALN+SCH
 bryophytes;Sphagnaceae;spha subn;Sphagnum subnitens;-;-;-;-;-;-;;;Russow & Warnst.;;;Sphagnum subnitens;SCH
-bryophytes;Sphagnaceae;spha subs;Sphagnum subsecundum;-;-;-;-;-;-;;;Nees ;;;Sphagnum subsecundum;SCH
+bryophytes;Sphagnaceae;spha subs;Sphagnum subsecundum;-;-;-;-;-;-;;;Nees;;;Sphagnum subsecundum;SCH
 bryophytes;Sphagnaceae;spha tene;Sphagnum tenellum;-;-;-;-;-;-;;;(Brid.) Pers. ex Brid.;;;Sphagnum tenellum;OXY
 bryophytes;Sphagnaceae;spha tere;Sphagnum teres;9;x;6;7;3;n.a.;Karrer;;(Schimp.) Ångstr.;;;Sphagnum teres;SCH
 bryophytes;Sphagnaceae;spha warn;Sphagnum warnstorfii;-;-;-;-;-;-;;;Russow;;;Sphagnum warnstorfii;SCH
-bryophytes;Splachnaceae;spla spha;Splachnum sphaericum;-;-;-;-;-;-;;;L.f. ex Hedw. ;;;;
+bryophytes;Splachnaceae;spla spha;Splachnum sphaericum;-;-;-;-;-;-;;;L.f. ex Hedw.;;;;
 bryophytes;Pottiaceae;steg lati slat;Stegonia latifolia s.lat.;-;-;-;-;-;-;;;;;;Stegonia latifolia;SAX
-bryophytes;Pottiaceae;steg lati lati;Stegonia latifolia var. latifolia ;-;-;-;-;-;-;;;(Schwägr.) Venturi ex Broth.;;;Stegonia latifolia;SAX
+bryophytes;Pottiaceae;steg lati lati;Stegonia latifolia var. latifolia;-;-;-;-;-;-;;;(Schwägr.) Venturi ex Broth.;;;Stegonia latifolia;SAX
 bryophytes;Pottiaceae;steg lati pili;Stegonia latifolia var. pilifera;-;-;-;-;-;-;;;(Brid.) Broth.;;;Stegonia latifolia;SAX
 bryophytes;Amblystegiaceae;stra stra;Straminergon stramineum;-;-;-;-;-;-;;;(Dicks. ex Brid.) Hedenäs;Calliergon stramineum (Dicks. ex Brid.) Kindb.;;Straminergon stramineum;SCH
 bryophytes;Pottiaceae;synt calc;Syntrichia calcicola;-;-;-;-;-;-;;;J.J.Amann;;;Syntrichia calcicola;SED
@@ -4937,7 +4937,7 @@ bryophytes;Pottiaceae;tort frag;Tortella fragilis;-;-;-;-;-;-;;;(Hook. & Wilson)
 bryophytes;Pottiaceae;tort incl;Tortella inclinata;-;-;-;-;-;-;;;(R.Hedw.) Limpr.;;;Tortella inclinata;SED
 bryophytes;Pottiaceae;tort spec;Tortella sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Pottiaceae;tort tort;Tortella tortuosa;5;x;6;4;8;n.a.;Karrer;;(Ehrh. ex Hedw.) Limpr.;;;Tortella tortuosa;ASP+POD
-bryophytes;Trichocoleaceae;tric tome;Trichocolea tomentella;-;-;-;-;-;-;;;(Ehrh.) Dumort. ;;;Trichocolea tomentella;ALN+MON
+bryophytes;Trichocoleaceae;tric tome;Trichocolea tomentella;-;-;-;-;-;-;;;(Ehrh.) Dumort.;;;Trichocolea tomentella;ALN+MON
 bryophytes;Pottiaceae;tric cris;Trichostomum crispulum;-;-;-;-;-;-;;;Bruch;;;Trichostomum crispulum;SED
 bryophytes;Pottiaceae;tric viri;Trichostomum viridulum;-;-;-;-;-;-;;;Bruch;;;;
 bryophytes;Jungermanniaceae;trit poli;Tritomaria polita;-;-;-;-;-;-;;;(Nees) Jörg.;;;;
@@ -4953,7 +4953,7 @@ bryophytes;Pottiaceae;weis cont;Weissia controversa;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Pottiaceae;weis spec ies;Weissia sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;;bryo unde;undeterminded bryophytes;-;-;-;-;-;-;;;L.;;;;
 bryophytes;;unde bryo;undetermined bryophyte(s);-;-;-;-;-;-;;;L.;;;;
-bryophytes;;jung ales;Jungermanniales ;-;-;-;-;-;-;;;;;;;
+bryophytes;;jung ales;Jungermanniales;-;-;-;-;-;-;;;;;;;
 bryophytes;;metz ales;Metzgeriales;-;-;-;-;-;-;;;;;;;
 Algae;;unde alga;undetermined algae(s);-;-;-;-;-;-;;;L.;;;;
 Algae;Oedogoniaceae;oedo spec ies;Oedogonium sp.;-;-;-;-;-;-;;;Link;;;;

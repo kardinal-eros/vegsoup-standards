@@ -24,7 +24,7 @@ Achillea macrophylla,Achillea macrophylla
 Achillea millefolium agg.,Achillea millefolium subsp. millefolium
 Achillea millefolium s.str.,Achillea millefolium subsp. millefolium
 Achillea millefolium ssp. sudetica,Achillea millefolium subsp. sudetica
-Achillea moschata,Achillea erba-rotta subsp. moschata 
+Achillea moschata,Achillea erba-rotta subsp. moschata
 Achillea nobilis (s.lat.),Achillea nobilis subsp. nobilis
 Achillea oxyloba,Achillea oxyloba subsp. oxyloba
 Achillea pannonica,Achillea pannonica
@@ -72,7 +72,7 @@ Ageratum houstonianum,
 Agrimonia eupatoria,Agrimonia eupatoria
 Agrimonia procera,Agrimonia procera
 Agrostemma githago,Agrostemma githago subsp. githago
-Agrostis agrostiflora,Agrostis schraderiana 
+Agrostis agrostiflora,Agrostis schraderiana
 Agrostis alpina s.str.,Agrostis alpina
 Agrostis canina s.str.,Agrostis canina subsp. canina
 Agrostis capillaris,Agrostis capillaris
@@ -249,7 +249,7 @@ Antennaria carpatica,Antennaria carpatica
 Antennaria dioica,Antennaria dioica
 Anthelia juratzkana,Anthelia juratzkana
 Anthemis arvensis ssp. arvensis,Anthemis arvensis subsp. arvensis
-Anthemis austriaca,Cota austriaca 
+Anthemis austriaca,Cota austriaca
 Anthemis cotula,Anthemis cotula
 Anthemis montana,Anthemis cretica subsp. carpatica
 Anthemis ruthenica,Anthemis ruthenica
@@ -752,7 +752,7 @@ Carex polyphylla,Carex divulsa subsp. leersii
 Carex praecox,Carex praecox
 Carex pseudocyperus,Carex pseudocyperus
 Carex pulicaris,Carex pulicaris
-Carex punctata,Carex punctata
+Carex punctata,Carex punctata var. laevicaulis
 Carex randalpina,Carex randalpina
 Carex remota ssp. remota,Carex remota
 Carex riparia,Carex riparia
@@ -821,7 +821,7 @@ Cephalanthera damasonium,Cephalanthera damasonium
 Cephalanthera longifolia,Cephalanthera longifolia
 Cephalanthera rubra,Cephalanthera rubra
 Cephalaria gigantea,Cephalaria gigantea
-Cephalozia connivens ,Cephalozia connivens
+Cephalozia connivens,Cephalozia connivens
 Cephalozia loitlesbergeri,Cephalozia loitlesbergeri
 Cerastium alpinum agg.,
 Cerastium alpinum s.str.,Cerastium alpinum subsp. alpinum
@@ -880,7 +880,7 @@ Chamaemelum nobile,Chamaemelum nobile
 Chamorchis alpina,Chamorchis alpina
 Chara rudis,
 Chelidonium majus,Chelidonium majus
-Chenopodium album s.lat.,
+Chenopodium album s.lat.,Chenopodium album subsp. album
 Chenopodium album ssp. album,Chenopodium album subsp. album
 Chenopodium album ssp. borbasii,Chenopodium album subsp. borbasii
 Chenopodium album ssp. pedunculare,Chenopodium album subsp. pedunculare
@@ -1412,7 +1412,7 @@ Euphorbia dulcis ssp. incompta,Euphorbia dulcis
 Euphorbia esula s.str.,Euphorbia esula subsp. esula
 Euphorbia exigua,Euphorbia exigua
 Euphorbia falcata s.str.,Euphorbia falcata
-Euphorbia glareosa,Euphorbia nicaeensis
+Euphorbia glareosa,Euphorbia nicaeensis subsp. glareosa
 Euphorbia helioscopia,Euphorbia helioscopia
 Euphorbia humifusa,Euphorbia humifusa
 Euphorbia lathyris,Euphorbia lathyris
@@ -2267,7 +2267,7 @@ Malva verticillata,Malva verticillata
 Marrubium peregrinum,Marrubium peregrinum
 Marrubium vulgare,Marrubium vulgare
 Marsilea quadrifolia,Marsilea quadrifolia
-Matricaria chamomilla,
+Matricaria chamomilla,Matricaria recutita
 Matricaria discoidea,Matricaria discoidea
 Matteuccia struthiopteris,Matteuccia struthiopteris
 Mauranthemum paludosum,Mauranthemum paludosum subsp. paludosum
@@ -2820,8 +2820,8 @@ Potamogeton natans,Potamogeton natans
 Potamogeton nodosus,Potamogeton nodosus
 Potamogeton obtusifolius,Potamogeton obtusifolius
 Potamogeton pectinatus s.lat.,
-Potamogeton pectinatus ssp. balatonicus,Potamogeton filiformis
-Potamogeton pectinatus ssp. pectinatus,Potamogeton filiformis
+Potamogeton pectinatus ssp. balatonicus,Stuckenia pectinata
+Potamogeton pectinatus ssp. pectinatus,Stuckenia pectinata
 Potamogeton perfoliatus,Potamogeton perfoliatus
 Potamogeton polygonifolius,Potamogeton polygonifolius
 Potamogeton praelongus,Potamogeton praelongus
@@ -3640,7 +3640,7 @@ Stachys recta ssp. recta,Stachys recta subsp. recta
 Stachys sylvatica,Stachys sylvatica
 Staphylea pinnata,Staphylea pinnata
 Stegonia latifolia s.lat.,Stegonia latifolia
-Stegonia latifolia var. latifolia ,Stegonia latifolia
+Stegonia latifolia var. latifolia,Stegonia latifolia
 Stegonia latifolia var. pilifera,Stegonia latifolia
 Stellaria alsine,Stellaria alsine
 Stellaria aquatica,Stellaria aquatica
@@ -3856,10 +3856,10 @@ Trisetum flavescens ssp. flavescens,Trisetum flavescens subsp. flavescens
 Trisetum spicatum ssp. ovatipanicuatum,Trisetum spicatum
 Triticosecale rimpaui,
 Triticum aestivum s.lat.,
-Triticum dicoccon,
+Triticum dicoccon,Triticum turgidum subsp. dicoccon
 Triticum monococcum,Triticum monococcum
-Triticum spelta,
-Triticum turgidum,
+Triticum spelta,Triticum aestivum subsp. spelta
+Triticum turgidum,Triticum turgidum subsp. turgidum
 Trollius europaeus,Trollius europaeus
 Tropaeolum majus,Tropaeolum majus
 Tsuga canadensis,
