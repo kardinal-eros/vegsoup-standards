@@ -33,7 +33,7 @@ y <- read.csv2("red list vascular plants hohla 2009.csv", colClasses = "characte
 x$rl <- y$rl[match(x$abbr, y$abbr)]
 ```
 
-The explanations below were partly inferred from the content of the files. The publications are authoritative.
+The explanations below were inferred from the publication.
 
 ## Schratt-Ehrendorfer et al. 2022
 
