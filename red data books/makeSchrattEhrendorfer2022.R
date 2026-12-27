@@ -23,7 +23,7 @@ decode.dot <- function (i) {
 	x2[ 1, ] <- gsub("●", "#", x2)  # recode dot
 	x2[ 1, ] <- gsub("†", "+", x2) # recode dagger	
 	
-	x3 <- i[ c("responsibility", "distribution", "lifeform") ]
+	x3 <- i[ c("responsibility", "distribution", "lifeform", "abbr", "match") ]
 	
 	r <- cbind(x0, x1, x2, x3)
 	return(r)
