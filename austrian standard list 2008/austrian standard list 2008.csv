@@ -4483,298 +4483,778 @@ lichen;Xylographaceae;xylo viti;Xylographa vitiligo;-;-;-;-;-;-;;;(Ach.) Laundon
 bryophytes;Thuidiaceae;abie abie slat;Abietinella abietina s.lat.;-;-;-;-;-;-;;;;;;Abietinella abietina;FES+SED
 bryophytes;Thuidiaceae;abie abie hyst;Abietinella abietina var. hystricosa;-;-;-;-;-;-;;;(Mitt.) Sakurai;;;Abietinella abietina;FES+SED
 bryophytes;Thuidiaceae;abie abie abie;Abietinella abietina var. abietina;-;-;-;-;-;-;;;(L. ex Hedw.) M.Fleisch. var. abietina;;;Abietinella abietina;FES+SED
-bryophytes;Amblystegiaceae;ambl subt;Amblystegiella subtile;-;-;-;-;-;-;;;Hedw.) Schimp.;;;;
+bryophytes;Pottiaceae;acau muti;Acaulon muticum;-;-;-;-;-;-;;;(Hedw.) Müll.Hal.;;;;
+bryophytes;Pottiaceae;acau triq;Acaulon triquetrum;-;-;-;-;-;-;;;(Spruce) Müll.Hal.;;;;
+bryophytes;Neckeraceae;alle bess;Alleniella besseri;-;-;-;-;-;-;;;(Lobarz.) S.Olsson, Enroth & D.Quandt;;;;
+bryophytes;Neckeraceae;alle comp;Alleniella complanata;-;-;-;-;-;-;;;(Hedw.) S.Olsson, Enroth & D.Quandt;;;;
+bryophytes;Pottiaceae;aloi aloi;Aloina aloides;-;-;-;-;-;-;;;(Koch ex Schultz) Kindb.;;;;
+bryophytes;Pottiaceae;aloi ambi;Aloina ambigua;-;-;-;-;-;-;;;(Bruch & Schimp.) Limpr.;;;;
+bryophytes;Pottiaceae;aloi brev;Aloina brevirostris;-;-;-;-;-;-;;;(Hook. & Grev.) Kindb.;;;;
+bryophytes;Pottiaceae;aloi obli;Aloina obliquifolia;-;-;-;-;-;-;;;(Müll.Hal.) Broth.;;;;
+bryophytes;Pottiaceae;aloi rigi;Aloina rigida;-;-;-;-;-;-;;;(Hedw.) Limpr.;;;;
+bryophytes;Meesiaceae;ambl deal;Amblyodon dealbatus;-;-;-;-;-;-;;;(Hedw.) P.Beauv.;;;;
+bryophytes;Amblystegiaceae;ambl subt;Pseudoamblystegium subtile;-;-;-;-;-;-;;;(Hedw.) Vanderp. & Hedenäs;Amblystegiella subtile Hedw.) Schimp.;;;
 bryophytes;Amblystegiaceae;ambl serp;Amblystegium serpens;-;-;-;-;-;-;;;(L. ex Hedw.) Schimp.;;;;
-bryophytes;Amblystegiaceae;ambl vari;Amblystegium varium;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
+bryophytes;Amblystegiaceae;hygr vari slat;Hygroamblystegium varium s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Amblystegiaceae;ambl vari;Hygroamblystegium varium var. varium;-;-;-;-;-;-;;;Vanderpoorten & Hedenäs;Amblystegium varium (Hedw.) Lindb.;;;
+bryophytes;Orthotrichaceae;amph lapp;Amphidium lapponicum;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
 bryophytes;Orthotrichaceae;amph moug;Amphidium mougeotii;-;-;-;-;-;-;;;(Schimp.) Schimp.;;;Amphidium mougeotii;ASP
+bryophytes;Amblystegiaceae;anac spla;Anacamptodon splachnoides;-;-;-;-;-;-;;;(Froel. ex Brid.) Brid.;;;;
 bryophytes;Anastrophyllaceae;anas orca;Anastrepta orcadensis;-;-;-;-;-;-;;;(Hook.) Schiffn.;;;;
-bryophytes;Anastrophyllaceae;anas minu;Anastrophyllum minutum;-;-;-;-;-;-;;;(Schreb.) R.M.Schust.;;;;
+bryophytes;Anastrophyllaceae;anas assi;Anastrophyllum assimile;-;-;-;-;-;-;;;(Mitt.) Steph.;;;;
+bryophytes;Anastrophyllaceae;anas mich;Anastrophyllum michauxii;-;-;-;-;-;-;;;(F.Weber) H.Buch;;;;
+bryophytes;Anastrophyllaceae;anas minu;Sphenolobus minutus;-;-;-;-;-;-;;;(Schreb. ex D.Crantz) Berggr.;Anastrophyllum minutum (Schreb.) R.M.Schust.;;;
+bryophytes;Andreaeaceae;andr cras;Andreaea crassinervia;-;-;-;-;-;-;;;Bruch;;;;
+bryophytes;Andreaeaceae;andr frig;Andreaea frigida;-;-;-;-;-;-;;;Huebener;;;;
+bryophytes;Andreaeaceae;andr hein;Andreaea heinemannii;-;-;-;-;-;-;;;Hampe & Müll.Hal.;;;;
+bryophytes;Andreaeaceae;andr niva;Andreaea nivalis;-;-;-;-;-;-;;;Hook.;;;;
+bryophytes;Andreaeaceae;andr roth slat;Andreaea rothii s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Andreaeaceae;andr roth falc;Andreaea rothii ssp. falcata;-;-;-;-;-;-;;;(Schimp.) Lindb.;;;;
+bryophytes;Andreaeaceae;andr roth roth;Andreaea rothii ssp. rothii;-;-;-;-;-;-;;;F.Weber & D.Mohr;;;;
+bryophytes;Andreaeaceae;andr rupe;Andreaea rupestris;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Aneuraceae;aneu maxi;Aneura maxima;-;-;-;-;-;-;;;(Schiffn.) Steph.;;;;
+bryophytes;Aneuraceae;aneu mira;Aneura mirabilis;-;-;-;-;-;-;;;(Malmb.) Wickett & Goffinet;;;;
 bryophytes;Aneuraceae;aneu ping;Aneura pinguis;-;-;-;-;-;-;;;(L.) Dumort.;;;Aneura pinguis;ADI
+bryophytes;Pottiaceae;anoe aest;Anoectangium aestivum;-;-;-;-;-;-;;;(Hedw.) Mitt.;;;;
 bryophytes;Pottiaceae;anoe spec ies;Anoectangium sp.;-;-;-;-;-;-;;;;;;;
-bryophytes;Thuidiaceae;anom atte;Anomodon attenuatus;-;-;-;-;-;-;;;(Hedw.) Huebener;;;Anomodon attenuatus;FAG
+bryophytes;Neckeraceae;anom atte;Pseudanomodon attenuatus;-;-;-;-;-;-;;;(Hedw.) Ignatov & Fedosov;Anomodon attenuatus (Hedw.) Huebener;;Anomodon attenuatus;FAG
+bryophytes;Thuidiaceae;anom long;Anomodon longifolius;-;-;-;-;-;-;;;(Schleich. ex Brid.) Hartm.;;;;
+bryophytes;Thuidiaceae;anom ruge;Anomodon rugelii;-;-;-;-;-;-;;;(Müll.Hal.) Keissl.;;;;
 bryophytes;Thuidiaceae;anom viti;Anomodon viticulosus;-;-;-;-;-;-;;;(Hedw.) Hook. & Taylor;;;Anomodon viticulosus;POD
+bryophytes;Antheliaceae;anth jula;Anthelia julacea;-;-;-;-;-;-;;;(L.) Dumort.;;;;
 bryophytes;Antheliaceae;anth jura;Anthelia juratzkana;-;-;-;-;-;-;;;(Limpr.) Trevis.;;;Anthelia juratzkana;HER
-bryophytes;Metzgeriaceae;apom pube;Apometzgeria pubescens;-;-;-;-;-;-;;;(Schrank) Kuwah.;;;;
+bryophytes;Anthocerotaceae;anth agre;Anthoceros agrestis;-;-;-;-;-;-;;;Paton;;;;
+bryophytes;Anthocerotaceae;anth nees;Anthoceros neesii;-;-;-;-;-;-;;;Prosk.;;;;
+bryophytes;Antitrichiaceae;anti curt;Antitrichia curtipendula;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
+bryophytes;Aongstroemiaceae;aong long;Aongstroemia longipes;-;-;-;-;-;-;;;(Sommerf.) Bruch & Schimp.;;;;
+bryophytes;Metzgeriaceae;apom pube;Metzgeria pubescens;-;-;-;-;-;-;;;(Schrank) Raddi;Apometzgeria pubescens (Schrank) Kuwah.;;;
+bryophytes;Archidiaceae;arch alte;Archidium alternifolium;-;-;-;-;-;-;;;(Hedw.) Mitt.;;;;
+bryophytes;Rhabdoweisiaceae;arct fulv;Arctoa fulvella;-;-;-;-;-;-;;;(Dicks.) Bruch & Schimp.;;;;
+bryophytes;Arnelliaceae;arne fenn;Arnellia fennica;-;-;-;-;-;-;;;(Gottsche) Lindb.;;;;
+bryophytes;Aytoniaceae;aste lind;Asterella lindenbergiana;-;-;-;-;-;-;;;(Corda ex Nees) Lindb. ex Arnell;;;;
+bryophytes;Aytoniaceae;aste sacc;Asterella saccata;-;-;-;-;-;-;;;(Wahlenb.) A.Evans;;;;
+bryophytes;Leucobryaceae;atra alpi;Atractylocarpus alpinus;-;-;-;-;-;-;;;(Schimp. ex Milde) Lindb.;;;;
+bryophytes;Polytrichaceae;atri angu;Atrichum angustatum;-;-;-;-;-;-;;;(Brid.) Bruch & Schimp.;;;;
+bryophytes;Polytrichaceae;atri flav;Atrichum flavisetum;-;-;-;-;-;-;;;Mitt.;;;;
+bryophytes;Polytrichaceae;atri tene;Atrichum tenellum;-;-;-;-;-;-;;;(Röhl.) Bruch & Schimp.;;;;
 bryophytes;Polytrichaceae;atri undu;Atrichum undulatum;-;-;-;-;-;-;;;(Hedw.) P.Beauv.;;;;
+bryophytes;Aulacomniaceae;aula andr;Aulacomnium androgynum;-;-;-;-;-;-;;;(Hedw.) Schwägr.;;;;
 bryophytes;Aulacomniaceae;aula palu;Aulacomnium palustre;8;1;6;2;3;n.a.;Karrer;;(Hedw.) Schwägr.;;;Aulacomnium palustre;OXY+SCH
+bryophytes;Aulacomniaceae;aula turg;Aulacomnium turgidum;-;-;-;-;-;-;;;(Wahlenb.) Schwägr.;;;;
 bryophytes;Anastrophyllaceae;barb barb;Barbilophozia barbata;-;-;-;-;-;-;;;(Schmidel ex Schreb.) Loeske;;;;
 bryophytes;Anastrophyllaceae;barb hatc;Barbilophozia hatcheri;-;-;-;-;-;-;;;(A.Evans) Loeske;;;;
-bryophytes;Anastrophyllaceae;barb kunz;Barbilophozia kunzeana;-;-;-;-;-;-;;;(Huebener) Müll.Frib.;;;;
+bryophytes;Anastrophyllaceae;barb kunz;Schljakovia kunzeana;-;-;-;-;-;-;;;(Huebener) Konstant. & Vilnet;Barbilophozia kunzeana (Huebener) Müll.Frib.;;;
 bryophytes;Anastrophyllaceae;barb lyco;Barbilophozia lycopodioides;-;-;-;-;-;-;;;(Wallr.) Loeske;;;Barbilophozia lycopodioides;PIC
 bryophytes;Anastrophyllaceae;barb spec eis;Barbilophozia sp.;-;-;-;-;-;-;;;;;;;
-bryophytes;Pottiaceae;barb croc;Barbula crocea;-;-;-;-;-;-;;;(Brid.) F.Weber & D.Mohr;;;;
-bryophytes;Pottiaceae;barb refl;Barbula reflexa;-;-;-;-;-;-;;;;;;;
-bryophytes;Pottiaceae;barb rigi;Barbula rigidula;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;barb croc;Hydrogonium croceum;-;-;-;-;-;-;;;(Brid.) Jan Kučera;Barbula crocea (Brid.) F.Weber & D.Mohr;;;
+bryophytes;Pottiaceae;barb refl;Didymodon ferrugineus;-;-;-;-;-;-;;;(Schimp. ex Besch.) M.O.Hill;Barbula reflexa;;;
 bryophytes;Pottiaceae;barb ungu;Barbula unguiculata;-;-;-;-;-;-;;;Hedw.;;;Barbula unguiculata;POL
+bryophytes;Bartramiaceae;bart hall;Bartramia halleriana;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Bartramiaceae;bart ithy;Bartramia ithyphylla;-;-;-;-;-;-;;;Brid.;;;;
 bryophytes;Bartramiaceae;bart pomi;Bartramia pomiformis;-;-;-;-;-;-;;;Hedw.;;;Bartramia pomiformis;ASP
+bryophytes;Bartramiaceae;bart subu;Bartramia subulata;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
+bryophytes;Lepidoziaceae;bazz flac;Bazzania flaccida;-;-;-;-;-;-;;;(Dumort.) Grolle;;;;
+bryophytes;Lepidoziaceae;bazz tric;Bazzania tricrenata;-;-;-;-;-;-;;;(Wahlenb.) Lindb.;;;;
 bryophytes;Lepidoziaceae;bazz tril;Bazzania trilobata;-;-;-;-;-;-;;;;;;Bazzania trilobata;PIC
+bryophytes;Anastrophyllaceae;bian undu;Biantheridion undulifolium;-;-;-;-;-;-;;;(Nees) Konstant. & Vilnet;;;;
+bryophytes;Blasiaceae;blas pusi;Blasia pusilla;-;-;-;-;-;-;;;L.;;;;
 bryophytes;Pseudolepicoleaceae;blep tric;Blepharostoma trichophyllum;-;-;-;-;-;-;;;(L.) Dumort.;;;;
-bryophytes;Pseudolepicoleaceae;blep tric brev;Blepharostoma trichophyllum var. brevirete;-;-;-;-;-;-;;;Bryhn & Kaal.;;;;
-bryophytes;Pseudolepicoleaceae;blep tric tric;Blepharostoma trichophyllum var. trichophyllum;-;-;-;-;-;-;;;(L.) Dumort.;;;;
+bryophytes;Pseudolepicoleaceae;blep tric brev;Blepharostoma trichophyllum ssp. brevirete;-;-;-;-;-;-;;;(Bryhn & Kaal.) R.M.Schust.;Blepharostoma trichophyllum var. brevirete Bryhn & Kaal.;;;
+bryophytes;Pseudolepicoleaceae;blep tric tric;Blepharostoma trichophyllum ssp. trichophyllum;-;-;-;-;-;-;;;(L.) Dumort.;Blepharostoma trichophyllum var. trichophyllum (L.) Dumort.;;;
 bryophytes;Seligeriaceae;blin acut;Blindia acuta;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;Blindia acuta;MON
+bryophytes;Seligeriaceae;blin caes;Blindia caespiticia;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Müll.Hal.;;;;
+bryophytes;Seligeriaceae;blin camp;Blindiadelphus campylopodus;-;-;-;-;-;-;;;(Kindb.) Fedosov & Ignatov;;;;
+bryophytes;Seligeriaceae;blin recu;Blindiadelphus recurvatus;-;-;-;-;-;-;;;(Hedw.) Fedosov & Ignatov;;;;
+bryophytes;Ptychomitriaceae;brac tric;Brachydontium trichodes;-;-;-;-;-;-;;;(F.Weber) Milde;;;;
+bryophytes;Brachytheciaceae;brac coll;Brachytheciastrum collinum;-;-;-;-;-;-;;;(Schleich. ex Müll.Hal.) Ignatov & Huttunen;;;;
+bryophytes;Brachytheciaceae;brac trac;Brachytheciastrum trachypodium;-;-;-;-;-;-;;;(Brid.) Ignatov & Huttunen;;;;
 bryophytes;Brachytheciaceae;brac velu;Brachytheciastrum velutinum;-;-;-;-;-;-;;;(L. ex Hedw.) Ignatov & Huttunen;Brachythecium velutinum;;;
 bryophytes;Brachytheciaceae;brac albi;Brachythecium albicans;-;-;-;-;-;-;;;(Neck. ex Hedw.) Schimp.;;;Brachythecium albicans;COR
+bryophytes;Brachytheciaceae;brac camp;Brachythecium campestre;-;-;-;-;-;-;;;(Müll.Hal.) Schimp.;;;;
 bryophytes;Brachytheciaceae;brac capi;Brachythecium capillaceum;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Giacom.;Brachythecium salebrosum;;Brachythecium capillaceum;FAG
 bryophytes;Brachytheciaceae;brac cirr;Brachythecium cirrosum;-;-;-;-;-;-;;;(Schwägr.) Schimp.;;;;
+bryophytes;Brachytheciaceae;brac eryt;Brachythecium erythrorrhizon;-;-;-;-;-;-;;;Schimp.;;;;
+bryophytes;Brachytheciaceae;brac funk;Brachythecium funkii;-;-;-;-;-;-;;;Schimp.;;;;
+bryophytes;Brachytheciaceae;brac gehe;Brachythecium geheebii;-;-;-;-;-;-;;;Milde;;;;
 bryophytes;Brachytheciaceae;brac glar glar;Brachythecium glareosum var. glareosum;4;3;5;5;8;n.a.;Karrer;as Brachythecium glareosum;(Bruch ex Spruce) Schimp.;;;;
-bryophytes;Brachytheciaceae;brac popu;Brachythecium populeum;-;-;-;-;-;-;;;;;;;
+bryophytes;Brachytheciaceae;brac japy;Brachythecium japygum;-;-;-;-;-;-;;;(Głow.) Köckinger & Jan Kučera;;;;
+bryophytes;Brachytheciaceae;brac laet;Brachythecium laetum;-;-;-;-;-;-;;;(Brid.) Schimp.;;;;
+bryophytes;Brachytheciaceae;brac mild;Brachythecium mildeanum;-;-;-;-;-;-;;;(Schimp.) Schimp.;;;;
+bryophytes;Brachytheciaceae;brac popu;Sciuro-hypnum populeum;-;-;-;-;-;-;;;(Hedw.) Ignatov & Huttunen, Hypnum ambiguum Vill. ex Brid., Hypnum populeum Hedw.;Brachythecium populeum;;;
 bryophytes;Brachytheciaceae;brac rivu;Brachythecium rivulare;-;-;-;-;-;-;;;Schimp.;;;Brachythecium rivulare;MON
 bryophytes;Brachytheciaceae;brac ruta;Brachythecium rutabulum;-;-;-;-;-;-;;;(L. ex Hedw.) Schimp.;;;Brachythecium rutabulum;GER
 bryophytes;Brachytheciaceae;brac sale;Brachythecium salebrosum;-;-;-;-;-;-;;;(Hoffm. ex F.Weber & D.Mohr) Schimp.;;;;
 bryophytes;Brachytheciaceae;brac spec ies;Brachythecium sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Brachytheciaceae;brac taur;Brachythecium tauriscorum;-;-;-;-;-;-;;;Molendo;;;;
+bryophytes;Brachytheciaceae;brac tenu;Brachythecium tenuicaule;-;-;-;-;-;-;;;(Spruce) Kindb.;;;;
 bryophytes;Brachytheciaceae;brac tomm;Brachythecium tommasinii;-;-;-;-;-;-;;;(Sendtn. ex Boulay) Ignatov & Huttunen;;;;
+bryophytes;Brachytheciaceae;brac turg;Brachythecium turgidum;-;-;-;-;-;-;;;(Hartm.) Kindb.;;;;
+bryophytes;Rhabdoweisiaceae;brid deme;Brideliella demetrii;-;-;-;-;-;-;;;(Renauld & Cardot) Fedosov, M.Stech & Ignatov;;;;
+bryophytes;Pylaisiadelphaceae;brot lore;Brotherella lorentziana;-;-;-;-;-;-;;;(Molendo ex Lorentz) Loeske ex M.Fleisch.;;;;
+bryophytes;Bruchiaceae;bruc flex;Bruchia flexuosa;-;-;-;-;-;-;;;(Schwägr.) Müll.Hal.;;;;
+bryophytes;Bruchiaceae;bruc voge;Bruchia vogesiaca;-;-;-;-;-;-;;;Nestl. ex Schwägr.;;;;
 bryophytes;Pottiaceae;bryo alpi;Bryoerythrophyllum alpigenum;-;-;-;-;-;-;;;(Venturi) P.C.Chen;;;;
+bryophytes;Pottiaceae;bryo ferr;Bryoerythrophyllum ferruginascens;-;-;-;-;-;-;;;(Stirt.) Giacom.;;;;
+bryophytes;Pottiaceae;bryo recu;Bryoerythrophyllum recurvirostrum;-;-;-;-;-;-;;;(Hedw.) P.C.Chen;;;;
+bryophytes;Pottiaceae;bryo rubr;Bryoerythrophyllum rubrum;-;-;-;-;-;-;;;(Jur. ex Geh.) P.C.Chen;;;;
+bryophytes;Bryaceae;bryu algo;Bryum algovicum;-;-;-;-;-;-;;;Sendtn. ex Müll.Hal.;;;;
+bryophytes;Bryaceae;bryu alpi;Bryum alpinum;-;-;-;-;-;-;;;Huds. ex With.;;;;
+bryophytes;Bryaceae;bryu arch;Bryum archangelicum;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
+bryophytes;Bryaceae;bryu arct;Bryum arcticum;-;-;-;-;-;-;;;(R.Br.) Bruch & Schimp.;;;;
 bryophytes;Bryaceae;bryu arge;Bryum argenteum;-;-;-;-;-;-;;;Hedw.;;;Bryum argenteum;POL+PUR
+bryophytes;Bryaceae;bryu aust;Bryum austriacum;-;-;-;-;-;-;;;Köckinger, Holyoak & Suanjak;;;;
+bryophytes;Bryaceae;bryu bava;Bryum bavaricum;-;-;-;-;-;-;;;Warnst.;;;;
+bryophytes;Bryaceae;bryu blin;Bryum blindii;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
+bryophytes;Bryaceae;bryu caes;Bryum caespiticium;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Bryaceae;bryu capi;Bryum capillare;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Bryaceae;bryu capi aggr;Bryum capillare agg.;-;-;-;-;-;-;;;;;;;
+bryophytes;Bryaceae;bryu conc;Bryum concinnatum;-;-;-;-;-;-;;;Spruce;;;;
+bryophytes;Bryaceae;bryu creb;Bryum creberrimum;-;-;-;-;-;-;;;Taylor;;;;
+bryophytes;Bryaceae;bryu cycl;Bryum cyclophyllum;-;-;-;-;-;-;;;(Schwägr.) Bruch & Schimp.;;;;
+bryophytes;Bryaceae;bryu dema;Bryum demaretianum;-;-;-;-;-;-;;;Arts;;;;
+bryophytes;Bryaceae;bryu dich;Bryum dichotomum;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Bryaceae;bryu eleg slat;Bryum elegans s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Bryaceae;bryu eleg eleg;Bryum elegans var. elegans;-;-;-;-;-;-;;;Nees;;;;
 bryophytes;Bryaceae;bryu eleg ferc;Bryum elegans var. ferchelii;-;-;-;-;-;-;;;(Funck ex Brid.) Breidl.;;;;
+bryophytes;Bryaceae;bryu fili;Bryum filiforme;-;-;-;-;-;-;;;Dicks.;;;;
+bryophytes;Bryaceae;bryu funk;Bryum funkii;-;-;-;-;-;-;;;Schwägr.;;;;
+bryophytes;Bryaceae;bryu inte;Bryum intermedium;-;-;-;-;-;-;;;(Brid.) Blandow;;;;
+bryophytes;Bryaceae;bryu klin;Bryum klinggraeffii;-;-;-;-;-;-;;;Schimp.;;;;
+bryophytes;Bryaceae;bryu know;Bryum knowltonii;-;-;-;-;-;-;;;Barnes;;;;
+bryophytes;Bryaceae;bryu mild;Bryum mildeanum;-;-;-;-;-;-;;;Jur.;;;;
 bryophytes;Bryaceae;bryu mora;Bryum moravicum;-;-;-;-;-;-;;;Podp.;Bryum flaccidum auct. non Brid.;;;
+bryophytes;Bryaceae;bryu mueh;Bryum muehlenbeckii;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
 bryophytes;Bryaceae;bryu pall;Bryum pallens;-;-;-;-;-;-;;;Sw. ex anon.;;;;
 bryophytes;Bryaceae;bryu pall aggr;Bryum pallens agg.;-;-;-;-;-;-;;;sensu Meier et al. (Checkliste der Schweizer Moose);;;;
+bryophytes;Bryaceae;bryu pall cens;Bryum pallescens;-;-;-;-;-;-;;;Schleich. ex Schwägr.;;;;
 bryophytes;Bryaceae;bryu pseu slat;Bryum pseudotriquetrum s.lat.;-;-;-;-;-;-;;;(Hedw.) P.Gaertn., E.Mey. & Scherb.;;;;
 bryophytes;Bryaceae;bryu pseu pseu;Bryum pseudotriquetrum var. pseudotriquetrum;-;-;-;-;-;-;;;(Hedw.) P.Gaertn., E.Mey. & Scherb.;;;;
 bryophytes;Bryaceae;bryu pseu bimu;Bryum pseudotriquetrum var. bimum;-;-;-;-;-;-;;;(Schreb.) Lilj.;;;;
+bryophytes;Bryaceae;bryu radi;Bryum radiculosum;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Bryaceae;bryu reye;Bryum reyeri;-;-;-;-;-;-;;;Breidl.;;;;
+bryophytes;Bryaceae;bryu ripa;Bryum riparium;-;-;-;-;-;-;;;I.Hagen;;;;
+bryophytes;Bryaceae;bryu rube;Bryum rubens;-;-;-;-;-;-;;;Mitt.;;;;
+bryophytes;Bryaceae;bryu rude;Bryum ruderale;-;-;-;-;-;-;;;Crundw. & Nyholm;;;;
+bryophytes;Bryaceae;bryu saut;Bryum sauteri;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
 bryophytes;Bryaceae;bryu schl slat;Bryum schleicheri s.lat.;-;-;-;-;-;-;;;;;;Bryum schleicheri;MON
-bryophytes;Bryaceae;bryu schl lati;Bryum schleicheri var. latifolium;-;-;-;-;-;-;;;(Schwägr.) Schimp.;;;Bryum schleicheri;MON
+bryophytes;Bryaceae;bryu schl lati;Bryum latifolium;-;-;-;-;-;-;;;(Schwägr.) Brid.;Bryum schleicheri var. latifolium (Schwägr.) Schimp.;;Bryum schleicheri;MON
 bryophytes;Bryaceae;bryu schl schl;Bryum schleicheri var. schleicheri;-;-;-;-;-;-;;;DC.;;;Bryum schleicheri;MON
 bryophytes;Bryaceae;bryu spec ies;Bryum sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Bryaceae;bryu suba;Bryum subapiculatum;-;-;-;-;-;-;;;Hampe;;;;
+bryophytes;Bryaceae;bryu tenu;Bryum tenuisetum;-;-;-;-;-;-;;;Limpr.;;;;
+bryophytes;Bryaceae;bryu torq;Bryum torquescens;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
+bryophytes;Bryaceae;bryu touw;Bryum touwii;-;-;-;-;-;-;;;(Bijlsma, Kruijer & M.Stech) Jan Kučera;;;;
 bryophytes;Bryaceae;bryu turb;Bryum turbinatum;-;-;-;-;-;-;;;(Hedw.) Turner;;;Bryum turbinatum;PUR+THL
+bryophytes;Bryaceae;bryu ulig;Bryum uliginosum;-;-;-;-;-;-;;;(Brid.) Bruch & Schimp.;;;;
+bryophytes;Bryaceae;bryu vers;Bryum versicolor;-;-;-;-;-;-;;;A.Braun ex Bruch & Schimp.;;;;
+bryophytes;Bryaceae;bryu viol;Bryum violaceum;-;-;-;-;-;-;;;Crundw. & Nyholm;;;;
+bryophytes;Bryaceae;bryu warn;Bryum warneum;-;-;-;-;-;-;;;(Röhl.) Brid.;;;;
 bryophytes;Bryaceae;bryu weig;Bryum weigelii;-;-;-;-;-;-;;;Spreng.;;;Bryum weigelii;MON
-bryophytes;Amblystegiaceae;call curv;Callialaria curvicaulis;-;-;-;-;-;-;;;(Jur.) Ochyra;;;;
+bryophytes;Bryaceae;bryu zier;Bryum zieri;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Buxbaumiaceae;buxb aphy;Buxbaumia aphylla;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Buxbaumiaceae;buxb viri;Buxbaumia viridis;-;-;-;-;-;-;;;(Moug. ex Lam. & DC.) Brid. ex Moug. & Nestl.;;;;
+bryophytes;Amblystegiaceae;call curv;Cratoneuron curvicaule;-;-;-;-;-;-;;;(Jur.) G.Roth;Callialaria curvicaulis (Jur.) Ochyra;;;
+bryophytes;Callicladiaceae;call hald;Callicladium haldanianum;-;-;-;-;-;-;;;(Grev.) H.A.Crum;;;;
+bryophytes;Callicladiaceae;call impo;Callicladium imponens;-;-;-;-;-;-;;;(Hedw.) Hedenäs, Schlesak & D.Quandt;;;;
+bryophytes;Bryaceae;call cord;Calliergon cordifolium;-;-;-;-;-;-;;;(Hedw.) Kindb.;;;;
 bryophytes;Bryaceae;call giga;Calliergon giganteum;-;-;-;-;-;-;;;(Schimp.) Kindb.;;;Calliergon giganteum;SCH
+bryophytes;Bryaceae;call rich;Calliergon richardsonii;-;-;-;-;-;-;;;(Mitt.) Kindb.;;;;
 bryophytes;Bryaceae;call spec ies;Calliergon sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Amblystegiaceae;call cusp;Calliergonella cuspidata;8;3;5;7;7;n.a.;Karrer;;;;;Calliergonella cuspidata;ALN
+bryophytes;Calypogeiaceae;caly argu;Calypogeia arguta;-;-;-;-;-;-;;;Nees & Mont.;;;;
 bryophytes;Calypogeiaceae;caly azur;Calypogeia azurea;-;-;-;-;-;-;;;Stotler & Crotz;;;;
+bryophytes;Calypogeiaceae;caly fiss;Calypogeia fissa;-;-;-;-;-;-;;;(L.) Raddi;;;;
+bryophytes;Calypogeiaceae;caly inte;Calypogeia integristipula;-;-;-;-;-;-;;;Steph.;;;;
+bryophytes;Calypogeiaceae;caly muel;Calypogeia muelleriana;-;-;-;-;-;-;;;(Schiffn.) Müll.Frib.;;;;
+bryophytes;Calypogeiaceae;caly nees;Calypogeia neesiana;-;-;-;-;-;-;;;(C.Massal. & Carestia) Müll.Frib.;;;;
 bryophytes;Calypogeiaceae;caly spha;Calypogeia sphagnicola;-;-;-;-;-;-;;;(Arnell & J.Perss.) Warnst. & Loeske;;;Calypogeia sphagnicola;OXY
+bryophytes;Calypogeiaceae;caly suec;Calypogeia suecica;-;-;-;-;-;-;;;(Arnell & J.Perss.) Müll.Frib.;;;;
 bryophytes;Amblystegiaceae;camp chry;Campylium chrysophyllum;-;-;-;-;-;-;;;(Brid.) Lange;;;;
-bryophytes;Amblystegiaceae;camp calc;Campylium calcareum;-;-;-;-;-;-;;;Crundw. & Nyholm;;;;
-bryophytes;Amblystegiaceae;camp hall;Campylium halleri;-;-;-;-;-;-;;;(Sw. ex Hedw.) Lindb.;;;;
+bryophytes;Amblystegiaceae;camp calc;Campylophyllopsis calcarea;-;-;-;-;-;-;;;(Crundw. & Nyholm) Ochyra;Campylium calcareum Crundw. & Nyholm;;;
+bryophytes;Amblystegiaceae;camp hall;Campylophyllum halleri;-;-;-;-;-;-;;;(Hedw.) M.Fleisch.;Campylium halleri (Sw. ex Hedw.) Lindb.;;;
 bryophytes;Amblystegiaceae;camp stel;Campylium stellatum;8;2;6;6;9;n.a.;Karrer;;(Schreb. ex Hedw.) Lange & C.E.O.Jensen;;;Campylium stellatum;SCH
+bryophytes;Dicranaceae;camp atro;Campylopus atrovirens;-;-;-;-;-;-;;;De Not.;;;;
 bryophytes;Dicranaceae;camp flex;Campylopus flexuosus;-;-;-;-;-;-;;;(Hedw.) Brid.;;;Campylopus flexuosus;ULI
+bryophytes;Dicranaceae;camp frag;Campylopus fragilis;-;-;-;-;-;-;;;(Brid.) Bruch & Schimp.;;;;
 bryophytes;Dicranaceae;camp grac;Campylopus gracilis;-;-;-;-;-;-;;;(Mitt.) A.Jaeger;;;Campylopus gracilis;ULI
 bryophytes;Dicranaceae;camp intr;Campylopus introflexus;-;-;-;-;-;-;;;(Hedw.) Brid.;;;Campylopus introflexus;COR
 bryophytes;Dicranaceae;camp pyri;Campylopus pyriformis;-;-;-;-;-;-;;;(Schultz) Brid.;;;Campylopus pyriformis;ULI
+bryophytes;Dicranaceae;camp subu slat;Campylopus subulatus s.lat.;-;-;-;-;-;-;;;;;;;
 bryophytes;Dicranaceae;camp subu schi;Campylopus subulatus var. schimperi;-;-;-;-;-;-;;;(Milde) Husn.;;;;
+bryophytes;Dicranaceae;camp subu subu;Campylopus subulatus var. subulatus;-;-;-;-;-;-;;;Schimp. ex Milde;;;;
+bryophytes;Ptychomitriaceae;camp saxi;Campylostelium saxicola;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Bruch & Schimp.;;;;
 bryophytes;Catoscopiaceae;cato nigr;Catoscopium nigritum;-;-;-;-;-;-;;;(Hedw.) Brid.;;;Catoscopium nigritum;MON+SCH
+bryophytes;Cephaloziaceae;ceph albe;Cephalozia albescens;-;-;-;-;-;-;;;(Hook.) Dumort.;;;;
+bryophytes;Cephaloziaceae;ceph ambi;Cephalozia ambigua;-;-;-;-;-;-;;;C.Massal.;;;;
 bryophytes;Cephaloziaceae;ceph bicu;Cephalozia bicuspidata;-;-;-;-;-;-;;;(L.) Dumort.;;;;
+bryophytes;Cephaloziaceae;ceph cate;Cephalozia catenulata;-;-;-;-;-;-;;;(Huebener) Lindb.;;;;
 bryophytes;Cephaloziaceae;ceph macr;Cephalozia macrostachya;-;-;-;-;-;-;;;Kaal.;;;;
 bryophytes;Cephaloziaceae;ceph loit;Cephalozia loitlesbergeri;-;-;-;-;-;-;;;Schiffn.;;;Cephalozia loitlesbergeri;OXY
 bryophytes;Cephaloziaceae;ceph plen;Cephalozia pleniceps;-;-;-;-;-;-;;;(Austin) Lindb.;;;;
 bryophytes;Cephaloziaceae;ceph conn;Cephalozia connivens;-;-;-;-;-;-;;;(Dicks.) Lindb.;;;Cephalozia connivens;OXY
+bryophytes;Cephaloziaceae;ceph laci;Cephalozia lacinulata;-;-;-;-;-;-;;;(J.B.Jack ex Gottsche & Rabenh.) Spruce;;;;
+bryophytes;Cephaloziaceae;ceph leuc;Cephalozia leucantha;-;-;-;-;-;-;;;Spruce;;;;
+bryophytes;Cephaloziaceae;ceph lunu;Cephalozia lunulifolia;-;-;-;-;-;-;;;(Dumort.) Dumort.;;;;
 bryophytes;Cephaloziaceae;ceph ozia spec ies;Cephalozia sp.;-;-;-;-;-;-;;;;;;;
-bryophytes;Cephaloziaceae;ceph elac;Cephaloziella elachista;-;-;-;-;-;-;;;(J.B.Jack ex Gottsche & Rabenh.) Schiffn.;;;;
-bryophytes;Cephaloziaceae;ceph ella spec ies;Cephaloziella sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Cephaloziellaceae;ceph diva;Cephaloziella divaricata;-;-;-;-;-;-;;;(Sm.) Schiffn.;;;;
+bryophytes;Cephaloziellaceae;ceph elac;Cephaloziella elachista;-;-;-;-;-;-;;;(J.B.Jack ex Gottsche & Rabenh.) Schiffn.;;;;
+bryophytes;Cephaloziellaceae;ceph eleg;Cephaloziella elegans;-;-;-;-;-;-;;;(Heeg) Schiffn.;;;;
+bryophytes;Cephaloziellaceae;ceph grim;Cephaloziella grimsulana;-;-;-;-;-;-;;;(J.B.Jack ex Gottsche & Rabenh.) Lacout.;;;;
+bryophytes;Cephaloziellaceae;ceph hamp;Cephaloziella hampeana;-;-;-;-;-;-;;;(Nees) Schiffn. ex Loeske;;;;
+bryophytes;Cephaloziellaceae;ceph inte;Cephaloziella integerrima;-;-;-;-;-;-;;;(Lindb.) Warnst.;;;;
+bryophytes;Cephaloziellaceae;ceph mass;Cephaloziella massalongi;-;-;-;-;-;-;;;(Spruce) Müll.Frib.;;;;
+bryophytes;Cephaloziellaceae;ceph phyl;Cephaloziella phyllacantha;-;-;-;-;-;-;;;(C.Massal. & Carestia) Müll.Frib.;;;;
+bryophytes;Cephaloziellaceae;ceph ella spec ies;Cephaloziella sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Cephaloziellaceae;ceph rube rube;Cephaloziella rubella var. rubella;-;-;-;-;-;-;;;(Nees) Warnst.;;;;
+bryophytes;Cephaloziellaceae;ceph spin;Cephaloziella spinigera;-;-;-;-;-;-;;;(Lindb.) Jørg.;;;;
+bryophytes;Cephaloziellaceae;ceph stel;Cephaloziella stellulifera;-;-;-;-;-;-;;;(Taylor ex Carrington & Pearson) Croz.;;;;
+bryophytes;Cephaloziellaceae;ceph unci;Cephaloziella uncinata;-;-;-;-;-;-;;;R.M.Schust.;;;;
+bryophytes;Cephaloziellaceae;ceph vari;Cephaloziella varians;-;-;-;-;-;-;;;(Gottsche) Steph.;;;;
+bryophytes;Ditrichaceae;cera coni;Ceratodon conicus;-;-;-;-;-;-;;;(Hampe) Lindb.;;;;
 bryophytes;Ditrichaceae;cera purp;Ceratodon purpureus;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
+bryophytes;Pottiaceae;chen lept;Chenia leptophylla;-;-;-;-;-;-;;;(Müll.Hal.) R.H.Zander;;;;
 bryophytes;Lophocoleaceae;chil pall;Chiloscyphus pallescens;-;-;-;-;-;-;;;(Ehrh. ex Hoffm.) Dumort.;;;;
 bryophytes;Lophocoleaceae;chil poly;Chiloscyphus polyanthos;-;-;-;-;-;-;;;(L.) Corda;;;;
+bryophytes;Pottiaceae;chio cyli;Chionoloma cylindrotheca;-;-;-;-;-;-;;;(Mitt.) M.Alonso, M.J.Cano & J.A.Jimenez;;;;
+bryophytes;Pottiaceae;chio minu;Chionoloma minus;-;-;-;-;-;-;;;(Köckinger, O.Werner & Ros) M.Alonso, M.J.Cano & J.A.Jiménez;;;;
+bryophytes;Mniaceae;cinc arct;Cinclidium arcticum;-;-;-;-;-;-;;;(Bruch & Schimp.) Schimp.;;;;
+bryophytes;Mniaceae;cinc styg;Cinclidium stygium;-;-;-;-;-;-;;;Sw.;;;;
+bryophytes;Pottiaceae;cinc aqua;Cinclidotus aquaticus;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
+bryophytes;Pottiaceae;cinc danu;Cinclidotus danubicus;-;-;-;-;-;-;;;Schiffn. & Baumgartner;;;;
+bryophytes;Pottiaceae;cinc font;Cinclidotus fontinaloides;-;-;-;-;-;-;;;(Hedw.) P.Beauv.;;;;
+bryophytes;Pottiaceae;cinc ripa;Cinclidotus riparius;-;-;-;-;-;-;;;(Host ex Brid.) Arn.;;;;
 bryophytes;Brachytheciaceae;cirr cras;Cirriphyllum crassinervium;-;-;-;-;-;-;;;(Taylor) Loeske & M.Fleisch.;;;;
 bryophytes;Brachytheciaceae;cirr pili;Cirriphyllum piliferum;-;-;-;-;-;-;;;(Schreb. ex Hedw.) Grout;;;;
 bryophytes;Brachytheciaceae;cirr spec ies;Cirriphyllum sp.;-;-;-;-;-;-;;;;;;;
-bryophytes;Cephaloziaceae;clad flui;Cladopodiella fluitans;-;-;-;-;-;-;;;(Nees) H.Buch;;;Cladopodiella fluitans;SCH
+bryophytes;Cephaloziaceae;clad flui;Odontoschisma fluitans;-;-;-;-;-;-;;;(Nees) L.Söderstr. & Váňa;Cladopodiella fluitans (Nees) H.Buch;;Cladopodiella fluitans;SCH
+bryophytes;Brachytheciaceae;clao rost;Claopodium rostratum;-;-;-;-;-;-;;;(Hedw.) Ignatov;;;;
+bryophytes;Ditrichaceae;clei palu;Cleistocarpidium palustre;-;-;-;-;-;-;;;(Bruch & Schimp.) Ochyra & Bedn.Ochyra;;;;
+bryophytes;Cleveaceae;clev hyal;Clevea hyalina;-;-;-;-;-;-;;;(Sommerf.) Lindb.;;;;
 bryophytes;Climaciaceae;clim dend;Climacium dendroides;-;-;-;-;-;-;;;(Hedw.) F.Weber & D.Mohr;;;;
+bryophytes;Rhabdoweisiaceae;cnes glau;Cnestrum glaucescens;-;-;-;-;-;-;;;(Lindb. & Arnell) Holmen ex Mogensen & Steere;;;;
+bryophytes;Rhabdoweisiaceae;cnes schi;Cnestrum schisti;-;-;-;-;-;-;;;(F.Weber & D.Mohr) I.Hagen;;;;
 bryophytes;Lejeuneaceae;colo calc;Cololejeunea calcarea;4;3;4;7;9;n.a.;Karrer;;(Lib.) Schiffn.;;;;
+bryophytes;Lejeuneaceae;colo ross;Cololejeunea rossettiana;-;-;-;-;-;-;;;(C.Massal.) Schiffn.;;;;
+bryophytes;Amblystegiaceae;cona comp;Conardia compacta;-;-;-;-;-;-;;;(Drumm. ex Müll.Hal.) H.Rob.;;;;
 bryophytes;Conocephalaceae;cono coni;Conocephalum conicum;-;-;-;-;-;-;;;(L.) Dumort.;;;Conocephalum conicum;ADI
+bryophytes;Bartramiaceae;cono tetr;Conostomum tetragonum;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
+bryophytes;Grimmiaceae;cosc crib;Coscinodon cribrosus;-;-;-;-;-;-;;;(Hedw.) Spruce;;;;
+bryophytes;Grimmiaceae;cosc humi;Coscinodon humilis;-;-;-;-;-;-;;;Milde;;;;
 bryophytes;Amblystegiaceae;crat fili;Cratoneuron filicinum;-;-;-;-;-;-;;;(L. ex Hedw.) Spruce;;;Cratoneuron filicinum;ADI+MON
+bryophytes;Pottiaceae;cros cras;Crossidium crassinervium;-;-;-;-;-;-;;;(De Not.) Jur.;;;;
+bryophytes;Pottiaceae;cros squa slat;Crossidium squamiferum s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;cros squa pott;Crossidium squamiferum var. pottioideum;-;-;-;-;-;-;;;(Notaris) Mönkemeyer;;;;
+bryophytes;Pottiaceae;cros squa squa;Crossidium squamiferum var. squamiferum;-;-;-;-;-;-;;;(Viv.) Jur.;;;;
+bryophytes;Anastrophyllaceae;cros hell;Crossocalyx hellerianus;-;-;-;-;-;-;;;(Nees ex Lindenb.) Meyl.;;;;
+bryophytes;Cryphaeaceae;cryp hete;Cryphaea heteromalla;-;-;-;-;-;-;;;(Hedw.) D.Mohr;;;;
 bryophytes;Hypnaceae;cten moll slat;Ctenidium molluscum s.lat.;-;-;-;-;-;-;;;;;;Ctenidium molluscum;ASP+POD
 bryophytes;Hypnaceae;cten moll moll;Ctenidium molluscum var. molluscum;-;-;-;-;-;-;;;(Hedw.) Mitt.;;;Ctenidium molluscum;ASP+POD
+bryophytes;Dicranaceae;cyno brun;Cynodontium bruntonii;-;-;-;-;-;-;;;(Sm.) Bruch & Schimp.;;;;
+bryophytes;Dicranaceae;cyno fall;Cynodontium fallax;-;-;-;-;-;-;;;Limpr.;;;;
+bryophytes;Dicranaceae;cyno grac;Cynodontium gracilescens;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Schimp.;;;;
 bryophytes;Dicranaceae;cyno poly;Cynodontium polycarpon;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;Cynodontium polycarpon;ASP
-bryophytes;Pottiaceae;desm cern;Desmatodon cernuus;-;-;-;-;-;-;;;(Huebener) Bruch & Schimp.;;;;
-bryophytes;Pottiaceae;desm lati lati;Desmatodon latifolius var. latifolius;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
-bryophytes;Dicranaceae;dich palu;Dichodontium palustre;-;-;-;-;-;-;;;(Dicks.) M.Stech;Dicranella palustris (Dicks.) Crundw. ex E.F.Warb.;;Dichodontium palustre;MON
+bryophytes;Dicranaceae;cyno serr;Cynodontium serrulatum;-;-;-;-;-;-;;;(Funck) Lindb.;;;;
+bryophytes;Dicranaceae;cyno stru;Cynodontium strumiferum;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
+bryophytes;Dicranaceae;cyno tene;Cynodontium tenellum;-;-;-;-;-;-;;;(Schimp.) Limpr.;;;;
+bryophytes;Mniaceae;cyrt hyme;Cyrtomnium hymenophylloides;-;-;-;-;-;-;;;(Huebener) T.J.Kop.;;;;
+bryophytes;Pottiaceae;desm cern;Tortula cernua;-;-;-;-;-;-;;;(Huebener) Lindb.;Desmatodon cernuus (Huebener) Bruch & Schimp.;;;
+bryophytes;Pottiaceae;desm lati lati;Tortula hoppeana;-;-;-;-;-;-;;;(Schultz) Ochyra;Desmatodon latifolius var. latifolius (Hedw.) Brid.;;;
+bryophytes;Pottiaceae;dial mucr;Dialytrichia mucronata;-;-;-;-;-;-;;;(Brid.) Broth.;;;;
+bryophytes;Dicranaceae;dich flav;Dichodontium flavescens;-;-;-;-;-;-;;;(Dicks.) Lindb.;;;;
+bryophytes;Aongstroemiaceae;dich palu;Diobelonella palustris;-;-;-;-;-;-;;;(Dicks.) Ochyra;Dichodontium palustre (Dicks.) M.Stech, Dicranella palustris (Dicks.) Crundw. ex E.F.Warb.;;Dichodontium palustre;MON
 bryophytes;Dicranaceae;dich pell aggr;Dichodontium pellucidum agg.;-;-;-;-;-;-;;;;;;;
 bryophytes;Dicranaceae;dich pell;Dichodontium pellucidum;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
 bryophytes;Dicranaceae;dicr cerv;Dicranella cerviculata;-;-;-;-;-;-;;;;;;;
+bryophytes;Dicranaceae;dicr cris ispa;Dicranella crispa;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
+bryophytes;Dicranaceae;dicr grev;Dicranella grevilleana;-;-;-;-;-;-;;;(Brid.) Schimp.;;;;
 bryophytes;Dicranaceae;dicr hete;Dicranella heteromalla;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
+bryophytes;Dicranaceae;dicr howe;Dicranella howei;-;-;-;-;-;-;;;Renauld & Cardot;;;;
+bryophytes;Dicranaceae;dicr humi;Dicranella humilis;-;-;-;-;-;-;;;R.Ruthe;;;;
+bryophytes;Dicranaceae;dicr rufe;Dicranella rufescens;-;-;-;-;-;-;;;(Dicks.) Schimp.;;;;
+bryophytes;Dicranaceae;dicr schr slat;Dicranella schreberiana s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Dicranaceae;dicr schr robu;Dicranella schreberiana var. robusta;-;-;-;-;-;-;;;(Braithw.) H.A.Crum & L.E.Anderson;;;;
+bryophytes;Dicranaceae;dicr schr schr;Dicranella schreberiana var. schreberiana;-;-;-;-;-;-;;;(Hedw.) Dixon;;;;
+bryophytes;Dicranaceae;dicr stap;Dicranella staphylina;-;-;-;-;-;-;;;H.Whitehouse;;;;
+bryophytes;Dicranaceae;dicr subu;Dicranella subulata;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
 bryophytes;Dicranaceae;dicr vari;Dicranella varia;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
+bryophytes;Dicranaceae;dicr aspe;Dicranodontium asperulum;-;-;-;-;-;-;;;(Mitt.) Broth.;;;;
 bryophytes;Dicranaceae;dicr denu;Dicranodontium denudatum;-;-;-;-;-;-;;;(Brid.) E.Britton;;;;
-bryophytes;Dicranaceae;dicr cris;Dicranoweisia crispula;-;-;-;-;-;-;;;(Hedw.) Lindb. ex Milde;;;;
+bryophytes;Dicranaceae;dicr unci;Dicranodontium uncinatum;-;-;-;-;-;-;;;(Harv.) A.Jaeger;;;;
+bryophytes;Dicranaceae;dicr cirr;Dicranoweisia cirrata;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
+bryophytes;Hymenolomataceae;dicr cris;Hymenoloma crispulum;-;-;-;-;-;-;;;(Hedw.) Ochyra;Dicranoweisia crispula (Hedw.) Lindb. ex Milde;;;
 bryophytes;Dicranaceae;dicr bonj;Dicranum bonjeanii;8;3;6;7;7;n.a.;;;De Not.;;;Dicranum bonjeanii;SCH
-bryophytes;Dicranaceae;dicr brev;Dicranum brevifolium;-;-;-;-;-;-;;;(Lindb.) Lindb.;;;;
+bryophytes;Dicranaceae;dicr brev;Dicranum septentrionale;-;-;-;-;-;-;;;Tubanova & Ignatova;Dicranum brevifolium (Lindb.) Lindb.;;;
+bryophytes;Dicranaceae;dicr disp;Dicranum dispersum;-;-;-;-;-;-;;;Engelmark;;;;
 bryophytes;Dicranaceae;dicr elon;Dicranum elongatum;-;-;-;-;-;-;;;Schleich. ex Schwägr.;;;Dicranum elongatum;SES
+bryophytes;Dicranaceae;dicr flag;Dicranum flagellare;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Dicranaceae;dicr flex;Dicranum flexicaule;-;-;-;-;-;-;;;Brid.;;;Dicranum flexicaule;PIC
+bryophytes;Dicranaceae;dicr fulv;Dicranum fulvum;-;-;-;-;-;-;;;Hook.;;;;
 bryophytes;Dicranaceae;dicr fusc;Dicranum fuscescens;-;-;-;-;-;-;;;Sm.;;;Dicranum fuscescens;LOI
+bryophytes;Dicranaceae;dicr maju;Dicranum majus;-;-;-;-;-;-;;;Sm.;;;;
 bryophytes;Dicranaceae;dicr mont;Dicranum montanum;-;-;-;-;-;-;;;Hedw.;Orthodicranum montanum;;Dicranum montanum;FAG
+bryophytes;Dicranaceae;dicr mueh;Dicranum muehlenbeckii;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
 bryophytes;Dicranaceae;dicr poly;Dicranum polysetum;-;-;-;-;-;-;;;Sw. ex anon.;;;Dicranum polysetum;PIC
 bryophytes;Dicranaceae;dicr scop;Dicranum scoparium;-;-;-;-;-;-;;;Hedw.;;;Dicranum scoparium;COR+PIC
 bryophytes;Dicranaceae;dicr spec ies;Dicranum sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Dicranaceae;dicr spad;Dicranum spadiceum;-;-;-;-;-;-;;;J.E.Zetterst.;;;Dicranum spadiceum;SES
+bryophytes;Dicranaceae;dicr spur;Dicranum spurium;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Dicranaceae;dicr taur;Dicranum tauricum;-;-;-;-;-;-;;;Sapjegin;;;;
 bryophytes;Dicranaceae;dicr undu;Dicranum undulatum;9;2;6;6;1;n.a.;Karrer;as Dicranum bergeri;Schrad. ex Brid.;;;Dicranum undulatum;OXY
 bryophytes;Dicranaceae;dicr viri;Dicranum viride;-;-;-;-;-;-;;;;;;Dicranum viride;FAG
+bryophytes;Pottiaceae;didy acut;Didymodon acutus;-;-;-;-;-;-;;;(Brid.) K.Saito;;;;
 bryophytes;Pottiaceae;didy aspe;Didymodon asperifolius;-;-;-;-;-;-;;;(Mitt.) H.A.Crum, Steere & L.E.Anderson;;;Didymodon asperifolius;THL
+bryophytes;Pottiaceae;didy cord;Didymodon cordatus;-;-;-;-;-;-;;;Jur.;;;;
 bryophytes;Pottiaceae;didy fall;Didymodon fallax;-;-;-;-;-;-;;;(Hedw.) R.H.Zander;;;;
 bryophytes;Pottiaceae;didy giga;Didymodon giganteus;-;-;-;-;-;-;;;(Funck) Jur.;;;;
-bryophytes;Pottiaceae;didy rigi;Didymodon rigidulus;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Pottiaceae;didy glau;Didymodon glaucus;-;-;-;-;-;-;;;Ryan;;;;
+bryophytes;Pottiaceae;didy glau verb;Didymodon glaucus ssp. verbanus;-;-;-;-;-;-;;;(W.E.Nicholson & Dixon) Jan Kučera;;;;
+bryophytes;Pottiaceae;didy icma;Didymodon icmadophilus;-;-;-;-;-;-;;;(Schimp. ex Müll.Hal.) K.Saito;;;;
+bryophytes;Pottiaceae;didy insu;Didymodon insulanus;-;-;-;-;-;-;;;(De Not.) M.O.Hill;;;;
+bryophytes;Pottiaceae;didy joha;Didymodon johansenii;-;-;-;-;-;-;;;(R.S.Williams) H.A.Crum;;;;
+bryophytes;Pottiaceae;didy luri;Didymodon luridus;-;-;-;-;-;-;;;Hornsch.;;;;
+bryophytes;Pottiaceae;didy masc;Didymodon maschalogenus;-;-;-;-;-;-;;;(Renauld & Cardot) Broth.;;;;
+bryophytes;Pottiaceae;didy rigi;Didymodon rigidulus;-;-;-;-;-;-;;;Hedw.;Barbula rigidula;;;
+bryophytes;Pottiaceae;didy sinu;Didymodon sinuosus;-;-;-;-;-;-;;;(Mitt.) Delogne;;;;
 bryophytes;Pottiaceae;didy spec ies;Didymodon sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;didy spad;Didymodon spadiceus;-;-;-;-;-;-;;;(Mitt.) Limpr.;;;;
+bryophytes;Pottiaceae;didy suba;Didymodon subandreaeoides;-;-;-;-;-;-;;;(Kindb.) R.H.Zander;;;;
+bryophytes;Pottiaceae;didy toma;Didymodon tomaculosus;-;-;-;-;-;-;;;(Blockeel) M.F.V.Corley;;;;
+bryophytes;Pottiaceae;didy toph;Didymodon tophaceus;-;-;-;-;-;-;;;(Brid.) Lisa;;;;
+bryophytes;Pottiaceae;didy vali;Didymodon validus;-;-;-;-;-;-;;;Limpr.;;;;
+bryophytes;Pottiaceae;didy vine;Didymodon vinealis;-;-;-;-;-;-;;;(Brid.) R.H.Zander;;;;
+bryophytes;Diphysciaceae;diph foli;Diphyscium foliosum;-;-;-;-;-;-;;;(Hedw.) D.Mohr;;;;
 bryophytes;Scapaniaceae;dipl albi;Diplophyllum albicans;-;-;-;-;-;-;;;(L.) Dumort.;;;;
+bryophytes;Scapaniaceae;dipl obtu;Diplophyllum obtusifolium;-;-;-;-;-;-;;;(Hook.) Dumort.;;;;
 bryophytes;Scapaniaceae;dipl taxi;Diplophyllum taxifolium;-;-;-;-;-;-;;;(Wahlenb.) Dumort.;;;;
 bryophytes;Ditrichaceae;dist capi;Distichium capillaceum;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;Distichium capillaceum;SED
 bryophytes;Ditrichaceae;dist incl;Distichium inclinatum;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
-bryophytes;Ditrichaceae;ditr flex;Ditrichum flexicaule;-;-;-;-;-;-;;;(Schwägr.) Hampe;;;Ditrichum flexicaule;SED
-bryophytes;Ditrichaceae;ditr grac;Ditrichum gracile;-;-;-;-;-;-;;;(Mitt.) Kuntze;;;;
+bryophytes;Daltoniaceae;dist cari;Distichophyllum carinatum;-;-;-;-;-;-;;;Dixon & W.E.Nicholson;;;;
+bryophytes;Flexitrichaceae;ditr flex;Flexitrichum flexicaule;-;-;-;-;-;-;;;(Schwägr.) Ignatov & Fedosov;Ditrichum flexicaule (Schwägr.) Hampe;;Ditrichum flexicaule;SED
+bryophytes;Flexitrichaceae;ditr grac;Flexitrichum gracile;-;-;-;-;-;-;;;(Mitt.) Ignatov & Fedosov;Ditrichum gracile (Mitt.) Kuntze;;;
 bryophytes;Ditrichaceae;ditr hete;Ditrichum heteromallum;-;-;-;-;-;-;;;(Hedw.) E.Britton;;;;
 bryophytes;Ditrichaceae;ditr line;Ditrichum lineare;-;-;-;-;-;-;;;(Sw.) Lindb.;;;;
+bryophytes;Ditrichaceae;ditr pall;Ditrichum pallidum;-;-;-;-;-;-;;;(Hedw.) Hampe;;;;
 bryophytes;Ditrichaceae;ditr pusi;Ditrichum pusillum;-;-;-;-;-;-;;;(Hedw.) Hampe;;;;
+bryophytes;Ditrichaceae;ditr zona;Ditrichum zonatum;-;-;-;-;-;-;;;(Brid.) Kindb.;;;;
+bryophytes;Amblystegiaceae;drep fast;Drepanium fastigiatum;-;-;-;-;-;-;;;(Hampe) C.E.O.Jensen;;;;
 bryophytes;Amblystegiaceae;drep adun;Drepanocladus aduncus;-;-;-;-;-;-;;;(Hedw.) Warnst.;;;Drepanocladus aduncus;PHR
+bryophytes;Amblystegiaceae;drep lyco;Drepanocladus lycopodioides;-;-;-;-;-;-;;;(Brid.) Warnst.;;;;
+bryophytes;Amblystegiaceae;drep poly;Drepanocladus polygamus;-;-;-;-;-;-;;;(Schimp.) Hedenäs;;;;
+bryophytes;Amblystegiaceae;drep send;Drepanocladus sendtneri;-;-;-;-;-;-;;;(Schimp. ex H.Müll.) Warnst.;;;;
 bryophytes;Amblystegiaceae;drep spec ies;Drepanocladus sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Amblystegiaceae;drep turg;Drepanocladus turgescens;-;-;-;-;-;-;;;(T.Jensen) Broth.;;;;
+bryophytes;Encalyptaceae;enca affi;Encalypta affinis;-;-;-;-;-;-;;;R.Hedw.;;;;
 bryophytes;Encalyptaceae;enca alpi;Encalypta alpina;-;-;-;-;-;-;;;Sm.;;;;
+bryophytes;Encalyptaceae;enca brev;Encalypta brevipes;-;-;-;-;-;-;;;Schljakov;;;;
 bryophytes;Encalyptaceae;enca cili;Encalypta ciliata;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Encalyptaceae;enca long;Encalypta longicolla;-;-;-;-;-;-;;;Bruch;;;;
+bryophytes;Encalyptaceae;enca micr;Encalypta microstoma;-;-;-;-;-;-;;;Bals.-Criv. & De Not.;;;;
+bryophytes;Encalyptaceae;enca pili;Encalypta pilifera;-;-;-;-;-;-;;;Funck;;;;
 bryophytes;Encalyptaceae;enca rhap;Encalypta rhaptocarpa;-;-;-;-;-;-;;;Schwägr.;;;Encalypta rhaptocarpa;SED
 bryophytes;Encalyptaceae;enca spec ies;Encalypta sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Encalyptaceae;enca spat;Encalypta spathulata;-;-;-;-;-;-;;;Müll.Hal.;;;;
 bryophytes;Encalyptaceae;enca stre;Encalypta streptocarpa;-;-;-;-;-;-;;;Hedw.;;;Encalypta streptocarpa;ASP+POD
+bryophytes;Encalyptaceae;enca trac;Encalypta trachymitria;-;-;-;-;-;-;;;Ripart;;;;
 bryophytes;Encalyptaceae;enca vulg;Encalypta vulgaris;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Endogemmaceae;endo caes;Endogemma caespiticia;-;-;-;-;-;-;;;(Lindenb.) Konstant., Vilnet & A.V.Troitsky;;;;
 bryophytes;Entodontaceae;ento conc;Entodon concinnus;-;-;-;-;-;-;;;(De Not.) Paris;;;Entodon concinnus;FES
+bryophytes;Entodontaceae;ento schl;Entodon schleicheri;-;-;-;-;-;-;;;(Schimp.) Demet.;;;;
+bryophytes;Funariaceae;ento fasc;Entosthodon fascicularis;-;-;-;-;-;-;;;(Hedw.) Müll.Hal.;;;;
+bryophytes;Funariaceae;ento hung;Entosthodon hungaricus;-;-;-;-;-;-;;;(Boros) Loeske;;;;
+bryophytes;Funariaceae;ento muhl;Entosthodon muhlenbergii;-;-;-;-;-;-;;;(Turner) Fife;;;;
+bryophytes;Funariaceae;ento pulc;Entosthodon pulchellus;-;-;-;-;-;-;;;(H.Philib.) Brugués;;;;
+bryophytes;Pottiaceae;ephe coha;Ephemerum cohaerens;-;-;-;-;-;-;;;(Hedw.) Hampe;;;;
+bryophytes;Pottiaceae;ephe cras slat;Ephemerum crassinervium s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;ephe cras sess;Ephemerum crassinervium ssp. sessile;-;-;-;-;-;-;;;(Bruch) Holyoak;;;;
+bryophytes;Pottiaceae;ephe recu;Ephemerum recurvifolium;-;-;-;-;-;-;;;(Dicks.) Boulay;;;;
+bryophytes;Pottiaceae;ephe serr;Ephemerum serratum;-;-;-;-;-;-;;;(Hedw.) Hampe;;;;
+bryophytes;Pottiaceae;ephe stol;Ephemerum stoloniferum;-;-;-;-;-;-;;;(Hedw.) L.T.Ellis & M.J.Price;;;;
+bryophytes;Jungermanniaceae;erem myri;Eremonotus myriocarpus;-;-;-;-;-;-;;;(Carrington) Lindb. & Kaal. ex Pearson;;;;
 bryophytes;Pottiaceae;eucl vert;Eucladium verticillatum;-;-;-;-;-;-;;;(With.) Bruch & Schimp.;;;Eucladium verticillatum;ADI+MON
-bryophytes;Brachytheciaceae;eurh pulc prae;Eurhynchiastrum pulchellum var. praecox;-;-;-;-;-;-;;;(Hedw.) Ochyra & Żarnowiec;;;;
+bryophytes;Brachytheciaceae;eurh pulc prae;Eurhynchiastrum pulchellum;-;-;-;-;-;-;;;(Hedw.) Ignatov & Huttunen;Eurhynchiastrum pulchellum var. praecox (Hedw.) Ochyra & Żarnowiec;;;
 bryophytes;Brachytheciaceae;eurh angu;Eurhynchium angustirete;-;-;-;-;-;-;;;(Broth.) T.J.Kop.;;;;
 bryophytes;Brachytheciaceae;eurh stri;Eurhynchium striatum;-;-;-;-;-;-;;;(Schreb. ex Hedw.) Schimp.;;;;
+bryophytes;Fabroniaceae;fabr cili;Fabronia ciliaris;-;-;-;-;-;-;;;(Brid.) Brid.;;;;
+bryophytes;Fabroniaceae;fabr majo;Fabronia major;-;-;-;-;-;-;;;De Not.;;;;
 bryophytes;Fissidentaceae;fiss adia;Fissidens adianthoides;n.a.;3;5;8;7;n.a.;Karrer;;Hedw.;;;Fissidens adianthoides;SCH
+bryophytes;Fissidentaceae;fiss bamb;Fissidens bambergeri;-;-;-;-;-;-;;;Schimp. ex Milde;;;;
+bryophytes;Fissidentaceae;fiss bryo;Fissidens bryoides;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Fissidentaceae;fiss celt;Fissidens celticus;-;-;-;-;-;-;;;Paton;;;;
+bryophytes;Fissidentaceae;fiss cras;Fissidens crassipes;-;-;-;-;-;-;;;Wilson ex Bruch & Schimp.;;;;
+bryophytes;Fissidentaceae;fiss cris;Fissidens crispus;-;-;-;-;-;-;;;Mont.;;;;
 bryophytes;Fissidentaceae;fiss dubi;Fissidens dubius;n.a.;4;5;4;8;n.a.;Karrer;as Fissidens cristatus;P.Beauv.;;;Fissidens dubius;FES
+bryophytes;Fissidentaceae;fiss exil;Fissidens exilis;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Fissidentaceae;fiss font;Fissidens fontanus;-;-;-;-;-;-;;;(Bach.Pyl.) Steud.;;;;
+bryophytes;Fissidentaceae;fiss grac;Fissidens gracilifolius;-;-;-;-;-;-;;;Brugg.-Nann. & Nyholm;;;;
+bryophytes;Fissidentaceae;fiss gymn;Fissidens gymnandrus;-;-;-;-;-;-;;;Buse;;;;
+bryophytes;Fissidentaceae;fiss incu;Fissidens incurvus;-;-;-;-;-;-;;;Starke ex Röhl.;;;;
 bryophytes;Fissidentaceae;fiss pusi;Fissidens pusillus;-;-;-;-;-;-;;;(Wilson) Milde;;;;
 bryophytes;Fissidentaceae;fiss osmu;Fissidens osmundoides;-;-;-;-;-;-;;;Hedw.;;;Fissidens osmundoides;SCH
+bryophytes;Fissidentaceae;fiss rufu;Fissidens rufulus;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
 bryophytes;Fissidentaceae;fiss spec ies;Fissidens sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Fissidentaceae;fiss taxi;Fissidens taxifolius;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Fissidentaceae;fiss viri;Fissidens viridulus;-;-;-;-;-;-;;;(Sw.) Wahlenb.;;;;
+bryophytes;Fontinalaceae;font anti;Fontinalis antipyretica;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Fontinalaceae;font hypn;Fontinalis hypnoides;-;-;-;-;-;-;;;C.Hartm.;;;;
+bryophytes;Fontinalaceae;font squa;Fontinalis squamosa;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Fossombroniaceae;foss fove;Fossombronia foveolata;-;-;-;-;-;-;;;Lindb.;;;;
+bryophytes;Fossombroniaceae;foss incu;Fossombronia incurva;-;-;-;-;-;-;;;Lindb.;;;;
+bryophytes;Fossombroniaceae;foss pusi;Fossombronia pusilla;-;-;-;-;-;-;;;(L.) Nees;;;;
+bryophytes;Fossombroniaceae;foss wond;Fossombronia wondraczekii;-;-;-;-;-;-;;;(Corda) Dumort. ex Lindb.;;;;
+bryophytes;Jubulaceae;frul clei;Frullania cleistostoma;-;-;-;-;-;-;;;Schiffn. & W.Wollny;;;;
 bryophytes;Jubulaceae;frul dila;Frullania dilatata;-;-;-;-;-;-;;;(L.) Dumort.;;;;
 bryophytes;Jubulaceae;frul frag;Frullania fragilifolia;-;-;-;-;-;-;;;(Taylor) Gottsche & al.;;;;
+bryophytes;Jubulaceae;frul jack;Frullania jackii;-;-;-;-;-;-;;;Gottsche;;;;
+bryophytes;Jubulaceae;frul oake;Frullania oakesiana;-;-;-;-;-;-;;;Austin;;;;
+bryophytes;Jubulaceae;frul parv;Frullania parvistipula;-;-;-;-;-;-;;;Steph.;;;;
+bryophytes;Jubulaceae;frul ripa;Frullania riparia;-;-;-;-;-;-;;;Hampe;;;;
 bryophytes;Jubulaceae;frul tama;Frullania tamarisci;7;3;4;4;5;n.a.;Karrer;;(L.) Dumort.;;;Frullania tamarisci;POD
 bryophytes;Funariaceae;funa hygr;Funaria hygrometrica;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Funariaceae;funa micr;Funaria microstoma;-;-;-;-;-;-;;;Bruch ex Schimp.;;;;
+bryophytes;Geocalycaceae;geoc grav;Geocalyx graveolens;-;-;-;-;-;-;;;(Schrad.) Nees;;;;
+bryophytes;Grimmiaceae;grim alpe;Grimmia alpestris;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Schleich.;;;;
+bryophytes;Grimmiaceae;grim anod;Grimmia anodon;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
+bryophytes;Grimmiaceae;grim anom;Grimmia anomala;-;-;-;-;-;-;;;Hampe ex Schimp.;;;;
+bryophytes;Grimmiaceae;grim aren;Grimmia arenaria;-;-;-;-;-;-;;;Hampe;;;;
+bryophytes;Grimmiaceae;grim atra;Grimmia atrata;-;-;-;-;-;-;;;Miel. ex Hornsch.;;;;
+bryophytes;Grimmiaceae;grim caes;Grimmia caespiticia;-;-;-;-;-;-;;;(Brid.) Jur.;;;;
+bryophytes;Grimmiaceae;grim crin;Grimmia crinita;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Grimmiaceae;grim crin haea;Grimmia crinitoleucophaea;-;-;-;-;-;-;;;Cardot;;;;
+bryophytes;Grimmiaceae;grim deci;Grimmia decipiens;-;-;-;-;-;-;;;(Schultz) Lindb.;;;;
+bryophytes;Grimmiaceae;grim diss;Grimmia dissimulata;-;-;-;-;-;-;;;E.Maier;;;;
+bryophytes;Grimmiaceae;grim donn;Grimmia donniana;-;-;-;-;-;-;;;Sm.;;;;
+bryophytes;Grimmiaceae;grim elat;Grimmia elatior;-;-;-;-;-;-;;;Bruch ex Bals.-Criv. & De Not.;;;;
+bryophytes;Grimmiaceae;grim elon;Grimmia elongata;-;-;-;-;-;-;;;Kaulf.;;;;
 bryophytes;Grimmiaceae;grim funa;Grimmia funalis;-;-;-;-;-;-;;;(Schwägr.) Bruch & Schimp.;;;;
+bryophytes;Grimmiaceae;grim fusc;Grimmia fuscolutea;-;-;-;-;-;-;;;Hook.;;;;
 bryophytes;Grimmiaceae;grim hart;Grimmia hartmanii;-;-;-;-;-;-;;;Schimp.;;;;
+bryophytes;Grimmiaceae;grim incu;Grimmia incurva;-;-;-;-;-;-;;;Schwägr.;;;;
+bryophytes;Grimmiaceae;grim laev;Grimmia laevigata;-;-;-;-;-;-;;;(Brid.) Brid.;;;;
+bryophytes;Grimmiaceae;grim long;Grimmia longirostris;-;-;-;-;-;-;;;Hook.;;;;
+bryophytes;Grimmiaceae;grim moll;Grimmia mollis;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
+bryophytes;Grimmiaceae;grim mont;Grimmia montana;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
+bryophytes;Grimmiaceae;grim mueh;Grimmia muehlenbeckii;-;-;-;-;-;-;;;Schimp.;;;;
+bryophytes;Grimmiaceae;grim orbi;Grimmia orbicularis;-;-;-;-;-;-;;;Bruch ex Wilson;;;;
+bryophytes;Grimmiaceae;grim oval;Grimmia ovalis;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
+bryophytes;Grimmiaceae;grim plag;Grimmia plagiopodia;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Grimmiaceae;grim pulv;Grimmia pulvinata;-;-;-;-;-;-;;;(Timm. ex Hedw.) Sm.;;;;
-bryophytes;Grimmiaceae;grim sess;Grimmia sessitana;-;-;-;-;-;-;;;De Not.;;;;
+bryophytes;Grimmiaceae;grim ramo;Grimmia ramondii;-;-;-;-;-;-;;;(Lam. & DC.) Margad.;;;;
+bryophytes;Grimmiaceae;grim sess;Grimmia reflexidens;-;-;-;-;-;-;;;Müll.Hal.;Grimmia sessitana De Not.;;;
 bryophytes;Grimmiaceae;grim spec ies;Grimmia sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Grimmiaceae;grim tere;Grimmia teretinervis;-;-;-;-;-;-;;;Limpr.;;;;
+bryophytes;Grimmiaceae;grim terg slat;Grimmia tergestina s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Grimmiaceae;grim terg terg;Grimmia tergestina ssp. tergestina;-;-;-;-;-;-;;;Tomm. ex Bruch & Schimp.;;;;
+bryophytes;Grimmiaceae;grim terg terg ides;Grimmia tergestina ssp. tergestinoides;-;-;-;-;-;-;;;(Culm.) J.J.Amann;;;;
+bryophytes;Grimmiaceae;grim torq;Grimmia torquata;-;-;-;-;-;-;;;Drumm.;;;;
+bryophytes;Grimmiaceae;grim tric;Grimmia trichophylla;-;-;-;-;-;-;;;Grev.;;;;
+bryophytes;Grimmiaceae;grim trif;Grimmia triformis;-;-;-;-;-;-;;;Carestia & De Not.;;;;
+bryophytes;Grimmiaceae;grim unic;Grimmia unicolor;-;-;-;-;-;-;;;Hook.;;;;
+bryophytes;Pottiaceae;gymn bico;Gymnobarbula bicolor;-;-;-;-;-;-;;;(Bruch & Schimp.) Jan Kučera;;;;
 bryophytes;Anastrophyllaceae;gymn infl infl;Gymnocolea inflata var. inflata;-;-;-;-;-;-;;;(Huds.) Dumort.;;pitzlappiges Nacktkelchmoos;Gymnocolea inflata;OXY
+bryophytes;Gymnomitriaceae;gymn adus;Gymnomitrion adustum;-;-;-;-;-;-;;;Nees;;;;
+bryophytes;Gymnomitriaceae;gymn alpi;Gymnomitrion alpinum;-;-;-;-;-;-;;;(Gottsche ex Husn.) Schiffn.;;;;
+bryophytes;Gymnomitriaceae;gymn brev;Gymnomitrion brevissimum;-;-;-;-;-;-;;;(Dumort.) Warnst.;;;;
+bryophytes;Gymnomitriaceae;gymn comm;Gymnomitrion commutatum;-;-;-;-;-;-;;;(Limpr.) Schiffn.;;;;
+bryophytes;Gymnomitriaceae;gymn conc;Gymnomitrion concinnatum;-;-;-;-;-;-;;;(Lightf.) Corda;;;;
+bryophytes;Gymnomitriaceae;gymn cora;Gymnomitrion corallioides;-;-;-;-;-;-;;;Nees;;;;
+bryophytes;Gymnomitriaceae;gymn revo;Gymnomitrion revolutum;-;-;-;-;-;-;;;(Nees) H.Philib.;;;;
 bryophytes;Pottiaceae;gymn aeru;Gymnostomum aeruginosum;-;-;-;-;-;-;;;Sm.;;;;
+bryophytes;Pottiaceae;gymn calc;Gymnostomum calcareum;-;-;-;-;-;-;;;Nees & Hornsch.;;;;
+bryophytes;Pottiaceae;gymn viri;Gymnostomum viridulum;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Pottiaceae;gyro tenu;Gyroweisia tenuis;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
+bryophytes;Scorpidiaceae;hama vern;Hamatocaulis vernicosus;-;-;-;-;-;-;;;(Mitt.) Hedenäs;;;;
+bryophytes;Haplomitriaceae;hapl hook;Haplomitrium hookeri;-;-;-;-;-;-;;;(Lyell ex Sm.) Nees;;;;
 bryophytes;Hedwigiaceae;hedw cili;Hedwigia ciliata;-;-;-;-;-;-;;;(Hedw.) P.Beauv.;;;;
 bryophytes;Geocalycaceae;harp flot;Harpanthus flotovianus;-;-;-;-;-;-;;;(Nees) Nees;;;;
+bryophytes;Geocalycaceae;harp scut;Harpanthus scutatus;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Spruce;;;;
+bryophytes;Hedwigiaceae;hedw stel;Hedwigia stellata;-;-;-;-;-;-;;;Hedenäs;;;;
+bryophytes;Helodiaceae;helo blan;Helodium blandowii;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Warnst.;;;;
+bryophytes;Pottiaceae;henn heim;Hennediella heimii;-;-;-;-;-;-;;;(Hedw.) R.H.Zander;;;;
+bryophytes;Herbertaceae;herb send;Herbertus sendtneri;-;-;-;-;-;-;;;(Nees) Lindb.;;;;
 bryophytes;Hypnaceae;herz seli;Herzogiella seligeri;-;-;-;-;-;-;;;(Brid.) Z.Iwats.;;;;
-bryophytes;Thuidiaceae;hete dimo;Heterocladium dimorphum;-;-;-;-;-;-;;;(Brid.) Schimp.;;;;
+bryophytes;Hypnaceae;herz stri;Herzogiella striatella;-;-;-;-;-;-;;;(Brid.) Z.Iwats.;;;;
+bryophytes;Heterocladiellaceae;hete dimo;Heterocladiella dimorpha;-;-;-;-;-;-;;;(Brid.) Ignatov & Fedosov;Heterocladium dimorphum (Brid.) Schimp.;;;
+bryophytes;Thuidiaceae;hete hete;Heterocladium heteropterum;-;-;-;-;-;-;;;(Brid.) Schimp.;;;;
+bryophytes;Lophoziaceae;hete capi;Heterogemma capitata;-;-;-;-;-;-;;;(Hook.) Konstant. & Vilnet;;;;
+bryophytes;Pylaisiadelphaceae;hete nemo;Heterophyllium nemorosum;-;-;-;-;-;-;;;(W.D.J.Koch ex Brid.) Kindb.;;;;
+bryophytes;Pottiaceae;hilp vele;Hilpertia velenovskyi;-;-;-;-;-;-;;;(Schiffn.) R.H.Zander;;;;
 bryophytes;Neckeraceae;homa tric;Homalia trichomanoides;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
 bryophytes;Brachytheciaceae;homa lute;Homalothecium lutescens;-;-;-;-;-;-;;;(Hedw.) H.Rob.;;;Homalothecium lutescens;FES
 bryophytes;Brachytheciaceae;homa phil;Homalothecium philippeanum;-;-;-;-;-;-;;;(Spruce) Schimp.;;;;
 bryophytes;Brachytheciaceae;homa seri;Homalothecium sericeum;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;Homalothecium sericeum;ASP
 bryophytes;Brachytheciaceae;homa spec ies;Homalothecium sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pylaisiaceae;homo incu;Homomallium incurvatum;-;-;-;-;-;-;;;(Schrad. ex Brid.) Loeske;;;;
 bryophytes;Hookeriaceae;hook luce;Hookeria lucens;-;-;-;-;-;-;;;(Hedw.) Sm.;;;;
+bryophytes;Pottiaceae;hydr ampl;Hydrogonium amplexifolium;-;-;-;-;-;-;;;(Mitt.) P.C.Chen;;;;
+bryophytes;Pottiaceae;hydr cons slat;Hydrogonium consanguineum s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;hydr cons kuri;Hydrogonium consanguineum var. kurilense;-;-;-;-;-;-;;;(Ignatova & Ignatov) Jan Kučera;;;;
+bryophytes;Amblystegiaceae;hygr vari fluv;Hygroamblystegium varium var. fluviatile;-;-;-;-;-;-;;;(Hedw.) Lönnel & Hassel;;;;
+bryophytes;Amblystegiaceae;hygr vari humi;Hygroamblystegium varium var. humile;-;-;-;-;-;-;;;Vanderp. & Hedenäs;;;;
+bryophytes;Amblystegiaceae;hygr vari tena;Hygroamblystegium varium var. tenax;-;-;-;-;-;-;;;(Hedw.) Lönnel & Hassel;;;;
+bryophytes;Hygrobiellaceae;hygr laxi;Hygrobiella laxifolia;-;-;-;-;-;-;;;(Hook.) Spruce;;;;
+bryophytes;Scorpidiaceae;hygr ochr;Hygrohypnella ochracea;-;-;-;-;-;-;;;(Turner ex Wilson) Ignatov & Ignatova;;;;
 bryophytes;Amblystegiaceae;hygr luri;Hygrohypnum luridum;-;-;-;-;-;-;;;(Hedw.) Jenn.;;;Hygrohypnum luridum;MON
-bryophytes;Hylocomiaceae;hylo pyre;Hylocomium pyrenaicum;-;-;-;-;-;-;;;(Spruce) Lindb.;;;;
+bryophytes;Amblystegiaceae;hygr styr;Hygrohypnum styriacum;-;-;-;-;-;-;;;(Limpr.) Broth.;;;;
+bryophytes;Hylocomiaceae;hylo umbr;Hylocomiastrum umbratum;-;-;-;-;-;-;;;(Hedw.) M.Fleisch.;;;;
+bryophytes;Hylocomiaceae;hylo pyre;Hylocomiastrum pyrenaicum;-;-;-;-;-;-;;;(Spruce) M.Fleisch.;Hylocomium pyrenaicum (Spruce) Lindb.;;;
 bryophytes;Hylocomiaceae;hylo sple;Hylocomium splendens;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;Hylocomium splendens;PIC+POD
+bryophytes;Hymenolomataceae;hyme comp;Hymenoloma compactum;-;-;-;-;-;-;;;(Schleich. ex Schwägr.) Ochyra;;;;
+bryophytes;Pottiaceae;hyme grac;Hymenostylium gracillimum;-;-;-;-;-;-;;;(Nees & Hornsch.) Köckinger & Jan Kučera;;;;
+bryophytes;Pottiaceae;hyme recu slat;Hymenostylium recurvirostrum s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;hyme recu insi;Hymenostylium recurvirostrum var. insigne;-;-;-;-;-;-;;;(Dixon) E.B.Bartram;;;;
 bryophytes;Pottiaceae;hyme recu recu;Hymenostylium recurvirostrum var. recurvirostrum;-;-;-;-;-;-;;;(Hedw.) Dixon;;;Hymenostylium recurvirostrum;ADI
+bryophytes;Pottiaceae;hyme xero;Hymenostylium xerophilum;-;-;-;-;-;-;;;Köckinger & Jan Kučera;;;;
+bryophytes;Pottiaceae;hyop invo;Hyophila involuta;-;-;-;-;-;-;;;(Hook.) A.Jaeger;;;;
 bryophytes;Hypnaceae;hypn ando;Hypnum andoi;-;-;-;-;-;-;;;A.J.E.Sm.;Hypnum mamillatum;;;
-bryophytes;Hypnaceae;hypn bamb;Hypnum bambergeri;-;-;-;-;-;-;;;Schimp.;;;;
-bryophytes;Hypnaceae;hypn call;Hypnum callichroum;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Amblystegiaceae;hypn bamb;Campylium bambergeri;-;-;-;-;-;-;;;(Schimp.) Hedenäs, Schlesak & D.Quandt;Hypnum bambergeri Schimp.;;;
+bryophytes;Stereodontaceae;hypn call;Stereodon callichrous;-;-;-;-;-;-;;;(Brid.) Lindb.;Hypnum callichroum Brid.;;;
 bryophytes;Hypnaceae;hypn cupr;Hypnum cupressiforme;-;-;-;-;-;-;;;;;;;
 bryophytes;Hypnaceae;hypn cupr slat;Hypnum cupressiforme s.lat.;-;-;-;-;-;-;;;;;;;
 bryophytes;Hypnaceae;hypn cupr cupr;Hypnum cupressiforme var. cupressiforme;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Hypnaceae;hypn cupr lacu;Hypnum cupressiforme var. lacunosum;-;-;-;-;-;-;;;Brid.;;;Hypnum cupressiforme var. lacunosum;COR+FES+SED
 bryophytes;Hypnaceae;hypn cupr subj;Hypnum cupressiforme var. subjulaceum;-;-;-;-;-;-;;;Molendo;;;;
-bryophytes;Hypnaceae;hypn lind;Hypnum lindbergii;-;-;-;-;-;-;;;Mitt.;;;;
+bryophytes;Amblystegiaceae;hypn lind;Calliergonella lindbergii;-;-;-;-;-;-;;;(Mitt.) Hedenäs;Hypnum lindbergii Mitt.;;;
 bryophytes;Hypnaceae;hypn jutl;Hypnum jutlandicum;-;-;-;-;-;-;;;Holmen & E.Warncke;;;Hypnum jutlandicum;NAR
-bryophytes;Hypnaceae;hypn pall slat;Hypnum pallescens s.lat.;-;-;-;-;-;-;;;;;;;
-bryophytes;Hypnaceae;hypn pall pall;Hypnum pallescens var. pallescens;-;-;-;-;-;-;;;(Hedw.) P.Beauv.;;;;
-bryophytes;Hypnaceae;hypn pall rept;Hypnum pallescens var. reptile;-;-;-;-;-;-;;;(Michx.) Husn.;;;;
-bryophytes;Hypnaceae;hypn prat;Hypnum pratense;8;2;7;7;8;n.a.;Karrer;;W.D.J.Koch ex Spruce;;;;
-bryophytes;Hypnaceae;hypn proc;Hypnum procerrimum;-;-;-;-;-;-;;;Molendo;Ctenidium procerrimum;;;
-bryophytes;Hypnaceae;hypn revo;Hypnum revolutum;-;-;-;-;-;-;;;(Mitt.) Lindb.;;;;
+bryophytes;Jocheniaceae;hypn pall slat;Jochenia pallescens s.lat.;-;-;-;-;-;-;;;;Hypnum pallescens;;;
+bryophytes;Jocheniaceae;hypn pall pall;Jochenia protuberans;-;-;-;-;-;-;;;(Brid.) Jan Kučera & Ignatov;Hypnum pallescens var. pallescens (Hedw.) P.Beauv.;;;
+bryophytes;Jocheniaceae;hypn pall rept;Jochenia pallescens;-;-;-;-;-;-;;;(Hedw.) Hedenäs, Schlesak & D.Quandt;Hypnum pallescens var. reptile (Michx.) Husn.;;;
+bryophytes;Stereodontaceae;hypn prat;Stereodon pratensis;8;2;7;7;8;n.a.;Karrer;;(W.D.J.Koch ex Spruce) Warnst.;Hypnum pratense W.D.J.Koch ex Spruce;;;
+bryophytes;Pylaisiaceae;hypn proc;Pseudostereodon procerrimus;-;-;-;-;-;-;;;(Molendo) M.Fleisch.;Hypnum procerrimum Molendo, Ctenidium procerrimum;;;
+bryophytes;Pylaisiaceae;hypn revo;Roaldia revoluta;-;-;-;-;-;-;;;(Mitt.) P.E.A.S.Câmara & M.Carvalho-Silva;Hypnum revolutum (Mitt.) Lindb.;;;
 bryophytes;Hypnaceae;hypn spec ies;Hypnum sp.;-;-;-;-;-;-;;;;;;;
-bryophytes;Hypnaceae;hypn vauc;Hypnum vaucheri;-;-;-;-;-;-;;;Lesq.;;;;
+bryophytes;Pylaisiaceae;hypn vauc;Buckia vaucheri;-;-;-;-;-;-;;;(Lesq.) D.Rios, M.T.Gallego & J.Guerra;Hypnum vaucheri Lesq.;;;
+bryophytes;Anastrophyllaceae;isop deco;Isopaches decolorans;-;-;-;-;-;-;;;(Limpr.) H.Buch;;;;
+bryophytes;Plagiotheciaceae;isop muel;Isopterygiopsis muelleriana;-;-;-;-;-;-;;;(Schimp.) Z.Iwats.;;;;
+bryophytes;Plagiotheciaceae;isop pulc slat;Isopterygiopsis pulchella s.lat.;-;-;-;-;-;-;;;;;;;
 bryophytes;Plagiotheciaceae;isop pulc niti;Isopterygiopsis pulchella var. nitidula;-;-;-;-;-;-;;;(Wahlenb.) Düll;;;;
 bryophytes;Plagiotheciaceae;isop pulc pulc;Isopterygiopsis pulchella var. pulchella;-;-;-;-;-;-;;;(Hedw.) Z.Iwats.;;;;
 bryophytes;Brachytheciaceae;isot alop;Isothecium alopecuroides;5;4;6;5;6;n.a.;Karrer;;(Lam. ex Dubois) Isov.;;;;
 bryophytes;Brachytheciaceae;isot myos myos;Isothecium myosuroides ssp. myosuroides;-;-;-;-;-;-;;;Brid.;;;Isothecium myosuroides;POD
 bryophytes;Jungermanniaceae;jung atro;Jungermannia atrovirens;-;-;-;-;-;-;;;Dumort.;;;;
-bryophytes;Jungermanniaceae;jung conf;Jungermannia confertissima;-;-;-;-;-;-;;;Nees;;;;
-bryophytes;Jungermanniaceae;jung hyal;Jungermannia hyalina;-;-;-;-;-;-;;;Lyel;;;;
-bryophytes;Jungermanniaceae;jung leia;Jungermannia leiantha;-;-;-;-;-;-;;;Grolle;;;;
-bryophytes;Jungermanniaceae;jung obov;Jungermannia obovata;-;-;-;-;-;-;;;Nees;;;;
+bryophytes;Jungermanniaceae;jung bore;Jungermannia borealis;-;-;-;-;-;-;;;Damsh. & Váňa;;;;
+bryophytes;Solenostomataceae;jung conf;Solenostoma confertissimum;-;-;-;-;-;-;;;(Nees) Schljakov;Jungermannia confertissima Nees;;;
+bryophytes;Jungermanniaceae;jung euco;Jungermannia eucordifolia;-;-;-;-;-;-;;;Schljakov;;;;
+bryophytes;Solenostomataceae;jung hyal;Solenostoma hyalinum;-;-;-;-;-;-;;;(Lyell) Mitt.;Jungermannia hyalina Lyel;;;
+bryophytes;Jungermanniaceae;jung leia;Liochlaena lanceolata;-;-;-;-;-;-;;;Nees;Jungermannia leiantha Grolle;;;
+bryophytes;Solenostomataceae;jung obov;Solenostoma obovatum;-;-;-;-;-;-;;;(Nees) C.Massal.;Jungermannia obovata Nees;;;
 bryophytes;Jungermanniaceae;jung spec ies;Jungermannia sp.;-;-;-;-;-;-;;;;;;;
-bryophytes;Jungermanniaceae;jung grac;Jungermannia gracillima;-;-;-;-;-;-;;;Sm.;;;;
-bryophytes;Dicranaceae;kiae blyt;Kiaeria blyttii;-;-;-;-;-;-;;;(Bruch & Schimp.) Broth.;;;;
-bryophytes;Dicranaceae;kiae star;Kiaeria starkei;-;-;-;-;-;-;;;(F.Weber & D.Mohr) I.Hagen;;;Kiaeria starkei;HER
+bryophytes;Solenostomataceae;jung grac;Solenostoma gracillimum;-;-;-;-;-;-;;;(Sm.) R.M.Schust.;Jungermannia gracillima Sm.;;;
+bryophytes;Jungermanniaceae;jung pola;Jungermannia polaris;-;-;-;-;-;-;;;Lindb.;;;;
+bryophytes;Jungermanniaceae;jung pumi;Jungermannia pumila;-;-;-;-;-;-;;;With.;;;;
+bryophytes;Amblystegiaceae;kand elod;Kandaea elodes;-;-;-;-;-;-;;;(Lindb.) Jan Kučera & Hedenäs;;;;
+bryophytes;Rhabdoweisiaceae;kiae blyt;Arctoa blyttii;-;-;-;-;-;-;;;(Bruch & Schimp.) Loeske;Kiaeria blyttii (Bruch & Schimp.) Broth.;;;
+bryophytes;Dicranaceae;kiae falc;Kiaeria falcata;-;-;-;-;-;-;;;(Hedw.) I.Hagen;;;;
+bryophytes;Rhabdoweisiaceae;kiae star;Arctoa starkei;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Loeske;Kiaeria starkei (F.Weber & D.Mohr) I.Hagen;;Kiaeria starkei;HER
+bryophytes;Brachytheciaceae;kind prae;Kindbergia praelonga;-;-;-;-;-;-;;;(Hedw.) Ochyra;;;;
 bryophytes;Lepidoziaceae;kurz spec ies;Kurzia sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Lepidoziaceae;kurz pauc;Kurzia pauciflora;-;-;-;-;-;-;;;(Dicks.) Grolle;;;Kurzia pauciflora;OXY
-bryophytes;Jungermanniaceae;leio bade;Leiocolea badensis;-;-;-;-;-;-;;;(Gottsche) Jörg.;;;;
-bryophytes;Jungermanniaceae;leio bant;Leiocolea bantriensis;-;-;-;-;-;-;;;(Hook.) Jörg.;;;;
-bryophytes;Jungermanniaceae;leio coll;Leiocolea collaris;6;3;6;6;9;n.a.;Karrer;as Lophozia collaris (Leiocolea muelleri);(Nees) Schljakov;;;;
-bryophytes;Jungermanniaceae;leio hete;Leiocolea heterocolpos;-;-;-;-;-;-;;;(Thed. ex Hartm.) H.Buch;;;;
+bryophytes;Lepidoziaceae;kurz tric;Kurzia trichoclados;-;-;-;-;-;-;;;(Müll.Frib.) Grolle;;;;
+bryophytes;Jungermanniaceae;leio bade;Mesoptychia badensis;-;-;-;-;-;-;;;(Gottsche ex Rabenh.) L.Söderstr. & Váňa;Leiocolea badensis (Gottsche) Jörg.;;;
+bryophytes;Jungermanniaceae;leio bant;Mesoptychia bantriensis;-;-;-;-;-;-;;;(Hook.) L.Söderstr. & Váňa;Leiocolea bantriensis (Hook.) Jörg.;;;
+bryophytes;Jungermanniaceae;leio coll;Mesoptychia collaris;6;3;6;6;9;n.a.;Karrer;as Lophozia collaris (Leiocolea muelleri);(Nees) L.Söderstr. & Váňa;Leiocolea collaris (Nees) Schljakov;;;
+bryophytes;Jungermanniaceae;leio hete;Mesoptychia heterocolpos;-;-;-;-;-;-;;;(Thed. ex Hartm.) L.Söderstr. & Váňa;Leiocolea heterocolpos (Thed. ex Hartm.) H.Buch;;;
 bryophytes;Jungermanniaceae;leio spec ies;Leiocolea sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Lejeuneaceae;leje cavi;Lejeunea cavifolia;-;-;-;-;-;-;;;(Ehrh.) Lindb.;;;;
 bryophytes;Lepidoziaceae;lepi rept;Lepidozia reptans;-;-;-;-;-;-;;;(L.) Dumort.;;;;
+bryophytes;Meesiaceae;lept pyri;Leptobryum pyriforme;-;-;-;-;-;-;;;(Hedw.) Wilson;;;;
+bryophytes;Amblystegiaceae;lept ripa;Leptodictyum riparium;-;-;-;-;-;-;;;(Hedw.) Warnst.;;;;
+bryophytes;Neckeraceae;lept smit;Leptodon smithii;-;-;-;-;-;-;;;(Hedw.) F.Weber & D.Mohr;;;;
+bryophytes;Pottiaceae;lept styr;Leptodontium styriacum;-;-;-;-;-;-;;;(Jur.) Limpr.;;;;
+bryophytes;Pseudoleskeaceae;lesc muta;Lescuraea mutabilis;-;-;-;-;-;-;;;(Brid.) Lindb. ex I.Hagen;;;;
+bryophytes;Pseudoleskeaceae;lesc pate;Lescuraea patens;-;-;-;-;-;-;;;Lindb.;;;;
+bryophytes;Pseudoleskeaceae;lesc saxi;Lescuraea saxicola;-;-;-;-;-;-;;;(Schimp.) Molendo;;;;
 bryophytes;Leskeaceae;lesk poly;Leskea polycarpa;-;-;-;-;-;-;;;Ehrh. ex Hedw.;;;;
+bryophytes;Dicranaceae;leuc albi;Leucobryum albidum;-;-;-;-;-;-;;;(P.Beauv.) Lindb;;;;
 bryophytes;Dicranaceae;leuc glau;Leucobryum glaucum;-;-;-;-;-;-;;;(Hedw.) Ångstr.;;;;
 bryophytes;Dicranaceae;leuc juni;Leucobryum juniperoideum;-;-;-;-;-;-;;;(Brid.) Müll.Hal.;;;;
 bryophytes;Leucodontaceae;leuc sciu;Leucodon sciuroides;-;-;-;-;-;-;;;(Hedw.) Schwägr.;;;;
+bryophytes;Orthotrichaceae;lewi affi;Lewinskya affinis;-;-;-;-;-;-;;;(Schrad. ex Brid.) F.Lara, Garilleti & Goffinet;;;;
+bryophytes;Orthotrichaceae;lewi fast;Lewinskya fastigiata;-;-;-;-;-;-;;;(Bruch ex Brid.) Vigalondo, F.Lara & Garilleti;;;;
+bryophytes;Orthotrichaceae;lewi kill slat;Lewinskya killiasii s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Orthotrichaceae;lewi kill kill;Lewinskya killiasii ssp. killiasii;-;-;-;-;-;-;;;(Müll.Hal.) Kiebacher, Köckinger & Jan Kučera;;;;
+bryophytes;Orthotrichaceae;lewi kill simo;Lewinskya killiasii ssp. simonyi;-;-;-;-;-;-;;;(Schlüsslmayr) Kiebacher, Köckinger & Jan Kučera;;;;
+bryophytes;Orthotrichaceae;lewi rupe;Lewinskya rupestris;-;-;-;-;-;-;;;(Schleich. ex Schwägr.) F.Lara, Garilleti & Goffinet;;;;
+bryophytes;Orthotrichaceae;lewi stri;Lewinskya striata;-;-;-;-;-;-;;;(Hedw.) F.Lara, Garilleti & Goffinet;;;;
+bryophytes;Jungermanniaceae;lioc subu;Liochlaena subulata;-;-;-;-;-;-;;;(A.Evans) Schljakov;;;;
+bryophytes;Hylocomiaceae;loes brev;Loeskeobryum brevirostre;-;-;-;-;-;-;;;(Brid.) M.Fleisch.;;;;
 bryophytes;Lophocoleaceae;loph bide;Lophocolea bidentata;-;-;-;-;-;-;;;(L.) Dumort.;;;Lophocolea bidentata;GER
 bryophytes;Lophocoleaceae;loph hete;Lophocolea heterophylla;-;-;-;-;-;-;;;(Schrad.) Dumort.;;;;
 bryophytes;Lophocoleaceae;loph mino;Lophocolea minor;-;-;-;-;-;-;;;Nees;;;;
-bryophytes;Jungermanniaceae;loph exci;Lophozia excisa;-;-;-;-;-;-;;;(Dicks.) Dumort.;;;;
-bryophytes;Jungermanniaceae;loph bicr;Lophozia bicrenata;-;-;-;-;-;-;;;(Schmidel ex Hoffm.) Dumort.;;;;
-bryophytes;Jungermanniaceae;loph laxa;Lophozia laxa;-;-;-;-;-;-;;;(Lindb.) Grolle;;;;
-bryophytes;Jungermanniaceae;loph obtu;Lophozia obtusa;-;-;-;-;-;-;;;(Lindb.) A.Evans;;;;
+bryophytes;Jungermanniaceae;loph asce;Lophozia ascendens;-;-;-;-;-;-;;;(Warnst.) R.M.Schust.;;;;
+bryophytes;Lophoziaceae;loph exci;Lophoziopsis excisa;-;-;-;-;-;-;;;(Dicks.) Konstant. & Vilnet;Lophozia excisa (Dicks.) Dumort.;;;
+bryophytes;Anastrophyllaceae;loph bicr;Isopaches bicrenatus;-;-;-;-;-;-;;;(Schmidel ex Hoffm.) H.Buch;Lophozia bicrenata (Schmidel ex Hoffm.) Dumort.;;;
+bryophytes;Jungermanniaceae;loph gutt;Lophozia guttulata;-;-;-;-;-;-;;;(Lindb. & Arnell) A.Evans;;;;
+bryophytes;Lophoziaceae;loph laxa;Heterogemma laxa;-;-;-;-;-;-;;;(Lindb.) Konstant. & Vilnet;Lophozia laxa (Lindb.) Grolle;;;
+bryophytes;Jungermanniaceae;loph long;Lophozia longiflora;-;-;-;-;-;-;;;(Nees) Schiffn.;;;;
+bryophytes;Obtusifoliaceae;loph obtu;Obtusifolium obtusum;-;-;-;-;-;-;;;(Lindb.) S.W.Arnell;Lophozia obtusa (Lindb.) A.Evans;;;
 bryophytes;Jungermanniaceae;loph spec ies;Lophozia sp.;-;-;-;-;-;-;;;;;;;
-bryophytes;Jungermanniaceae;loph sude;Lophozia sudetica;-;-;-;-;-;-;;;(Nees ex Huebener) Grolle;;;;
+bryophytes;Anastrophyllaceae;loph sude;Barbilophozia sudetica;-;-;-;-;-;-;;;(Nees ex Huebener) L.Söderstr., De Roo & Hedd.;Lophozia sudetica (Nees ex Huebener) Grolle;;;
 bryophytes;Jungermanniaceae;loph vent;Lophozia ventricosa;-;-;-;-;-;-;;;(Dicks.) Dumort. sensu Müll.Frib.;;;;
 bryophytes;Jungermanniaceae;loph wenz;Lophozia wenzelii;-;-;-;-;-;-;;;(Nees) Steph.;;;;
+bryophytes;Lophoziaceae;loph jure;Lophoziopsis jurensis;-;-;-;-;-;-;;;(Meyl. ex Müll.Frib.) Mamontov & Vilnet;;;;
+bryophytes;Lophoziaceae;loph long dens;Lophoziopsis longidens;-;-;-;-;-;-;;;(Lindb.) Konstant. & Vilnet;;;;
+bryophytes;Lunulariaceae;lunu cruc;Lunularia cruciata;-;-;-;-;-;-;;;(L.) Dumort. ex Lindb.;;;;
+bryophytes;Aytoniaceae;mann cali;Mannia californica;-;-;-;-;-;-;;;(Gottsche) L.C.Wheeler;;;;
+bryophytes;Aytoniaceae;mann cont slat;Mannia controversa s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Aytoniaceae;mann cont cont;Mannia controversa ssp. controversa;-;-;-;-;-;-;;;(Meyl.) D.B.Schill;;;;
+bryophytes;Aytoniaceae;mann frag;Mannia fragrans;-;-;-;-;-;-;;;(Balb.) Frye & L.Clark;;;;
+bryophytes;Aytoniaceae;mann grac;Mannia gracilis;-;-;-;-;-;-;;;(F.Weber) D.B.Schill & D.G.Long;;;;
+bryophytes;Aytoniaceae;mann pilo;Mannia pilosa;-;-;-;-;-;-;;;(Hornem.) Frye & L.Clark;;;;
 bryophytes;Aytoniaceae;mann tria;Mannia triandra;-;-;-;-;-;-;;;(Scop.) Grolle;;;;
 bryophytes;Marchantiaceae;marc poly slat;Marchantia polymorpha s.lat.;-;-;-;-;-;-;;;;;;;
 bryophytes;Marchantiaceae;marc poly poly;Marchantia polymorpha ssp. polymorpha;-;-;-;-;-;-;;;L.;;;;
+bryophytes;Gymnomitriaceae;mars apic;Marsupella apiculata;-;-;-;-;-;-;;;Schiffn.;;;;
+bryophytes;Gymnomitriaceae;mars boec;Marsupella boeckii;-;-;-;-;-;-;;;(Austin) Lindb. ex Kaal.;;;;
+bryophytes;Gymnomitriaceae;mars cond;Marsupella condensata;-;-;-;-;-;-;;;(Ångstr. ex C.Hartm.) Lindb. ex Kaal.;;;;
+bryophytes;Gymnomitriaceae;mars emar;Marsupella emarginata;-;-;-;-;-;-;;;(Ehrh.) Dumort.;;;;
 bryophytes;Gymnomitriaceae;mars func;Marsupella funckii;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Dumort.;;;;
+bryophytes;Gymnomitriaceae;mars ramo;Marsupella ramosa;-;-;-;-;-;-;;;Müll.Frib.;;;;
 bryophytes;Gymnomitriaceae;mars spec ies;Marsupella sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Gymnomitriaceae;mars spar;Marsupella sparsifolia;-;-;-;-;-;-;;;(Lindb.) Dumort.;;;;
+bryophytes;Gymnomitriaceae;mars spha;Marsupella sphacelata;-;-;-;-;-;-;;;(Giesecke ex Lindenb.) Dumort.;;;;
+bryophytes;Gymnomitriaceae;mars spru;Marsupella sprucei;-;-;-;-;-;-;;;(Limpr.) Bernet;;;;
+bryophytes;Meesiaceae;mees long;Meesia longiseta;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Meesiaceae;mees mino;Meesia minor;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Meesiaceae;mees triq;Meesia triquetra;-;-;-;-;-;-;;;(L. ex Jolycl.) Ångstr.;;;;
 bryophytes;Meesiaceae;mees ulig;Meesia uliginosa;-;-;-;-;-;-;;;Hedw.;;;Meesia uliginosa;SCH
+bryophytes;Jungermanniaceae;meso gill;Mesoptychia gillmanii;-;-;-;-;-;-;;;(Austin) L.Söderstr. & Váňa;;;;
+bryophytes;Jungermanniaceae;meso turb;Mesoptychia turbinata;-;-;-;-;-;-;;;(Raddi) L.Söderstr. & Váňa;;;;
 bryophytes;Metzgeriaceae;metz conj;Metzgeria conjugata;-;-;-;-;-;-;;;Lindb.;;;;
+bryophytes;Metzgeriaceae;metz cons;Metzgeria consanguinea;-;-;-;-;-;-;;;Schiffn.;;;;
 bryophytes;Metzgeriaceae;metz furc;Metzgeria furcata;-;-;-;-;-;-;;;(L.) Dumort.;;;;
+bryophytes;Metzgeriaceae;metz viol;Metzgeria violacea;-;-;-;-;-;-;;;(Ach.) Dumort.;;;;
+bryophytes;Pottiaceae;micr curv;Microbryum curvicollum;-;-;-;-;-;-;;;(Hedw.) R.H.Zander;;;;
+bryophytes;Pottiaceae;micr dava slat;Microbryum davallianum s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;micr dava comm;Microbryum davallianum var. commutatum;-;-;-;-;-;-;;;(Limpr.) R.H.Zander;;;;
+bryophytes;Pottiaceae;micr dava coni;Microbryum davallianum var. conicum;-;-;-;-;-;-;;;(Schleich. ex Schwägr..) R.H.Zander;;;;
+bryophytes;Pottiaceae;micr dava dava;Microbryum davallianum var. davallianum;-;-;-;-;-;-;;;(Sm.) R.H.Zander;;;;
+bryophytes;Pottiaceae;micr floe;Microbryum floerkeanum;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Schimp.;;;;
+bryophytes;Pottiaceae;micr rect;Microbryum rectum;-;-;-;-;-;-;;;(With.) R.H.Zander;;;;
+bryophytes;Pottiaceae;micr star;Microbryum starckeanum;-;-;-;-;-;-;;;(Hedw.) R.H.Zander;;;;
+bryophytes;Brachytheciaceae;micr pumi;Microeurhynchium pumilum;-;-;-;-;-;-;;;(Wilson) Ignatov & Vanderp.;;;;
+bryophytes;Amblystegiaceae;micr saut;Microhypnum sauteri;-;-;-;-;-;-;;;(Schimp.) Jan Kučera & Ignatov;;;;
+bryophytes;Lejeuneaceae;micr ulic;Microlejeunea ulicina;-;-;-;-;-;-;;;(Taylor) Steph.;;;;
+bryophytes;Mniaceae;miel elon;Mielichhoferia elongata;-;-;-;-;-;-;;;(Hoppe & Hornsch. ex Hook.) Hornsch.;;;;
+bryophytes;Mniaceae;miel miel;Mielichhoferia mielichhoferiana;-;-;-;-;-;-;;;(Funck) Loeske;;;;
 bryophytes;Mniaceae;mniu horn;Mnium hornum;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Mniaceae;mniu lyco;Mnium lycopodioides;-;-;-;-;-;-;;;Schwägr.;;;;
 bryophytes;Mniaceae;mniu marg;Mnium marginatum;-;-;-;-;-;-;;;(Dicks.) P.Beauv.;;;;
 bryophytes;Mniaceae;mniu spec ies;Mnium sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Mniaceae;mniu spin;Mnium spinosum;-;-;-;-;-;-;;;(Voit) Schwägr.;;;;
+bryophytes;Mniaceae;mniu spin ulos;Mnium spinulosum;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
 bryophytes;Mniaceae;mniu stel;Mnium stellare;-;-;-;-;-;-;;;Reichard ex Hedw.;;;;
 bryophytes;Mniaceae;mniu thom;Mnium thomsonii;-;-;-;-;-;-;;;Schimp.;;;;
+bryophytes;Moerckiaceae;moer blyt;Moerckia blyttii;-;-;-;-;-;-;;;(Mørch) Brockm.;;;;
+bryophytes;Moerckiaceae;moer flot;Moerckia flotoviana;-;-;-;-;-;-;;;(Nees) Schiffn.;;;;
+bryophytes;Pottiaceae;mole horn;Molendoa hornschuchiana;-;-;-;-;-;-;;;(Hook.) Lindb. ex Limpr.;;;;
+bryophytes;Pottiaceae;mole schl;Molendoa schliephackei;-;-;-;-;-;-;;;(Schlieph.) R.H.Zander;;;;
+bryophytes;Pottiaceae;mole taen;Molendoa taeniatifolia;-;-;-;-;-;-;;;Herzog;;;;
 bryophytes;Mniaceae;myli anom;Mylia anomala;-;-;-;-;-;-;;;(Hook.) Gray;;;;
+bryophytes;Mniaceae;myli tayl;Mylia taylorii;-;-;-;-;-;-;;;(Hook.) Gray;;;;
 bryophytes;Theliaceae;myur jula;Myurella julacea;-;-;-;-;-;-;;;(Schwägr.) Schimp.;;;;
+bryophytes;Theliaceae;myur sibi;Myurella sibirica;-;-;-;-;-;-;;;(Müll.Hal.) Reimers;;;;
 bryophytes;Theliaceae;myur tene;Myurella tenerrima;-;-;-;-;-;-;;;(Brid.) Lindb.;;;;
+bryophytes;Jungermanniaceae;nard brei;Nardia breidleri;-;-;-;-;-;-;;;(Limpr.) Lindb.;;;;
+bryophytes;Jungermanniaceae;nard comp;Nardia compressa;-;-;-;-;-;-;;;(Hook.) Gray;;;;
 bryophytes;Jungermanniaceae;nard geos;Nardia geoscyphus;-;-;-;-;-;-;;;(De Not.) Lindb.;;;;
-bryophytes;Neckeraceae;neck cris;Neckera crispa;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Jungermanniaceae;nard scal;Nardia scalaris;-;-;-;-;-;-;;;Gray;;;;
+bryophytes;Neckeraceae;neck cris;Exsertotheca crispa;-;-;-;-;-;-;;;(Hedw.) S.Olsson, Enroth & D.Quandt;Neckera crispa Hedw.;;;
+bryophytes;Neckeraceae;neck menz;Neckera menziesii;-;-;-;-;-;-;;;Drumm.;;;;
+bryophytes;Neckeraceae;neck olig;Neckera oligocarpa;-;-;-;-;-;-;;;Bruch;;;;
 bryophytes;Neckeraceae;neck penn;Neckera pennata;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Neckeraceae;neck pumi;Neckera pumila;-;-;-;-;-;-;;;Hedw.;;;Neckera pumila;ASP
+bryophytes;Lembophyllaceae;nogo grac;Nogopterium gracile;-;-;-;-;-;-;;;(Hedw.) Crosby & W.R.Buck;;;;
+bryophytes;Notothyladaceae;noto orbi;Notothylas orbicularis;-;-;-;-;-;-;;;(Schwein.) Sull.;;;;
 bryophytes;Cephaloziaceae;nowe curv;Nowellia curvifolia;-;-;-;-;-;-;;;(Dicks.) Mitt.;;;;
+bryophytes;Orthotrichaceae;nyho gymn;Nyholmiella gymnostoma;-;-;-;-;-;-;;;(Bruch ex Brid.) Holmen & E.Warncke;;;;
+bryophytes;Cephaloziaceae;odon denu;Odontoschisma denudatum;-;-;-;-;-;-;;;(Mart.) Dumort.;;;;
+bryophytes;Cephaloziaceae;odon elon;Odontoschisma elongatum;-;-;-;-;-;-;;;(Lindb.) A.Evans;;;;
+bryophytes;Cephaloziaceae;odon fran;Odontoschisma francisci;-;-;-;-;-;-;;;(Hook.) L.Söderstr. & Váňa;;;;
+bryophytes;Cephaloziaceae;odon maco;Odontoschisma macounii;-;-;-;-;-;-;;;(Austin) Underw.;;;;
 bryophytes;Cephaloziaceae;odon spha;Odontoschisma sphagni;-;-;-;-;-;-;;;(Dicks.) Dumort.;;;Odontoschisma sphagni;OXY
 bryophytes;Cephaloziaceae;odon spec ies;Odontoschisma sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Oleolophoziaceae;oleo pers;Oleolophozia perssonii;-;-;-;-;-;-;;;(H.Buch & S.W.Arnell) L.Söderstr., De Roo & Hedd.;;;;
+bryophytes;Polytrichaceae;olig herc;Oligotrichum hercynicum;-;-;-;-;-;-;;;(Hedw.) Lam. & DC.;;;;
+bryophytes;Dicranaceae;onco inte;Oncophorus integerrimus;-;-;-;-;-;-;;;Hedenäs;;;;
 bryophytes;Dicranaceae;onco vire;Oncophorus virens;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
+bryophytes;Rhabdoweisiaceae;orea mart;Oreas martiana;-;-;-;-;-;-;;;(Hoppe & Hornsch.) Brid.;;;;
+bryophytes;Anastrophyllaceae;orth atte;Orthocaulis attenuatus;-;-;-;-;-;-;;;(Mart.) A.Evans;;;;
+bryophytes;Anastrophyllaceae;orth floe;Orthocaulis floerkei;-;-;-;-;-;-;;;(F.Weber & D.Mohr) H.Buch;;;;
+bryophytes;Orthodontiaceae;orth line;Orthodontium lineare;-;-;-;-;-;-;;;Schwägr.;;;;
+bryophytes;Plagiotheciaceae;orth hand;Ortholimnobium handelii;-;-;-;-;-;-;;;(Broth.) C.Schröck & J.T.Wynns;;;;
+bryophytes;Hypnaceae;orth chry;Orthothecium chryseon;-;-;-;-;-;-;;;(Schwägr.) Schimp.;;;;
 bryophytes;Hypnaceae;orth intr;Orthothecium intricatum;-;-;-;-;-;-;;;(Hartm.) Schimp.;;;;
 bryophytes;Hypnaceae;orth rufe;Orthothecium rufescens;-;-;-;-;-;-;;;(Dicks. ex Brid.) Schimp.;;;;
-bryophytes;Orthotrichaceae;orth stri;Orthothecium strictum;-;-;-;-;-;-;;;Lorentz;;;;
-bryophytes;Orthotrichaceae;orth lyel;Orthotrichum lyellii;-;-;-;-;-;-;;;Hook. & Taylor;;;;
-bryophytes;Orthotrichaceae;orth obtu;Orthotrichum obtusifolium;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Hypnaceae;orth stri;Orthothecium strictum;-;-;-;-;-;-;;;Lorentz;;;;
+bryophytes;Orthotrichaceae;orth alpe;Orthotrichum alpestre;-;-;-;-;-;-;;;Bruch & Schimp.;;;;
+bryophytes;Orthotrichaceae;orth anom;Orthotrichum anomalum;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Orthotrichaceae;orth cupu slat;Orthotrichum cupulatum s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Orthotrichaceae;orth cupu cupu;Orthotrichum cupulatum var. cupulatum;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Orthotrichaceae;orth cupu fusc;Orthotrichum cupulatum var. fuscum;-;-;-;-;-;-;;;(Venturi) Boulay;;;;
+bryophytes;Orthotrichaceae;orth cupu ripa;Orthotrichum cupulatum var. riparium;-;-;-;-;-;-;;;Huebener;;;;
+bryophytes;Orthotrichaceae;orth cupu sard;Orthotrichum cupulatum var. sardagnanum;-;-;-;-;-;-;;;(Venturi) Weim.;;;;
+bryophytes;Orthotrichaceae;orth dent;Orthotrichum dentatum;-;-;-;-;-;-;;;T.Kiebacher & Lüth;;;;
+bryophytes;Orthotrichaceae;orth diap;Orthotrichum diaphanum;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Orthotrichaceae;orth lyel;Pulvigera lyellii;-;-;-;-;-;-;;;(Hook. & Taylor) Plášek, Sawicki & Ochyra;Orthotrichum lyellii Hook. & Taylor;;;
+bryophytes;Orthotrichaceae;orth micr;Orthotrichum microcarpum;-;-;-;-;-;-;;;De Not.;;;;
+bryophytes;Orthotrichaceae;orth obtu;Nyholmiella obtusifolia;-;-;-;-;-;-;;;(Brid.) Holmen & E.Warncke;Orthotrichum obtusifolium Brid.;;;
 bryophytes;Orthotrichaceae;orth pall;Orthotrichum pallens;-;-;-;-;-;-;;;Bruch ex Brid.;;;Orthotrichum pallens;PUB
+bryophytes;Orthotrichaceae;orth pate;Orthotrichum patens;-;-;-;-;-;-;;;Bruch ex Brid.;;;;
+bryophytes;Orthotrichaceae;orth pulc;Orthotrichum pulchellum;-;-;-;-;-;-;;;Brunt.;;;;
+bryophytes;Orthotrichaceae;orth pumi;Orthotrichum pumilum;-;-;-;-;-;-;;;Sw. ex anon.;;;;
+bryophytes;Orthotrichaceae;orth roge;Orthotrichum rogeri;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Orthotrichaceae;orth scan;Orthotrichum scanicum;-;-;-;-;-;-;;;Grönvall;;;;
+bryophytes;Orthotrichaceae;orth schi;Orthotrichum schimperi;-;-;-;-;-;-;;;Hammar;;;;
 bryophytes;Orthotrichaceae;orth spec ies;Orthotrichum sp.;-;-;-;-;-;-;;;;;;;
-bryophytes;Orthotrichaceae;orth spec slat;Orthotrichum speciosum s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Orthotrichaceae;orth spec slat;Lewinskya speciosa s.lat.;-;-;-;-;-;-;;;;Orthotrichum speciosum;;;
+bryophytes;Orthotrichaceae;orth stel;Orthotrichum stellatum;-;-;-;-;-;-;;;Brid.;;;;
 bryophytes;Orthotrichaceae;orth stra;Orthotrichum stramineum;-;-;-;-;-;-;;;;;;;
-bryophytes;Oxymitraceae;oxym incr;Oxymitria incrassata;-;-;-;-;-;-;;;(Brot.) Sérgio & Sim-Sim;;;;
+bryophytes;Orthotrichaceae;orth tene;Orthotrichum tenellum;-;-;-;-;-;-;;;Bruch ex Brid.;;;;
+bryophytes;Orthotrichaceae;orth urni;Orthotrichum urnigerum;-;-;-;-;-;-;;;Myrin;;;;
+bryophytes;Ricciaceae;oxym incr;Oxymitra incrassata;-;-;-;-;-;-;;;(Brot.) Sérgio & Sim-Sim;Oxymitria incrassata (Brot.) Sérgio & Sim-Sim;;;
+bryophytes;Brachytheciaceae;oxyr dist;Oxyrrhynchium distichum;-;-;-;-;-;-;;;(J.E.Zetterst.) Hedenäs;;;;
 bryophytes;Brachytheciaceae;oxyr hian hian;Oxyrrhynchium hians var. hians;-;-;-;-;-;-;;;(Hedw.) Loeske;;;Oxyrrhynchium hians;GER
-bryophytes;Pottiaceae;oxys tenu;Oxystegus tenuirostris;4;5;3;7;5;n.a.;Karrer;as Oxystegus cylindricus var. Holtii;(Hook. & Taylor) A.J.E.Sm.;;;;
+bryophytes;Brachytheciaceae;oxyr schl;Oxyrrhynchium schleicheri;-;-;-;-;-;-;;;(R.Hedw.) Röll;;;;
+bryophytes;Brachytheciaceae;oxyr spec;Oxyrrhynchium speciosum;-;-;-;-;-;-;;;(Brid.) Warnst.;;;;
+bryophytes;Brachytheciaceae;oxyr swar;Oxyrrhynchium swartzii;-;-;-;-;-;-;;;(Turner) Warnst.;;;;
+bryophytes;Pottiaceae;oxys tenu;Chionoloma tenuirostre;4;5;3;7;5;n.a.;Karrer;as Oxystegus cylindricus var. Holtii;(Hook. & Taylor) M.Alonso, M.J.Cano & J.A.Jiménez;Oxystegus tenuirostris (Hook. & Taylor) A.J.E.Sm.;;;
+bryophytes;Pallaviciniaceae;pall lyel;Pallavicinia lyellii;-;-;-;-;-;-;;;(Hook.) Gray;;;;
+bryophytes;Meesiaceae;palu squa;Paludella squarrosa;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
 bryophytes;Amblystegiaceae;palu comm slat;Palustriella commutata s.lat.;-;-;-;-;-;-;;;;;;Palustriella commutata;MON
 bryophytes;Amblystegiaceae;palu comm comm;Palustriella commutata var. commutata;-;-;-;-;-;-;;;(Hedw.) Ochyra;;;Palustriella commutata;MON
-bryophytes;Amblystegiaceae;palu comm falc;Palustriella commutata var. falcata;-;-;-;-;-;-;;;(Brid.) Ochyra;;;Palustriella commutata;MON
-bryophytes;Amblystegiaceae;palu comm sulc;Palustriella commutata var. sulcata;-;-;-;-;-;-;;;(Lindb.) Ochyra;;;Palustriella commutata;MON
+bryophytes;Amblystegiaceae;palu comm falc;Palustriella falcata;-;-;-;-;-;-;;;(Brid.) Hedenäs;Palustriella commutata var. falcata (Brid.) Ochyra, Palustriella commutata var. sulcata (Lindb.) Ochyra;;Palustriella commutata;MON
 bryophytes;Amblystegiaceae;palu deci;Palustriella decipiens;-;-;-;-;-;-;;;(De Not.) Ochyra;;;Palustriella decipiens;MON
 bryophytes;Dicranaceae;para ener;Paraleucobryum enerve;-;-;-;-;-;-;;;(Thed.) Loeske;;;;
 bryophytes;Dicranaceae;para long;Paraleucobryum longifolium;-;-;-;-;-;-;;;(Ehrh. ex Hedw.) Loeske;;;;
+bryophytes;Dicranaceae;para saut;Paraleucobryum sauteri;-;-;-;-;-;-;;;(Bruch & Schimp.) Loeske;;;;
+bryophytes;Plagiochilaceae;pedi inte;Pedinophyllum interruptum;-;-;-;-;-;-;;;(Nees) Kaal.;;;;
+bryophytes;Thuidiaceae;pele minu;Pelekium minutulum;-;-;-;-;-;-;;;(Hedw.) Touw;;;;
 bryophytes;Pelliaceae;pell endi;Pellia endiviifolia;-;-;-;-;-;-;;;(Dicks.) Dumort.;;;Pellia endiviifolia;ADI
 bryophytes;Pelliaceae;pell epip;Pellia epiphylla;-;-;-;-;-;-;;;(L.) Corda;;;Pellia epiphylla;MON
+bryophytes;Pelliaceae;pell nees;Pellia neesiana;-;-;-;-;-;-;;;(Gottsche) Limpr.;;;;
 bryophytes;Pelliaceae;pell spec ies;Pellia sp.;-;-;-;-;-;-;;;Dicks.;;;;
+bryophytes;Cleveaceae;pelt quad;Peltolepis quadrata;-;-;-;-;-;-;;;(Saut.) Müll.Frib.;;;;
+bryophytes;Notothyladaceae;phae caro;Phaeoceros carolinianus;-;-;-;-;-;-;;;(Michx.) Prosk.;;;;
 bryophytes;Bartramiaceae;phil calc;Philonotis calcarea;-;-;-;-;-;-;;;(Bruch & Schimp.) Schimp.;;;Philonotis calcarea;MON+SCH
 bryophytes;Bartramiaceae;phil caes;Philonotis caespitosa;-;-;-;-;-;-;;;Jur.;;;;
+bryophytes;Bartramiaceae;phil capi;Philonotis capillaris;-;-;-;-;-;-;;;Lindb.;;;;
 bryophytes;Bartramiaceae;phil font;Philonotis fontana;-;-;-;-;-;-;;;(L. ex Hedw.) Brid.;;;Philonotis fontana;MON+SCH
+bryophytes;Bartramiaceae;phil marc;Philonotis marchica;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
 bryophytes;Bartramiaceae;phil seri;Philonotis seriata;-;-;-;-;-;-;;;Mitt.;;;Philonotis seriata;MON
 bryophytes;Bartramiaceae;phil spec ies;Philonotis sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Bartramiaceae;phil tome;Philonotis tomentella;-;-;-;-;-;-;;;Molendo;;;Philonotis tomentella;MON
-bryophytes;Bryaceae;plag demi;Plagiobryum demissum;-;-;-;-;-;-;;;(Hook.) Lindb.;;;;
+bryophytes;Funariaceae;phys aren;Physcomitrium arenicola;-;-;-;-;-;-;;;Laz.;;;;
+bryophytes;Funariaceae;phys eury;Physcomitrium eurystomum;-;-;-;-;-;-;;;Sendtn.;;;;
+bryophytes;Funariaceae;phys pate;Physcomitrium patens;-;-;-;-;-;-;;;(Hedw.) Mitt.;;;;
+bryophytes;Funariaceae;phys pyri;Physcomitrium pyriforme;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
+bryophytes;Funariaceae;phys spha;Physcomitrium sphaericum;-;-;-;-;-;-;;;(C.F.Ludw. ex Schkuhr) Brid.;;;;
+bryophytes;Bryaceae;plag demi;Bryum demissum;-;-;-;-;-;-;;;Hook.;Plagiobryum demissum (Hook.) Lindb.;;;
 bryophytes;Plagiochilaceae;plag aspl;Plagiochila asplenioides;-;-;-;-;-;-;;;(L. emend. Taylor) Dumort.;;;;
+bryophytes;Plagiochilaceae;plag brit;Plagiochila britannica;-;-;-;-;-;-;;;Paton;;;;
 bryophytes;Plagiochilaceae;plag pore;Plagiochila porelloides;-;-;-;-;-;-;;;(Torr. ex Nees) Lindenb.;;;;
 bryophytes;Mniaceae;plag affi;Plagiomnium affine;-;-;-;-;-;-;;;(Blandow ex Funck) T.J.Kop.;;;Plagiomnium affine;GER
 bryophytes;Mniaceae;plag cusp;Plagiomnium cuspidatum;-;-;-;-;-;-;;;(Hedw.) T.J.Kop.;;;;
+bryophytes;Mniaceae;plag elat;Plagiomnium elatum;-;-;-;-;-;-;;;(Bruch & Schimp.) T.J.Kop.;;;;
 bryophytes;Mniaceae;plag elli;Plagiomnium ellipticum;-;-;-;-;-;-;;;(Brid.) T.J.Kop.;;;;
 bryophytes;Mniaceae;plag medi;Plagiomnium medium;-;-;-;-;-;-;;;(Bruch & Schimp.) T.J.Kop.;;;;
 bryophytes;Mniaceae;plag rost;Plagiomnium rostratum;-;-;-;-;-;-;;;(Schrad.) T.J.Kop.;;;;
@@ -4783,105 +5263,282 @@ bryophytes;Mniaceae;plag nium undu;Plagiomnium undulatum;-;-;-;-;-;-;;;(Hedw.) T
 bryophytes;Bartramiaceae;plag oede;Plagiopus oederianus;-;-;-;-;-;-;;;(Sw.) H.A.Crum & L.E.Anderson;;;;
 bryophytes;Plagiotheciaceae;plag cavi;Plagiothecium cavifolium;-;-;-;-;-;-;;;(Brid.) Z.Iwats.;;;;
 bryophytes;Plagiotheciaceae;plag dent;Plagiothecium denticulatum;-;-;-;-;-;-;;;(L. ex Hedw.) Schimp.;;;;
-bryophytes;Plagiotheciaceae;plag laet secu;Plagiothecium laetum var. secundum;-;-;-;-;-;-;;;(Lindb.) Frisvoll et al.;Plagiothecium curvifolium;;Plagiothecium laetum;GER
-bryophytes;Plagiotheciaceae;plag plat;Plagiothecium platyphyllum;-;-;-;-;-;-;;;Mönk.;;;;
-bryophytes;Plagiotheciaceae;plag ruth;Plagiothecium ruthei;-;-;-;-;-;-;;;Limpr.;;;;
+bryophytes;Plagiotheciaceae;plag laet;Plagiothecium laetum;-;-;-;-;-;-;;;Schimp.;;;;
+bryophytes;Plagiotheciaceae;plag laet secu;Plagiothecium curvifolium;-;-;-;-;-;-;;;Schlieph. ex Limpr.;Plagiothecium laetum var. secundum (Lindb.) Frisvoll et al.;;Plagiothecium laetum;GER
+bryophytes;Plagiotheciaceae;plag late;Plagiothecium latebricola;-;-;-;-;-;-;;;Schimp.;;;;
+bryophytes;Plagiotheciaceae;plag neck;Plagiothecium neckeroideum;-;-;-;-;-;-;;;Schimp.;;;;
+bryophytes;Plagiotheciaceae;plag nemo;Plagiothecium nemorale;-;-;-;-;-;-;;;(Mitt.) A.Jaeger;;;;
+bryophytes;Plagiotheciaceae;plag plat;Plagiothecium sylvaticum;-;-;-;-;-;-;;;(Brid.) Mönk.;Plagiothecium platyphyllum Mönk.;;;
+bryophytes;Plagiotheciaceae;plag ruth;Plagiothecium denticulatum var. undulatum;-;-;-;-;-;-;;;R.Ruthe ex Geh.;Plagiothecium ruthei Limpr.;;;
 bryophytes;Plagiotheciaceae;plag cium undu;Plagiothecium undulatum;-;-;-;-;-;-;;;(L. ex Hedw.) Schimp.;;;;
 bryophytes;Plagiotheciaceae;plag cium spec ies;Plagiothecium sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Plagiotheciaceae;plag succ;Plagiothecium succulentum;-;-;-;-;-;-;;;(Wilson) Lindb.;;;;
+bryophytes;Brachytheciaceae;plas stri;Plasteurhynchium striatulum;-;-;-;-;-;-;;;(Spruce) M.Fleisch.;;;;
 bryophytes;Amblystegiaceae;plat jung;Platydictya jungermannioides;3;n.a.;n.a.;5;7;4;Hill2007;;(Brid.) H.A.Crum;;;;
 bryophytes;Hypnaceae;plat repe;Platygyrium repens;-;-;-;-;-;-;;;(Brid.) Schimp.;;;;
-bryophytes;Brachytheciaceae;plat ripa;Platyhypnidium riparioides;-;-;-;-;-;-;;;(Hedw.) Dixon;;;;
-bryophytes;Pottiaceae;pleu squa;Pleurochaete squarrosa;-;-;-;-;-;-;;;(Brid.) Lindb.;;;;
+bryophytes;Brachytheciaceae;plat ripa;Rhynchostegium riparioides;-;-;-;-;-;-;;;(Hedw.) Cardot;Platyhypnidium riparioides (Hedw.) Dixon;;;
+bryophytes;Amblystegiaceae;plat alpe;Platyhypnum alpestre;-;-;-;-;-;-;;;(Hedw.) Ochyra;;;;
+bryophytes;Amblystegiaceae;plat alpi;Platyhypnum alpinum;-;-;-;-;-;-;;;(Lindb.) Loeske;;;;
+bryophytes;Amblystegiaceae;plat coch;Platyhypnum cochlearifolium;-;-;-;-;-;-;;;(Venturi) Ochyra;;;;
+bryophytes;Amblystegiaceae;plat duri;Platyhypnum duriusculum;-;-;-;-;-;-;;;(De Not.) Ochyra;;;;
+bryophytes;Amblystegiaceae;plat moll;Platyhypnum molle;-;-;-;-;-;-;;;(Hedw.) Loeske;;;;
+bryophytes;Amblystegiaceae;plat smit;Platyhypnum smithii;-;-;-;-;-;-;;;(Sw.) Ochyra;;;;
+bryophytes;Ditrichaceae;pleu acum;Pleuridium acuminatum;-;-;-;-;-;-;;;Lindb.;;;;
+bryophytes;Ditrichaceae;pleu subu;Pleuridium subulatum;-;-;-;-;-;-;;;(Hedw.) Rabenh.;;;;
+bryophytes;Pottiaceae;pleu squa;Tortella squarrosa;-;-;-;-;-;-;;;(Brid.) Limpr.;Pleurochaete squarrosa (Brid.) Lindb.;;;
 bryophytes;Hylocomiaceae;pleu schr;Pleurozium schreberi;6;3;6;4;2;n.a.;Karrer;;(Willd. ex Brid.) Mitt.;;;Pleurozium schreberi;BRA+PIC
+bryophytes;Polytrichaceae;pogo aloi;Pogonatum aloides;-;-;-;-;-;-;;;(Hedw.) P.Beauv.;;;;
+bryophytes;Polytrichaceae;pogo nanu;Pogonatum nanum;-;-;-;-;-;-;;;(Hedw.) P.Beauv.;;;;
 bryophytes;Polytrichaceae;pogo urni;Pogonatum urnigerum;-;-;-;-;-;-;;;(L. ex Hedw.) P.Beauv.;;;;
+bryophytes;Bryaceae;pohl anda;Pohlia andalusica;-;-;-;-;-;-;;;(Höhn.) Broth.;;;;
+bryophytes;Bryaceae;pohl andr;Pohlia andrewsii;-;-;-;-;-;-;;;A.J.Shaw;;;;
+bryophytes;Bryaceae;pohl anno;Pohlia annotina;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
+bryophytes;Bryaceae;pohl bulb;Pohlia bulbifera;-;-;-;-;-;-;;;(Warnst.) Warnst.;;;;
+bryophytes;Bryaceae;pohl camp;Pohlia camptotrachela;-;-;-;-;-;-;;;(Renauld & Cardot) Broth.;;;;
 bryophytes;Bryaceae;pohl crud;Pohlia cruda;-;-;-;-;-;-;;;(L. ex Hedw.) Lindb.;;;;
+bryophytes;Bryaceae;pohl crud ides;Pohlia crudoides;-;-;-;-;-;-;;;(Sull. & Lesq.) Broth.;;;;
 bryophytes;Bryaceae;pohl drum;Pohlia drummondii;-;-;-;-;-;-;;;(Müll.Hal.) A.L.Andrews;;;Pohlia drummondii;HER
+bryophytes;Bryaceae;pohl elon slat;Pohlia elongata s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Bryaceae;pohl elon acum;Pohlia elongata var. acuminata;-;-;-;-;-;-;;;(Hornsch.) Huebener;;;;
+bryophytes;Bryaceae;pohl elon elon;Pohlia elongata var. elongata;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Bryaceae;pohl elon gree;Pohlia elongata var. greenii;-;-;-;-;-;-;;;(Brid.) A.J.Shaw;;;;
 bryophytes;Bryaceae;pohl filu;Pohlia filum;-;-;-;-;-;-;;;(Schimp.) Martensson;;;;
+bryophytes;Bryaceae;pohl flex slat;Pohlia flexuosa s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Bryaceae;pohl flex pseu;Pohlia flexuosa var. pseudomuyldermansii;-;-;-;-;-;-;;;(Arts, Nordhorn-Richter & A.J.E.Sm.) A.J.E.Sm.;;;;
+bryophytes;Bryaceae;pohl lesc;Pohlia lescuriana;-;-;-;-;-;-;;;(Sull.) Ochi;;;;
+bryophytes;Bryaceae;pohl long;Pohlia longicolla;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
+bryophytes;Bryaceae;pohl ludw;Pohlia ludwigii;-;-;-;-;-;-;;;(Spreng. ex Schwägr.) Broth.;;;;
+bryophytes;Bryaceae;pohl lute;Pohlia lutescens;-;-;-;-;-;-;;;(Limpr.) H.Lindb.;;;;
+bryophytes;Bryaceae;pohl mela;Pohlia melanodon;-;-;-;-;-;-;;;(Brid.) A.J.Shaw;;;;
 bryophytes;Bryaceae;pohl nuta slat;Pohlia nutans s.lat.;-;-;-;-;-;-;;;;;;;
 bryophytes;Bryaceae;pohl nuta nuta;Pohlia nutans ssp. nutans;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
 bryophytes;Bryaceae;pohl nuta schi;Pohlia nutans ssp. schimperi;-;-;-;-;-;-;;;(Müll.Hal.) Nyholm;;;;
+bryophytes;Bryaceae;pohl obtu;Pohlia obtusifolia;-;-;-;-;-;-;;;(Vill. ex Brid.) L.F.Koch;;;;
+bryophytes;Bryaceae;pohl prol;Pohlia proligera;-;-;-;-;-;-;;;(Kindb.) Lindb. ex Broth.;;;;
 bryophytes;Bryaceae;pohl spec ies;Pohlia sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Bryaceae;pohl spha;Pohlia sphagnicola;-;-;-;-;-;-;;;(Bruch & Schimp.) Broth.;;;;
+bryophytes;Bryaceae;pohl tund;Pohlia tundrae;-;-;-;-;-;-;;;A.J.Shaw;;;;
+bryophytes;Bryaceae;pohl vexa;Pohlia vexans;-;-;-;-;-;-;;;(Limpr.) H.Lindb.;;;;
+bryophytes;Bryaceae;pohl wahl slat;Pohlia wahlenbergii s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Bryaceae;pohl wahl glac;Pohlia wahlenbergii var. glacialis;-;-;-;-;-;-;;;(Brid.) E.F.Warb.;;;;
 bryophytes;Bryaceae;pohl wahl wahl;Pohlia wahlenbergii var. wahlenbergii;-;-;-;-;-;-;;;(F.Weber & D.Mohr) A.L.Andrews;;;Pohlia wahlenbergii;MON
-bryophytes;Polytrichaceae;poly alpi;Polytrichum alpinum;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Polytrichaceae;poly sept;Polytrichastrum septentrionale;-;-;-;-;-;-;;;(Brid.) E.I.Ivanova, N.E.Bell & Ignatov;;;;
+bryophytes;Polytrichaceae;poly alpi;Polytrichastrum alpinum;-;-;-;-;-;-;;;(Hedw.) G.L.Sm.;Polytrichum alpinum Hedw.;;;
 bryophytes;Polytrichaceae;poly comm;Polytrichum commune;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Polytrichaceae;poly form;Polytrichum formosum;-;-;-;-;-;-;;;Hedw.;;;Polytrichum formosum;QUE
 bryophytes;Polytrichaceae;poly juni;Polytrichum juniperinum;-;-;-;-;-;-;;;Willd. ex Hedw.;;;;
 bryophytes;Polytrichaceae;poly long;Polytrichum longisetum;-;-;-;-;-;-;;;Sw. ex Brid.;;;;
+bryophytes;Polytrichaceae;poly pall;Polytrichum pallidisetum;-;-;-;-;-;-;;;Funck;;;;
 bryophytes;Polytrichaceae;poly peri;Polytrichum perigoniale;-;-;-;-;-;-;;;Michx.;;;;
 bryophytes;Polytrichaceae;poly pili;Polytrichum piliferum;-;-;-;-;-;-;;;Schreb. ex Hedw.;;;Polytrichum piliferum;COR+SED
-bryophytes;Polytrichaceae;poly sexa;Polytrichum sexangulare;-;-;-;-;-;-;;;Flörke ex Brid.;;;;
+bryophytes;Polytrichaceae;poly sexa;Polytrichastrum sexangulare;-;-;-;-;-;-;;;(Brid.) G.L.Sm.;Polytrichum sexangulare Flörke ex Brid.;;;
 bryophytes;Polytrichaceae;poly stri;Polytrichum strictum;-;-;-;-;-;-;;;Menzies ex Brid.;;;Polytrichum strictum;OXY
 bryophytes;Polytrichaceae;poly spec ies;Polytrichum sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Porellaceae;pore arbo;Porella arboris-vitae;-;-;-;-;-;-;;;(With.) Grolle;;;;
 bryophytes;Porellaceae;pore cord;Porella cordaeana;-;-;-;-;-;-;;;(Huebener) Moore;;;;
 bryophytes;Porellaceae;pore plat;Porella platyphylla;-;-;-;-;-;-;;;(L.) Pfeiff.;;;Porella platyphylla;POD
-bryophytes;Marchantiaceae;prei quad;Preissia quadrata;-;-;-;-;-;-;;;(Scop.) Nees;;;Preissia quadrata;FES
+bryophytes;Pottiaceae;pott caes;Pottiopsis caespitosa;-;-;-;-;-;-;;;(Brid.) Blockeel & A.J.E.Sm.;;;;
+bryophytes;Gymnomitriaceae;pras suec;Prasanthus suecicus;-;-;-;-;-;-;;;(Gottsche) Lindb.;;;;
+bryophytes;Marchantiaceae;prei quad;Marchantia quadrata;-;-;-;-;-;-;;;Scop.;Preissia quadrata (Scop.) Nees;;Preissia quadrata;FES
 bryophytes;Marchantiaceae;prei spec ies;Preissia sp.;-;-;-;-;-;-;;;;;;;
-bryophytes;Amblystegiaceae;pseu trif;Pseudocalliergon trifarium;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Loeske;;;;
-bryophytes;Leskeaceae;pseu incu;Pseudoleskea incurvata;-;-;-;-;-;-;;;(Hedw.) Loeske;;;;
+bryophytes;Cephaloziellaceae;prot elon;Protolophozia elongata;-;-;-;-;-;-;;;(Steph.) Schljakov;;;;
+bryophytes;Ditrichaceae;pseu niti;Pseudephemerum nitidum;-;-;-;-;-;-;;;(Hedw.) Loeske;;;;
+bryophytes;Mniaceae;pseu cinc;Pseudobryum cinclidioides;-;-;-;-;-;-;;;(Huebener) T.J.Kop.;;;;
+bryophytes;Amblystegiaceae;pseu trif;Drepanocladus trifarius;-;-;-;-;-;-;;;(F.Weber & D.Mohr) Broth. ex Paris;Pseudocalliergon trifarium (F.Weber & D.Mohr) Loeske;;;
+bryophytes;Amblystegiaceae;pseu radi cale;Pseudocampylium radicale;-;-;-;-;-;-;;;(P.Beauv.) Vanderp. & Hedenäs;;;;
+bryophytes;Pottiaceae;pseu horn;Pseudocrossidium hornschuchianum;-;-;-;-;-;-;;;(Schultz) R.H.Zander;;;;
+bryophytes;Pottiaceae;pseu revo;Pseudocrossidium revolutum;-;-;-;-;-;-;;;(Brid.) R.H.Zander;;;;
+bryophytes;Pylaisiaceae;pseu eugy;Pseudohygrohypnum eugyrium;-;-;-;-;-;-;;;(Schimp.) Kanda;;;;
+bryophytes;Pylaisiaceae;pseu fert;Pseudohygrohypnum fertile;-;-;-;-;-;-;;;(Sendtn.) Jan Kučera & Ignatov;;;;
+bryophytes;Pseudoleskeaceae;pseu incu;Lescuraea incurvata;-;-;-;-;-;-;;;(Hedw.) E.Lawton;Pseudoleskea incurvata (Hedw.) Loeske;;;
 bryophytes;Leskeaceae;pseu nerv;Pseudoleskeella nervosa;-;-;-;-;-;-;;;(Brid.) Nyholm;;;;
-bryophytes;Leskeaceae;pseu radi;Pseudoleskea radicosa;-;-;-;-;-;-;;;(Mitt.) Macoun & Kindb.;;;;
+bryophytes;Pseudoleskeaceae;pseu radi;Lescuraea radicosa;-;-;-;-;-;-;;;(Mitt.) Mönk.;Pseudoleskea radicosa (Mitt.) Macoun & Kindb.;;;
 bryophytes;Leskeaceae;pseu cate;Pseudoleskeella catenulata;-;-;-;-;-;-;;;(Brid. ex Schrad.) Kindb.;;;;
+bryophytes;Leskeaceae;pseu rupe;Pseudoleskeella rupestris;-;-;-;-;-;-;;;(Berggr.) Hedenäs & L.Söderstr.;;;;
+bryophytes;Leskeaceae;pseu tect;Pseudoleskeella tectorum;-;-;-;-;-;-;;;(Funck ex Brid.) Kindb. ex Broth.;;;;
+bryophytes;Plagiotheciaceae;pseu eleg;Pseudotaxiphyllum elegans;-;-;-;-;-;-;;;(Brid.) Z.Iwats.;;;;
 bryophytes;Pterigynandraceae;pter fili slat;Pterigynandrum filiforme s.lat;-;-;-;-;-;-;;;;;;;
 bryophytes;Pterigynandraceae;pter fili maju;Pterigynandrum filiforme var. majus;-;-;-;-;-;-;;;(De Not.) De Not.;;;;
+bryophytes;Pottiaceae;pter kozl;Pterygoneurum kozlovii;-;-;-;-;-;-;;;Laz.;;;;
+bryophytes;Pottiaceae;pter lame;Pterygoneurum lamellatum;-;-;-;-;-;-;;;(Lindb.) Jur.;;;;
+bryophytes;Pottiaceae;pter ovat;Pterygoneurum ovatum;-;-;-;-;-;-;;;(Hedw.) Dixon;;;;
+bryophytes;Pottiaceae;pter subs;Pterygoneurum subsessile;-;-;-;-;-;-;;;(Brid.) Jur.;;;;
 bryophytes;Ptilidiaceae;ptil cili;Ptilidium ciliare;-;-;-;-;-;-;;;(L.) Hampe;;;;
 bryophytes;Ptilidiaceae;ptil pulc;Ptilidium pulcherrimum;-;-;-;-;-;-;;;(Weber) Vain.;;;;
 bryophytes;Hypnaceae;ptil cris;Ptilium crista-castrensis;-;-;-;-;-;-;;;(L. ex Hedw.) De Not.;;;Ptilium crista-castrensis;PIC
-bryophytes;Thuidiaceae;ptyc plic;Ptychodium plicatum;-;-;-;-;-;-;;;(Schleich. ex F.Weber & D.Mohr) Schimp.;;;;
+bryophytes;Pseudoleskeaceae;ptyc plic;Lescuraea plicata;-;-;-;-;-;-;;;(Schleich. ex F.Weber & D.Mohr) Broth.;Ptychodium plicatum (Schleich. ex F.Weber & D.Mohr) Schimp.;;;
 bryophytes;Hypnaceae;pyla poly;Pylaisia polyantha;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
+bryophytes;Funariaceae;pyra tetr;Pyramidula tetragona;-;-;-;-;-;-;;;(Brid.) Brid.;;;;
 bryophytes;Grimmiaceae;raco acic;Racomitrium aciculare;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
 bryophytes;Grimmiaceae;raco affi;Racomitrium affine;-;-;-;-;-;-;;;(Schleich. ex F.Weber & D.Mohr) Lindb.;;;;
 bryophytes;Grimmiaceae;raco aqua;Racomitrium aquaticum;-;-;-;-;-;-;;;(Brid. ex Schrad.) Brid.;;;;
 bryophytes;Grimmiaceae;raco cane slat;Racomitrium canescens s.lat.;-;-;-;-;-;-;;;(Hedw.) Brid.;;;Racomitrium canescens;COR+SED
 bryophytes;Grimmiaceae;raco cane cane;Racomitrium canescens ssp. canescens;-;-;-;-;-;-;;;(Timm. ex Hedw.) Brid.;;;Racomitrium canescens;COR+SED
 bryophytes;Grimmiaceae;raco elon;Racomitrium elongatum;-;-;-;-;-;-;;;Ehrh. ex Frisvoll;;;Racomitrium elongatum;COR+SED
+bryophytes;Grimmiaceae;raco eric;Racomitrium ericoides;-;-;-;-;-;-;;;(Brid.) Brid.;;;;
+bryophytes;Grimmiaceae;raco fasc;Racomitrium fasciculare;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
+bryophytes;Grimmiaceae;raco hete chum;Racomitrium heterostichum;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
 bryophytes;Grimmiaceae;raco hete;Racomitrium »heterostichum« s.lat.;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
 bryophytes;Grimmiaceae;raco lanu;Racomitrium lanuginosum;-;-;-;-;-;-;;;(Hedw.) Brid.;;;Racomitrium lanuginosum;COC+HER
+bryophytes;Grimmiaceae;raco maco slat;Racomitrium macounii s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Grimmiaceae;raco maco alpi;Racomitrium macounii ssp. alpinum;-;-;-;-;-;-;;;(E.Lawton) Frisvoll;;;;
+bryophytes;Grimmiaceae;raco maco maco;Racomitrium macounii ssp. macounii;-;-;-;-;-;-;;;Kindb.;;;;
 bryophytes;Grimmiaceae;raco micr;Racomitrium microcarpon;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
+bryophytes;Grimmiaceae;raco niva;Racomitrium nivale;-;-;-;-;-;-;;;(Köckinger, Bedn.-Ochyra & Ochyra) Köckinger;;;;
 bryophytes;Grimmiaceae;raco sude;Racomitrium sudeticum;-;-;-;-;-;-;;;(Funck) Bruch & Schimp.;;;Racomitrium sudeticum;HER
 bryophytes;Radulaceae;radu comp;Radula complanata;-;-;-;-;-;-;;;(L.) Dumort.;;;;
+bryophytes;Radulaceae;radu lind;Radula lindenbergiana;-;-;-;-;-;-;;;Gottsche ex C.Hartm.;;;;
+bryophytes;Radulaceae;radu visi;Radula visianica;-;-;-;-;-;-;;;C.Massal.;;;;
+bryophytes;Aytoniaceae;rebo hemi;Reboulia hemisphaerica;-;-;-;-;-;-;;;(L.) Raddi;;;;
+bryophytes;Rhabdoweisiaceae;rhab cris;Rhabdoweisia crispata;-;-;-;-;-;-;;;(Dicks.) Lindb.;;;;
+bryophytes;Rhabdoweisiaceae;rhab fuga;Rhabdoweisia fugax;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
 bryophytes;Aneuraceae;ricc lati;Riccardia latifrons;-;-;-;-;-;-;;;(Lindb.) Lindb.;;;;
 bryophytes;Aneuraceae;ricc spec ies;Riccardia sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Mniaceae;rhiz magn;Rhizomnium magnifolium;-;-;-;-;-;-;;;(Horik.) T.J.Kop.;;;;
 bryophytes;Mniaceae;rhiz punc;Rhizomnium punctatum;-;-;-;-;-;-;;;(Hedw.) T.J.Kop.;;;;
 bryophytes;Mniaceae;rhiz pseu;Rhizomnium pseudopunctatum;-;-;-;-;-;-;;;(Bruch & Schimp.) T.J.Kop.;;;;
+bryophytes;Bryaceae;rhod onta;Rhodobryum ontariense;-;-;-;-;-;-;;;(Kindb.) Kindb.;;;;
 bryophytes;Bryaceae;rhod rose um;Rhodobryum roseum;-;-;-;-;-;-;;;(Hedw.) Limpr.;;;;
+bryophytes;Brachytheciaceae;rhyn curv;Rhynchostegiella curviseta;-;-;-;-;-;-;;;(Brid.) Limpr.;;;;
+bryophytes;Brachytheciaceae;rhyn jacq;Rhynchostegiella jacquinii;-;-;-;-;-;-;;;(Garov.) Limpr.;;;;
+bryophytes;Brachytheciaceae;rhyn tees;Rhynchostegiella teesdalei;-;-;-;-;-;-;;;(Schimp.) Limpr.;;;;
+bryophytes;Brachytheciaceae;rhyn tene;Rhynchostegiella tenella;-;-;-;-;-;-;;;(Dicks.) Limpr.;;;;
+bryophytes;Brachytheciaceae;rhyn conf;Rhynchostegium confertum;-;-;-;-;-;-;;;(Dicks.) Schimp.;;;;
+bryophytes;Brachytheciaceae;rhyn mega;Rhynchostegium megapolitanum;-;-;-;-;-;-;;;(Blandow ex F.Weber & D.Mohr) Schimp.;;;;
 bryophytes;Brachytheciaceae;rhyn mura;Rhynchostegium murale;-;-;-;-;-;-;;;(Neck. ex Hedw.) Schimp.;;;;
+bryophytes;Brachytheciaceae;rhyn rotu;Rhynchostegium rotundifolium;-;-;-;-;-;-;;;(Scop. ex Brid.) Schimp.;;;;
 bryophytes;Hylocomiaceae;rhyt lore;Rhytidiadelphus loreus;-;-;-;-;-;-;;;(Hedw.) Warnst.;;;Rhytidiadelphus loreus;PIC
 bryophytes;Hylocomiaceae;rhyt spec ies;Rhytidiadelphus sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Hylocomiaceae;rhyt squa;Rhytidiadelphus squarrosus;7;3;6;6;5;n.a.;Karrer;;(L. ex Hedw.) Warnst.;;;;
-bryophytes;Hylocomiaceae;rhyt triq;Rhytidiadelphus triquetrus;-;-;-;-;-;-;;;(L. ex Hedw.) Warnst.;;;;
+bryophytes;Hylocomiaceae;rhyt subp;Rhytidiadelphus subpinnatus;-;-;-;-;-;-;;;(Lindb.) T.J.Kop.;;;;
+bryophytes;Hylocomiaceae;rhyt triq;Hylocomiadelphus triquetrus;-;-;-;-;-;-;;;(Hedw.) Ochyra & Stebel;Rhytidiadelphus triquetrus (L. ex Hedw.) Warnst.;;;
 bryophytes;Hylocomiaceae;rhyt rugo;Rhytidium rugosum;-;-;-;-;-;-;;;(Ehrh. ex Hedw.) Kindb.;;;Rhytidium rugosum;FES
+bryophytes;Aneuraceae;ricc cham;Riccardia chamedryfolia;-;-;-;-;-;-;;;(With.) Grolle;;;;
+bryophytes;Aneuraceae;ricc incu;Riccardia incurvata;-;-;-;-;-;-;;;Lindb.;;;;
+bryophytes;Aneuraceae;ricc mult;Riccardia multifida;-;-;-;-;-;-;;;(L.) Gray;;;;
+bryophytes;Aneuraceae;ricc palm;Riccardia palmata;-;-;-;-;-;-;;;(Hedw.) Carruth.;;;;
+bryophytes;Ricciaceae;ricc bifu;Riccia bifurca;-;-;-;-;-;-;;;Hoffm.;;;;
+bryophytes;Ricciaceae;ricc brei;Riccia breidleri;-;-;-;-;-;-;;;Jur. ex Steph.;;;;
+bryophytes;Ricciaceae;ricc cana;Riccia canaliculata;-;-;-;-;-;-;;;Hoffm.;;;;
+bryophytes;Ricciaceae;ricc cave;Riccia cavernosa;-;-;-;-;-;-;;;Hoffm.;;;;
+bryophytes;Ricciaceae;ricc cili iata;Riccia ciliata;-;-;-;-;-;-;;;Hoffm.;;;;
 bryophytes;Ricciaceae;ricc cili;Riccia ciliifera;-;-;-;-;-;-;;;Link ex Lindenb.;;;Riccia ciliifera;ISO
 bryophytes;Ricciaceae;ricc flui;Riccia fluitans;-;-;-;-;-;-;;;L.;;;Riccia fluitans;LEM
+bryophytes;Ricciaceae;ricc fros;Riccia frostii;-;-;-;-;-;-;;;Austin;;;;
+bryophytes;Ricciaceae;ricc glau;Riccia glauca;-;-;-;-;-;-;;;L.;;;;
+bryophytes;Ricciaceae;ricc hueb;Riccia huebeneriana;-;-;-;-;-;-;;;Lindenb.;;;;
+bryophytes;Ricciaceae;ricc papi;Riccia papillosa;-;-;-;-;-;-;;;Moris;;;;
+bryophytes;Ricciaceae;ricc pusi slat;Riccia pusilla s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Ricciaceae;ricc pusi goth;Riccia pusilla ssp. gothica;-;-;-;-;-;-;;;(Damsh. & Hallingb.) Pöltl & Berg;;;;
+bryophytes;Ricciaceae;ricc pusi pusi;Riccia pusilla ssp. pusilla;-;-;-;-;-;-;;;Warnst.;;;;
+bryophytes;Ricciaceae;ricc soro;Riccia sorocarpa;-;-;-;-;-;-;;;Bisch.;;;;
+bryophytes;Ricciaceae;ricc subb;Riccia subbifurca;-;-;-;-;-;-;;;Warnst. ex Croz.;;;;
+bryophytes;Ricciaceae;ricc warn;Riccia warnstorfii;-;-;-;-;-;-;;;Limpr. ex Warnst.;;;;
+bryophytes;Ricciaceae;ricc nata;Ricciocarpos natans;-;-;-;-;-;-;;;(L.) Corda;;;;
+bryophytes;Pylaisiaceae;roal dolo;Roaldia dolomitica;-;-;-;-;-;-;;;(Milde) Hedenäs, Schlesak & D.Quandt;;;;
+bryophytes;Saelaniaceae;sael glau;Saelania glaucescens;-;-;-;-;-;-;;;(Hedw.) Broth.;;;;
 bryophytes;Amblystegiaceae;sani unci;Sanionia uncinata;-;-;-;-;-;-;;;(Hedw.) Loeske;Drepanocladus uncinatus (Hedw.) Warnst.;;Sanionia uncinata;MOL
+bryophytes;Cleveaceae;saut alpi;Sauteria alpina;-;-;-;-;-;-;;;(Nees) Nees;;;;
 bryophytes;Scapaniaceae;scap aequ;Scapania aequiloba;-;-;-;-;-;-;;;(Schwägr.) Dumort.;;;;
+bryophytes;Scapaniaceae;scap apic;Scapania apiculata;-;-;-;-;-;-;;;Spruce;;;;
 bryophytes;Scapaniaceae;scap aspe;Scapania aspera;-;-;-;-;-;-;;;Bernet & M.Bernet;;;;
+bryophytes;Scapaniaceae;scap calc;Scapania calcicola;-;-;-;-;-;-;;;(Arnell & J.Perss.) Ingham;;;;
+bryophytes;Scapaniaceae;scap cari;Scapania carinthiaca;-;-;-;-;-;-;;;J.B.Jack ex Lindb.;;;;
+bryophytes;Scapaniaceae;scap cras;Scapania crassiretis;-;-;-;-;-;-;;;Bryhn;;;;
 bryophytes;Scapaniaceae;scap curt aggr;Scapania curta agg.;-;-;-;-;-;-;;;(Mart.) Dumort.;;;;
 bryophytes;Scapaniaceae;scap cusp;Scapania cuspiduligera;-;-;-;-;-;-;;;(Nees) Müll.Frib.;;;;
-bryophytes;Scapaniaceae;scap irri slat;Scapania irrigua s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Scapaniaceae;scap dege;Scapania degenii;-;-;-;-;-;-;;;Schiffn. ex Müll.Frib.;;;;
+bryophytes;Scapaniaceae;scap gymn;Scapania gymnostomophila;-;-;-;-;-;-;;;Kaal.;;;;
+bryophytes;Scapaniaceae;scap helv;Scapania helvetica;-;-;-;-;-;-;;;Gottsche;;;;
+bryophytes;Scapaniaceae;scap irri slat;Scapania irrigua s.lat.;-;-;-;-;-;-;;;;Scapania irrigua ssp. rufescens (Loeske) R.M.Schust.;;;
 bryophytes;Scapaniaceae;scap irri irri;Scapania irrigua ssp. irrigua;-;-;-;-;-;-;;;(Nees) Nees;;;;
-bryophytes;Scapaniaceae;scap irri rufe;Scapania irrigua ssp. rufescens;-;-;-;-;-;-;;;(Loeske) R.M.Schust.;;;;
+bryophytes;Scapaniaceae;scap ling;Scapania lingulata;-;-;-;-;-;-;;;H.Buch;;;;
+bryophytes;Scapaniaceae;scap mucr;Scapania mucronata;-;-;-;-;-;-;;;H.Buch;;;;
 bryophytes;Scapaniaceae;scap nemo;Scapania nemorea;-;-;-;-;-;-;;;(L.) Grolle;;;;
 bryophytes;Scapaniaceae;scap palu;Scapania paludicola;-;-;-;-;-;-;;;Loeske & Müll.Frib.;;;;
+bryophytes;Scapaniaceae;scap palu dosa;Scapania paludosa;-;-;-;-;-;-;;;(Müll.Frib.) Müll.Frib.;;;;
+bryophytes;Scapaniaceae;scap scan;Scapania scandica;-;-;-;-;-;-;;;(Arnell & H.Buch) Macvicar;;;;
+bryophytes;Scapaniaceae;scap scap;Scapania scapanioides;-;-;-;-;-;-;;;(C.Massal.) Grolle;;;;
 bryophytes;Scapaniaceae;scap spec ies;Scapania sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Scapaniaceae;scap suba;Scapania subalpina;-;-;-;-;-;-;;;(Nees ex Lindenb.) Dumort.;;;;
+bryophytes;Scapaniaceae;scap ulig;Scapania uliginosa;-;-;-;-;-;-;;;(Lindenb.) Dumort.;;;;
+bryophytes;Scapaniaceae;scap umbr;Scapania umbrosa;-;-;-;-;-;-;;;(Schrad.) Dumort.;;;;
 bryophytes;Scapaniaceae;scap undu;Scapania undulata;-;-;-;-;-;-;;;(L.) Dumort.;;;Scapania undulata;MON
+bryophytes;Scapaniaceae;scap verr;Scapania verrucosa;-;-;-;-;-;-;;;Heeg;;;;
+bryophytes;Grimmiaceae;schi agas;Schistidium agassizii;-;-;-;-;-;-;;;Sull. & Lesq.;;;;
 bryophytes;Grimmiaceae;schi apoc;Schistidium apocarpum;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
 bryophytes;Grimmiaceae;schi apoc aggr;Schistidium apocarpum agg.;-;-;-;-;-;-;;;;;;;
 bryophytes;Grimmiaceae;schi atro;Schistidium atrofuscum;-;-;-;-;-;-;;;(Schimp.) Limpr.;;;;
+bryophytes;Grimmiaceae;schi bore;Schistidium boreale;-;-;-;-;-;-;;;Poelt;;;;
 bryophytes;Grimmiaceae;schi brun slat;Schistidium brunnescens s.lat;-;-;-;-;-;-;;;;;;;
 bryophytes;Grimmiaceae;schi brun brun;Schistidium brunnescens ssp. brunnescens;-;-;-;-;-;-;;;Limpr.;;;;
 bryophytes;Grimmiaceae;schi brun gris;Schistidium brunnescens ssp. griseum;-;-;-;-;-;-;;;(Nees & Hornsch.) H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi conf;Schistidium confertum;-;-;-;-;-;-;;;(Funck) Bruch & Schimp.;;;;
+bryophytes;Grimmiaceae;schi conf usum;Schistidium confusum;-;-;-;-;-;-;;;H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi cras;Schistidium crassipilum;-;-;-;-;-;-;;;H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi dupr;Schistidium dupretii;-;-;-;-;-;-;;;(Thér.) W.A.Weber;;;;
+bryophytes;Grimmiaceae;schi echi;Schistidium echinatum;-;-;-;-;-;-;;;Ignatova & H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi eleg slat;Schistidium elegantulum s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Grimmiaceae;schi eleg eleg;Schistidium elegantulum ssp. elegantulum;-;-;-;-;-;-;;;H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi flac;Schistidium flaccidum;-;-;-;-;-;-;;;(De Not.) Ochyra;;;;
+bryophytes;Grimmiaceae;schi fora;Schistidium foraminis-martini;-;-;-;-;-;-;;;Kiebacher, Köckinger & H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi gran;Schistidium grande;-;-;-;-;-;-;;;Poelt;;;;
+bryophytes;Grimmiaceae;schi helv;Schistidium helveticum;-;-;-;-;-;-;;;(Schkuhr) Deguchi;;;;
+bryophytes;Grimmiaceae;schi lanc;Schistidium lancifolium;-;-;-;-;-;-;;;(Kindb.) H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi mamm;Schistidium mammillosum;-;-;-;-;-;-;;;Kiebacher, A. Hodgs. &;;;;
+bryophytes;Grimmiaceae;schi marg;Schistidium marginale;-;-;-;-;-;-;;;H.H.Blom, Bedn.-Ochyra & Ochyra;;;;
+bryophytes;Grimmiaceae;schi obsc;Schistidium obscurum;-;-;-;-;-;-;;;H.H.Blom, Köckinger & Ignatova;;;;
+bryophytes;Grimmiaceae;schi papi;Schistidium papillosum;-;-;-;-;-;-;;;Culm.;;;;
+bryophytes;Grimmiaceae;schi plat;Schistidium platyphyllum;-;-;-;-;-;-;;;(Mitt.) H.Perss.;;;;
+bryophytes;Grimmiaceae;schi prui;Schistidium pruinosum;-;-;-;-;-;-;;;(Wilson ex Schimp.) G.Roth;;;;
+bryophytes;Grimmiaceae;schi pulc;Schistidium pulchrum;-;-;-;-;-;-;;;H.H.Blom;;;;
 bryophytes;Grimmiaceae;schi rivu;Schistidium rivulare;-;-;-;-;-;-;;;(Brid.) Podp.;;;;
+bryophytes;Grimmiaceae;schi robu;Schistidium robustum;-;-;-;-;-;-;;;(Nees & Hornsch.) H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi sord;Schistidium sordidum;-;-;-;-;-;-;;;I.Hagen;;;;
+bryophytes;Grimmiaceae;schi tric slat;Schistidium trichodon s.lat.;-;-;-;-;-;-;;;;;;;
 bryophytes;Grimmiaceae;schi tric tric;Schistidium trichodon var. trichodon;-;-;-;-;-;-;;;(Brid.) Poelt;;;;
 bryophytes;Grimmiaceae;schi spec ies;Schistidium sp.;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Grimmiaceae;schi spin;Schistidium spinosum;-;-;-;-;-;-;;;H.H.Blom & Lüth;;;;
+bryophytes;Grimmiaceae;schi subf;Schistidium subflaccidum;-;-;-;-;-;-;;;(Kindb.) H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi tric nuta;Schistidium trichodon var. nutans;-;-;-;-;-;-;;;H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi umbr;Schistidium umbrosum;-;-;-;-;-;-;;;(J.E.Zetterst.) H.H.Blom;;;;
+bryophytes;Grimmiaceae;schi vene;Schistidium venetum;-;-;-;-;-;-;;;H.H.Blom;;;;
+bryophytes;Scapaniaceae;schi gran etis;Schistochilopsis grandiretis;-;-;-;-;-;-;;;(Lindb. ex Kaal.) Konstant.;;;;
+bryophytes;Scapaniaceae;schi inci;Schistochilopsis incisa;-;-;-;-;-;-;;;(Schrad.) Konstant.;;;;
+bryophytes;Scapaniaceae;schi opac;Schistochilopsis opacifolia;-;-;-;-;-;-;;;(Culm. ex Meyl.) Konstant.;;;;
 bryophytes;Schistostegaceae;schi penn;Schistostega pennata;-;-;-;-;-;-;;;(Hedw.) F.Weber & D.Mohr;;;;
+bryophytes;Anastrophyllaceae;schl quad;Schljakovianthus quadrilobus;-;-;-;-;-;-;;;(Lindb.) Konstant. & Vilnet;;;;
+bryophytes;Brachytheciaceae;sciu curt;Sciuro-hypnum curtum;-;-;-;-;-;-;;;(Lindb.) Ignatov;;;;
+bryophytes;Brachytheciaceae;sciu flot;Sciuro-hypnum flotowianum;-;-;-;-;-;-;;;(Sendtn.) Ignatov & Huttunen;;;;
+bryophytes;Brachytheciaceae;sciu glac;Sciuro-hypnum glaciale;-;-;-;-;-;-;;;(Schimp.) Ignatov & Huttunen;;;;
+bryophytes;Brachytheciaceae;sciu lati;Sciuro-hypnum latifolium;-;-;-;-;-;-;;;(Kindb.) Ignatov & Huttunen;;;;
+bryophytes;Brachytheciaceae;sciu orne;Sciuro-hypnum ornellanum;-;-;-;-;-;-;;;(Molendo) Ignatov & Huttunen;;;;
 bryophytes;Brachytheciaceae;sciu plum;Sciuro-hypnum plumosum;-;-;-;-;-;-;;;(Hedw.) Ignatov & Huttunen;;;Sciuro-hypnum plumosum;PUR
 bryophytes;Brachytheciaceae;sciu refl;Sciuro-hypnum reflexum;-;-;-;-;-;-;;;(Starke) Ignatov & Huttunen;;;;
 bryophytes;Brachytheciaceae;sciu star;Sciuro-hypnum starkei;-;-;-;-;-;-;;;(Brid.) Ignatov & Huttunen;;;;
-bryophytes;Brachytheciaceae;scle puru;Scleropodium purum;-;-;-;-;-;-;;;(L. ex Hedw.) M.Fleisch.;;;Scleropodium purum;GER
+bryophytes;Brachytheciaceae;sciu trom;Sciuro-hypnum tromsoeense;-;-;-;-;-;-;;;(Kaurin & Arnell) Draper & Hedenäs;;;;
+bryophytes;Brachytheciaceae;scle puru;Pseudoscleropodium purum;-;-;-;-;-;-;;;(Hedw.) M.Fleisch.;Scleropodium purum (L. ex Hedw.) M.Fleisch.;;Scleropodium purum;GER
+bryophytes;Pottiaceae;scop ligu;Scopelophila ligulata;-;-;-;-;-;-;;;(Spruce) Spruce;;;;
 bryophytes;Amblystegiaceae;scor coss;Scorpidium cossonii;-;-;-;-;-;-;;;(Schimp.) Hedenäs;;;Scorpidium cossonii;SCH
 bryophytes;Amblystegiaceae;scor revo;Scorpidium revolvens;-;-;-;-;-;-;;;(Sw. ex anon.) Rubers;Drepanocladus revolvens;;Scorpidium revolvens;SCH
 bryophytes;Amblystegiaceae;scor scor;Scorpidium scorpioides;-;-;-;-;-;-;;;(L. ex Hedw.) Limpr.;;;Scorpidium scorpioides;SCH
+bryophytes;Seligeriaceae;seli acut;Seligeria acutifolia;-;-;-;-;-;-;;;Lindb.;;;;
+bryophytes;Seligeriaceae;seli aust;Seligeria austriaca;-;-;-;-;-;-;;;T.Schauer;;;;
+bryophytes;Seligeriaceae;seli brev;Seligeria brevifolia;-;-;-;-;-;-;;;(Lindb.) Lindb.;;;;
+bryophytes;Seligeriaceae;seli calc;Seligeria calcarea;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
+bryophytes;Seligeriaceae;seli carn;Seligeria carniolica;-;-;-;-;-;-;;;(Breidl. & Beck) Nyholm;;;;
+bryophytes;Seligeriaceae;seli donn;Seligeria donniana;-;-;-;-;-;-;;;(Sm.) Müll.Hal.;;;;
+bryophytes;Seligeriaceae;seli irri;Seligeria irrigata;-;-;-;-;-;-;;;(H.K.G.Paul) Ochyra & Gos;;;;
+bryophytes;Seligeriaceae;seli patu;Seligeria patula;-;-;-;-;-;-;;;(Lindb.) I.Hagen;;;;
+bryophytes;Seligeriaceae;seli pusi;Seligeria pusilla;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
+bryophytes;Seligeriaceae;seli trif slat;Seligeria trifaria s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Seligeriaceae;seli trif long;Seligeria trifaria var. longifolia;-;-;-;-;-;-;;;(Lindb. ex Broth.) Ochyra & Gos;;;;
+bryophytes;Seligeriaceae;seli trif trif;Seligeria trifaria var. trifaria;-;-;-;-;-;-;;;(Brid.) Lindb.;;;;
+bryophytes;Amblystegiaceae;serp conf;Serpoleskea confervoides;-;-;-;-;-;-;;;(Brid.) Schimp.;;;;
+bryophytes;Solenostomataceae;sole spha;Solenostoma sphaerocarpum;-;-;-;-;-;-;;;(Hook.) Steph.;;;;
+bryophytes;Solenostomataceae;sole sube;Solenostoma subelliptica;-;-;-;-;-;-;;;(Lindb. ex Heeg) R.M.Schust.;;;;
+bryophytes;Sphaerocarpaceae;spha euro;Sphaerocarpos europaeus;-;-;-;-;-;-;;;Lorb.;;;;
+bryophytes;Sphaerocarpaceae;spha mich;Sphaerocarpos michelii;-;-;-;-;-;-;;;Bellardi;;;;
 bryophytes;Sphagnaceae;spha affi;Sphagnum affine;-;-;-;-;-;-;;;Renauld & Cardot;;Verwandtes Torfmoos;Sphagnum affine;OXY
 bryophytes;Sphagnaceae;spha angu;Sphagnum angustifolium;-;-;-;-;-;-;;;(C.E.O.Jensen ex Russow) C.E.O.Jensen;;;Sphagnum angustifolium;OXY
 bryophytes;Sphagnaceae;spha auri;Sphagnum auriculatum;-;-;-;-;-;-;;;Schimp.;;;Sphagnum auriculatum;SCH
@@ -4915,53 +5572,157 @@ bryophytes;Sphagnaceae;spha sect rigi;Sphagnum sect. Rigida;-;-;-;-;-;-;;;;;;;
 bryophytes;Sphagnaceae;spha sect spha;Sphagnum sect. Sphagnum;-;-;-;-;-;-;;;;;;;
 bryophytes;Sphagnaceae;spha sect squa;Sphagnum sect. Squarrosa;-;-;-;-;-;-;;;;;;;
 bryophytes;Sphagnaceae;spha sect subs;Sphagnum Sectio Subsecunda;-;-;-;-;-;-;;;;;;;
+bryophytes;Sphagnaceae;spha balt;Sphagnum balticum;-;-;-;-;-;-;;;(Russow) C.E.O.Jensen;;;;
+bryophytes;Sphagnaceae;spha pulc;Sphagnum pulchrum;-;-;-;-;-;-;;;(Lindb. ex Braithw.) Warnst.;;;;
 bryophytes;Sphagnaceae;spha spec ies;Sphagnum sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Sphagnaceae;spha squa;Sphagnum squarrosum;-;-;-;-;-;-;;;Crome;;;Sphagnum squarrosum;ALN+SCH
+bryophytes;Sphagnaceae;spha subf;Sphagnum subfulvum;-;-;-;-;-;-;;;Sjörs;;;;
 bryophytes;Sphagnaceae;spha subn;Sphagnum subnitens;-;-;-;-;-;-;;;Russow & Warnst.;;;Sphagnum subnitens;SCH
 bryophytes;Sphagnaceae;spha subs;Sphagnum subsecundum;-;-;-;-;-;-;;;Nees;;;Sphagnum subsecundum;SCH
 bryophytes;Sphagnaceae;spha tene;Sphagnum tenellum;-;-;-;-;-;-;;;(Brid.) Pers. ex Brid.;;;Sphagnum tenellum;OXY
 bryophytes;Sphagnaceae;spha tere;Sphagnum teres;9;x;6;7;3;n.a.;Karrer;;(Schimp.) Ångstr.;;;Sphagnum teres;SCH
 bryophytes;Sphagnaceae;spha warn;Sphagnum warnstorfii;-;-;-;-;-;-;;;Russow;;;Sphagnum warnstorfii;SCH
+bryophytes;Anastrophyllaceae;sphe saxi;Sphenolobus saxicola;-;-;-;-;-;-;;;(Schrad.) Steph.;;;;
+bryophytes;Splachnaceae;spla ampu;Splachnum ampullaceum;-;-;-;-;-;-;;;Hedw.;;;;
 bryophytes;Splachnaceae;spla spha;Splachnum sphaericum;-;-;-;-;-;-;;;L.f. ex Hedw.;;;;
 bryophytes;Pottiaceae;steg lati slat;Stegonia latifolia s.lat.;-;-;-;-;-;-;;;;;;Stegonia latifolia;SAX
 bryophytes;Pottiaceae;steg lati lati;Stegonia latifolia var. latifolia;-;-;-;-;-;-;;;(Schwägr.) Venturi ex Broth.;;;Stegonia latifolia;SAX
 bryophytes;Pottiaceae;steg lati pili;Stegonia latifolia var. pilifera;-;-;-;-;-;-;;;(Brid.) Broth.;;;Stegonia latifolia;SAX
+bryophytes;Stereodontaceae;ster hamu;Stereodon hamulosus;-;-;-;-;-;-;;;(Schimp.) Lindb.;;;;
 bryophytes;Amblystegiaceae;stra stra;Straminergon stramineum;-;-;-;-;-;-;;;(Dicks. ex Brid.) Hedenäs;Calliergon stramineum (Dicks. ex Brid.) Kindb.;;Straminergon stramineum;SCH
+bryophytes;Pottiaceae;stre conv slat;Streblotrichum convolutum s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;stre conv conv;Streblotrichum convolutum var. convolutum;-;-;-;-;-;-;;;(Hedw.) P.Beauv.;;;;
+bryophytes;Pottiaceae;stre conv sard;Streblotrichum convolutum var. sardoum;-;-;-;-;-;-;;;(Bruch & Schimp.) Podp.;;;;
+bryophytes;Pottiaceae;stre ende;Streblotrichum enderesii;-;-;-;-;-;-;;;(Garov.) Loeske;;;;
+bryophytes;Rhabdoweisiaceae;symb sine;Symblepharis sinensis;-;-;-;-;-;-;;;Müll.Hal.;;;;
 bryophytes;Pottiaceae;synt calc;Syntrichia calcicola;-;-;-;-;-;-;;;J.J.Amann;;;Syntrichia calcicola;SED
+bryophytes;Pottiaceae;synt cani;Syntrichia caninervis;-;-;-;-;-;-;;;Mitt.;;;;
+bryophytes;Pottiaceae;synt frag;Syntrichia fragilis;-;-;-;-;-;-;;;(Taylor) Ochyra;;;;
+bryophytes;Pottiaceae;synt laev;Syntrichia laevipila;-;-;-;-;-;-;;;Brid.;;;;
+bryophytes;Pottiaceae;synt lati;Syntrichia latifolia;-;-;-;-;-;-;;;(Bruch ex Hartm.) Huebener;;;;
 bryophytes;Pottiaceae;synt mont;Syntrichia montana;-;-;-;-;-;-;;;Nees;;;;
 bryophytes;Pottiaceae;synt norv;Syntrichia norvegica;-;-;-;-;-;-;;;F.Weber;;;;
+bryophytes;Pottiaceae;synt pago;Syntrichia pagorum;-;-;-;-;-;-;;;(Milde) J.J.Amann;;;;
+bryophytes;Pottiaceae;synt papi;Syntrichia papillosa;-;-;-;-;-;-;;;(Wilson) Jur.;;;;
+bryophytes;Pottiaceae;synt rura rmis;Syntrichia ruraliformis;-;-;-;-;-;-;;;(Besch.) Mans.;;;;
 bryophytes;Pottiaceae;synt rura;Syntrichia ruralis;-;-;-;-;-;-;;;(Hedw.) F.Weber & D.Mohr;;;;
+bryophytes;Pottiaceae;synt sine;Syntrichia sinensis;-;-;-;-;-;-;;;(Müll.Hal.) Ochyra;;;;
+bryophytes;Pottiaceae;synt vire;Syntrichia virescens;-;-;-;-;-;-;;;(De Not.) Ochyra;;;;
+bryophytes;Adelanthaceae;syzy autu;Syzygiella autumnalis;-;-;-;-;-;-;;;(DC.) K. Feldberg, Váňa, Hentschel & Heinrichs;;;;
 bryophytes;Hypnaceae;taxi wiss;Taxiphyllum wissgrillii;-;-;-;-;-;-;;;(Garov.) Wijk & Margad.;;;;
+bryophytes;Splachnaceae;tayl acum;Tayloria acuminata;-;-;-;-;-;-;;;Hornsch.;;;;
+bryophytes;Splachnaceae;tayl froe;Tayloria froelichiana;-;-;-;-;-;-;;;(Hedw.) Mitt. ex Broth.;;;;
+bryophytes;Splachnaceae;tayl horn;Tayloria hornschuchii;-;-;-;-;-;-;;;(Grev. & Arn.) Broth.;;;;
 bryophytes;Splachnaceae;tayl serr;Tayloria serrata;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
 bryophytes;Splachnaceae;tayl ling;Tayloria lingulata;-;-;-;-;-;-;;;(Dicks.) Lindb.;;;Tayloria lingulata;SCH
+bryophytes;Splachnaceae;tayl rudo;Tayloria rudolphiana;-;-;-;-;-;-;;;(Garov.) Bruch & Schimp.;;;;
+bryophytes;Splachnaceae;tayl spla;Tayloria splachnoides;-;-;-;-;-;-;;;(Schleich. ex Schwägr.) Hook.;;;;
+bryophytes;Splachnaceae;tayl tenu;Tayloria tenuis;-;-;-;-;-;-;;;(Dicks.) Schimp.;;;;
+bryophytes;Anastrophyllaceae;tetr seti;Tetralophozia setiformis;-;-;-;-;-;-;;;(Ehrh.) Schljakov;;;;
 bryophytes;Tetraphidaceae;tetr pell;Tetraphis pellucida;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Splachnaceae;tetr angu;Tetraplodon angustatus;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
 bryophytes;Splachnaceae;tetr mnio;Tetraplodon mnioides;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
+bryophytes;Splachnaceae;tetr urce;Tetraplodon urceolatus;-;-;-;-;-;-;;;(Hedw.) Bruch & Schimp.;;;;
+bryophytes;Tetraphidaceae;tetr ovat;Tetrodontium ovatum;-;-;-;-;-;-;;;(Funck) Schwägr.;;;;
+bryophytes;Tetraphidaceae;tetr repa;Tetrodontium repandum;-;-;-;-;-;-;;;(Funck) Schwägr.;;;;
 bryophytes;Neckeraceae;tham alop;Thamnobryum alopecurum;-;-;-;-;-;-;;;(Hedw.) Gangulee;;;Thamnobryum alopecurum;ADI
+bryophytes;Neckeraceae;tham neck;Thamnobryum neckeroides;-;-;-;-;-;-;;;(Hook.) E.Lawton;;;;
+bryophytes;Neckeraceae;tham subs;Thamnobryum subserratum;-;-;-;-;-;-;;;(Hook. ex Harv.) Nog. & Z.Iwats.;;;;
 bryophytes;Thuidiaceae;thui assi;Thuidium assimile;-;-;-;-;-;-;;;(Mitt.) A.Jaeger;;;Thuidium assimile;FES
 bryophytes;Thuidiaceae;thui deli;Thuidium delicatulum;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
+bryophytes;Thuidiaceae;thui reco;Thuidium recognitum;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
 bryophytes;Thuidiaceae;thui spec ies;Thuidium sp.;-;-;-;-;-;-;;;;;;;
 bryophytes;Thuidiaceae;thui tama;Thuidium tamariscinum;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;Thuidium tamariscinum;POD
+bryophytes;Timmiaceae;timm aust;Timmia austriaca;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Timmiaceae;timm bava;Timmia bavarica;-;-;-;-;-;-;;;Hessl.;;;;
 bryophytes;Timmiaceae;timm norv;Timmia norvegica;-;-;-;-;-;-;;;J.E.Zetterst.;;;;
+bryophytes;Brachytheciaceae;tome invo;Tomentypnum involutum;-;-;-;-;-;-;;;(Limpr.) Hedenäse & Ignatov;;;;
 bryophytes;Brachytheciaceae;tome nite;Tomentypnum nitens;-;-;-;-;-;-;;;(Schreb. ex Hedw.) Loeske;;;Tomentypnum nitens;SCH
+bryophytes;Pottiaceae;tort alpi;Tortella alpicola;-;-;-;-;-;-;;;Dixon;;;;
+bryophytes;Pottiaceae;tort angu;Tortella angustifolia;-;-;-;-;-;-;;;(Jur.) Köckinger & Hedenäs;;;;
 bryophytes;Pottiaceae;tort bamb;Tortella bambergeri;-;-;-;-;-;-;;;(Schimp.) Broth.;;;;
+bryophytes;Pottiaceae;tort comm slat;Tortella commutata s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;tort comm comm;Tortella commutata var. commutata;-;-;-;-;-;-;;;Köckinger & Hedenäs;;;;
+bryophytes;Pottiaceae;tort comm vali;Tortella commutata var. valida;-;-;-;-;-;-;;;Köckinger & Hedenäs;;;;
+bryophytes;Pottiaceae;tort dens;Tortella densa;-;-;-;-;-;-;;;(Lorentz & Molendo) Crundw. & Nyholm;;;;
+bryophytes;Pottiaceae;tort dolo;Tortella dolomitica;-;-;-;-;-;-;;;Köckinger & Hedenäs;;;;
+bryophytes;Pottiaceae;tort fasc;Tortella fasciculata;-;-;-;-;-;-;;;(Culm.) Culm.;;;;
+bryophytes;Pottiaceae;tort flav;Tortella flavovirens;-;-;-;-;-;-;;;(Bruch) Broth.;;;;
+bryophytes;Pottiaceae;tort flei;Tortella fleischeri;-;-;-;-;-;-;;;(E.Bauer) J.J.Amann;;;;
 bryophytes;Pottiaceae;tort frag;Tortella fragilis;-;-;-;-;-;-;;;(Hook. & Wilson) Limpr.;;;;
 bryophytes;Pottiaceae;tort incl;Tortella inclinata;-;-;-;-;-;-;;;(R.Hedw.) Limpr.;;;Tortella inclinata;SED
+bryophytes;Pottiaceae;tort pseu;Tortella pseudofragilis;-;-;-;-;-;-;;;(Thér.) Köckinger & Hedenäs;;;;
+bryophytes;Pottiaceae;tort robu;Tortella robusta;-;-;-;-;-;-;;;(Pfeff.) Köckinger & Hedenäs;;;;
 bryophytes;Pottiaceae;tort spec;Tortella sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;tort sple;Tortella splendida;-;-;-;-;-;-;;;Köckinger & Hedenäs;;;;
 bryophytes;Pottiaceae;tort tort;Tortella tortuosa;5;x;6;4;8;n.a.;Karrer;;(Ehrh. ex Hedw.) Limpr.;;;Tortella tortuosa;ASP+POD
+bryophytes;Pottiaceae;tort acau slat;Tortula acaulon s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;tort acau acau;Tortula acaulon var. acaulon;-;-;-;-;-;-;;;(With.) R.H.Zander;;;;
+bryophytes;Pottiaceae;tort acau papi;Tortula acaulon var. papillosa;-;-;-;-;-;-;;;(Lindb.) R.H.Zander;;;;
+bryophytes;Pottiaceae;tort acau pili;Tortula acaulon var. pilifera;-;-;-;-;-;-;;;(Hedw.) R.H.Zander;;;;
+bryophytes;Pottiaceae;tort atro;Tortula atrovirens;-;-;-;-;-;-;;;(Sm.) Lindb.;;;;
+bryophytes;Pottiaceae;tort brev;Tortula brevissima;-;-;-;-;-;-;;;Schiffn.;;;;
+bryophytes;Pottiaceae;tort cane;Tortula canescens;-;-;-;-;-;-;;;Mont.;;;;
+bryophytes;Pottiaceae;tort cauc;Tortula caucasica;-;-;-;-;-;-;;;Broth.;;;;
+bryophytes;Pottiaceae;tort laur;Tortula laureri;-;-;-;-;-;-;;;(Schultz) Lindb.;;;;
+bryophytes;Pottiaceae;tort leuc;Tortula leucostoma;-;-;-;-;-;-;;;(R.Br.) Hook. & Grev.;;;;
+bryophytes;Pottiaceae;tort lind;Tortula lindbergii;-;-;-;-;-;-;;;Broth.;;;;
+bryophytes;Pottiaceae;tort mucr;Tortula mucronifolia;-;-;-;-;-;-;;;Schwägr.;;;;
+bryophytes;Pottiaceae;tort mura slat;Tortula muralis s.lat.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;tort mura obtu;Tortula muralis ssp. obtusifolia;-;-;-;-;-;-;;;(Schwägr.) Culm.;;;;
+bryophytes;Pottiaceae;tort mura aest;Tortula muralis var. aestiva;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Pottiaceae;tort mura mura;Tortula muralis var. muralis;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Pottiaceae;tort pall;Tortula pallida;-;-;-;-;-;-;;;(Lindb.) R.H.Zander;;;;
+bryophytes;Pottiaceae;tort prot;Tortula protobryoides;-;-;-;-;-;-;;;R.H.Zander;;;;
+bryophytes;Pottiaceae;tort schi;Tortula schimperi;-;-;-;-;-;-;;;M.J.Cano, O.Werner & J.Guerra;;;;
+bryophytes;Pottiaceae;tort subu;Tortula subulata;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Pottiaceae;tort syst;Tortula systylia;-;-;-;-;-;-;;;(Schimp.) Lindb.;;;;
+bryophytes;Pottiaceae;tort trun;Tortula truncata;-;-;-;-;-;-;;;(Hedw.) Mitt.;;;;
+bryophytes;Pottiaceae;tort vahl;Tortula vahliana;-;-;-;-;-;-;;;(Schultz) Mont.;;;;
+bryophytes;Bruchiaceae;trem ambi;Trematodon ambiguus;-;-;-;-;-;-;;;(Hedw.) Hornsch.;;;;
+bryophytes;Bruchiaceae;trem brev;Trematodon brevicollis;-;-;-;-;-;-;;;Hornsch.;;;;
 bryophytes;Trichocoleaceae;tric tome;Trichocolea tomentella;-;-;-;-;-;-;;;(Ehrh.) Dumort.;;;Trichocolea tomentella;ALN+MON
+bryophytes;Ditrichaceae;tric cyli;Trichodon cylindricus;-;-;-;-;-;-;;;(Hedw.) Schimp.;;;;
 bryophytes;Pottiaceae;tric cris;Trichostomum crispulum;-;-;-;-;-;-;;;Bruch;;;Trichostomum crispulum;SED
+bryophytes;Pottiaceae;tric herz;Trichostomum herzogii;-;-;-;-;-;-;;;Ros, O.Werner & R.D.Porley;;;;
 bryophytes;Pottiaceae;tric viri;Trichostomum viridulum;-;-;-;-;-;-;;;Bruch;;;;
-bryophytes;Jungermanniaceae;trit poli;Tritomaria polita;-;-;-;-;-;-;;;(Nees) Jörg.;;;;
-bryophytes;Jungermanniaceae;trit quin;Tritomaria quinquedentata;-;-;-;-;-;-;;;(Huds.) H.Buch;;;;
+bryophytes;Jungermanniaceae;trit exse;Tritomaria exsecta;-;-;-;-;-;-;;;(Schmidel) Schiffn. ex Loeske;;;;
+bryophytes;Jungermanniaceae;trit exse rmis;Tritomaria exsectiformis;-;-;-;-;-;-;;;(Breidl.) Schiffn. ex Loeske;;;;
+bryophytes;Scapaniaceae;trit poli;Saccobasis polita;-;-;-;-;-;-;;;(Nees) H.Buch;Tritomaria polita (Nees) Jörg.;;;
+bryophytes;Lophoziaceae;trit quin;Trilophozia quinquedentata;-;-;-;-;-;-;;;(Huds.) Bakalin;Tritomaria quinquedentata (Huds.) H.Buch;;;
+bryophytes;Jungermanniaceae;trit scit;Tritomaria scitula;-;-;-;-;-;-;;;(Taylor) Jørg.;;;;
+bryophytes;Orthotrichaceae;ulot bruc;Ulota bruchii;-;-;-;-;-;-;;;Hornsch. ex Brid.;;;;
 bryophytes;Orthotrichaceae;ulot cris;Ulota crispa;-;-;-;-;-;-;;;(Hedw.) Brid.;;;;
 bryophytes;Orthotrichaceae;ulot coar;Ulota coarctata;-;-;-;-;-;-;;;(P.Beauv.) Hammar;Ulota ludwigii (Brid.) Brid.;;;
+bryophytes;Orthotrichaceae;ulot cris pula;Ulota crispula;-;-;-;-;-;-;;;Bruch;;;;
+bryophytes;Orthotrichaceae;ulot curv;Ulota curvifolia;-;-;-;-;-;-;;;(Wahlenb.) Lilj.;;;;
+bryophytes;Orthotrichaceae;ulot hutc;Ulota hutchinsiae;-;-;-;-;-;-;;;(Sm.) Hammar;;;;
+bryophytes;Orthotrichaceae;ulot inte;Ulota intermedia;-;-;-;-;-;-;;;Schimp.;;;;
+bryophytes;Orthotrichaceae;ulot macr;Ulota macrospora;-;-;-;-;-;-;;;E.Bauer & Warnst.;;;;
+bryophytes;Orthotrichaceae;ulot rehm;Ulota rehmannii;-;-;-;-;-;-;;;Jur.;;;;
 bryophytes;Splachnaceae;voit niva;Voitia nivalis;-;-;-;-;-;-;;;Hornsch;;;;
-bryophytes;Amblystegiaceae;warn exan;Warnstorfia exannulata;-;-;-;-;-;-;;;(Schimp.) Loeske;;;;
+bryophytes;Calliergonaceae;warn exan;Sarmentypnum exannulatum;-;-;-;-;-;-;;;(Schimp.) Hedenäs;Warnstorfia exannulata (Schimp.) Loeske;;;
 bryophytes;Amblystegiaceae;warn flui;Warnstorfia fluitans;-;-;-;-;-;-;;;(L. ex Hedw.) Loeske;;;Warnstorfia fluitans;SCH
-bryophytes;Amblystegiaceae;warn sarm;Warnstorfia sarmentosa;-;-;-;-;-;-;;;(Wahlenb.) Hedenäs;Calliergon sarmentosum (Wahlenb.) Kindb.;;;
+bryophytes;Amblystegiaceae;warn pseu;Warnstorfia pseudostraminea;-;-;-;-;-;-;;;(Müll.Hal.) Tuom. & T.J.Kop.;;;;
+bryophytes;Calliergonaceae;warn sarm;Sarmentypnum sarmentosum;-;-;-;-;-;-;;;(Wahlenb.) Tuom. & T.J.Kop.;Warnstorfia sarmentosa (Wahlenb.) Hedenäs, Calliergon sarmentosum (Wahlenb.) Kindb.;;;
 bryophytes;Amblystegiaceae;warn spec ies;Warnstorfia sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;weis angu;Weissia angustifolia;-;-;-;-;-;-;;;(Baumgartner) D.A.Callaghan;;;;
+bryophytes;Pottiaceae;weis brac;Weissia brachycarpa;-;-;-;-;-;-;;;(Nees & Hornsch.) Jur.;;;;
+bryophytes;Pottiaceae;weis cond;Weissia condensa;-;-;-;-;-;-;;;(Voit) Lindb.;;;;
 bryophytes;Pottiaceae;weis cont;Weissia controversa;-;-;-;-;-;-;;;Hedw.;;;;
+bryophytes;Pottiaceae;weis fall;Weissia fallax;-;-;-;-;-;-;;;Sehlm.;;;;
+bryophytes;Pottiaceae;weis long;Weissia longifolia;-;-;-;-;-;-;;;Mitt.;;;;
+bryophytes;Pottiaceae;weis mura;Weissia muralis;-;-;-;-;-;-;;;Jur.;;;;
+bryophytes;Pottiaceae;weis rost;Weissia rostellata;-;-;-;-;-;-;;;(Brid.) Lindb.;;;;
+bryophytes;Pottiaceae;weis ruti;Weissia rutilans;-;-;-;-;-;-;;;(Hedw.) Lindb.;;;;
 bryophytes;Pottiaceae;weis spec ies;Weissia sp.;-;-;-;-;-;-;;;;;;;
+bryophytes;Pottiaceae;weis squa;Weissia squarrosa;-;-;-;-;-;-;;;(Nees & Hornsch.) Müll.Hal.;;;;
+bryophytes;Pottiaceae;weis wimm;Weissia wimmeriana;-;-;-;-;-;-;;;(Sendtn.) Bruch & Schimp.;;;;
+bryophytes;Orthotrichaceae;zygo cono;Zygodon conoideus;-;-;-;-;-;-;;;(Dicks.) Hook. & Taylor;;;;
+bryophytes;Orthotrichaceae;zygo dent;Zygodon dentatus;-;-;-;-;-;-;;;(Limpr.) Kartt.;;;;
+bryophytes;Orthotrichaceae;zygo grac;Zygodon gracilis;-;-;-;-;-;-;;;Wilson;;;;
+bryophytes;Orthotrichaceae;zygo rupe;Zygodon rupestris;-;-;-;-;-;-;;;Schimp. ex Lorentz;;;;
+bryophytes;Orthotrichaceae;zygo viri;Zygodon viridissimus;-;-;-;-;-;-;;;(Dicks.) Brid.;;;;
 bryophytes;;bryo unde;undeterminded bryophytes;-;-;-;-;-;-;;;L.;;;;
 bryophytes;;unde bryo;undetermined bryophyte(s);-;-;-;-;-;-;;;L.;;;;
 bryophytes;;jung ales;Jungermanniales;-;-;-;-;-;-;;;;;;;

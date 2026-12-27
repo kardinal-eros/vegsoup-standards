@@ -12,7 +12,8 @@ Species concepts
 Concerning vascular plants, we stick to the species concept of Fischer et al. (2008).
 Currently, the list contains all vascular plant taxa known to occur in Upper Austria based on the checklist of Hohla et al. (2009), plus several species from the remaining states of Austria (mainly Salzburg, Carinthia, Tyrol, and Lower Austria).
 The taxonomy of lichens follows Türk & Hafellner (2010).
-Bryophytes are treated according to the [Checklist of Austrian Bryophytes](http://131.130.59.133/projekte/moose/) (Köckinger et. al.).
+Bryophytes are treated according to the [Checklist of Austrian Bryophytes](https://moose.univie.ac.at) (Zechmeister et al. 2026), see [here](https://github.com/kardinal-eros/vegsoup-standards/tree/master/austrian%20bryophytes%20checklist%202026) for a copy.
+Taxa of this checklist missing from the list were added. Former names are given in the column `synonyms`.
 The species concept for taxa of any group that does not occur in Austria follows the [ThePlantList](http://www.theplantlist.org).
 If present, we use the subspecific rank of a species regardless if this taxon is monospecific for Austria (cp. Jansen and Dengler, 2010).
 As an example, we treat *Silene latifolia* as *Silene latifolia* ssp. *alba* as to differentiate it against other infraspecific taxa (e.g. *Silene latifolia* ssp. *divaricata*).
@@ -69,6 +70,7 @@ Note, we do not code the type of subspecific rank here (in the previous example,
 In order to prevent overlaps for some taxa (e.g. *Galeopsis speciosa* and *Galeopsis* sp.), we use `spec ies` instead of `spec` for taxa that are determined only at the level of genus.
 In some rare cases, the genus has to be extended by another four letters (in this case, the last four letters of the genus) to make it unique.
 Consider the following two species as an example. *Euphorbia* sp. `euph rbia spec ies` versus *Euphrasia* sp. `euph asia spec ies`.
+The abbreviation is kept if a bryophyte got a new name in the checklist of 2026 (*Exsertotheca crispa*, formerly *Neckera crispa*, remains `neck cris`), so data sets stay valid.
 Abbreviations are pure ASCII. Hybrids are therefore coded without `×` and like any other taxon (*Aconitum* × *cammarum* equals `acon camm`), and letters such as `ë` are replaced (*Aëthionema saxatile* equals `aeth saxa`).
 
 <!---
@@ -94,7 +96,7 @@ F Jansen and F Dengler (2010). *Plant names in vegetation databases - a neglecte
 
 R Türk and J Hafellner (2010). *Nachtrag zur Bibliographie der Flechten in Österreich*. In Ehrendorfer, F (editor), Biosystematics and Ecology Series, volume 27. Austrian Academy of Sciences Press.
 
-H Köckinger, C Schröck, R Krisai and HG Zechmeister (2012). [*Checklist of Austrian Bryophytes*](http://cvl.univie.ac.at/projekte/moose/)
+HG Zechmeister, H Köckinger, C Schröck, M Kropik, M Pöltl and C Berg (2026). [*Checklist of Austrian Bryophytes*](https://moose.univie.ac.at). University of Vienna, file dated 2026-08-23.
 
 Wittmann, H, Pilsl P, and G Nowotny (1991). *Rote Liste gefährdeter Farn- und Blütenpflanzen des Bundeslandes Salzburg*. In Naturschutzbeiträge, volume 8/96, Amt der Salzburger Landesregierung, Naturschutzreferat, Salzburg.
 
