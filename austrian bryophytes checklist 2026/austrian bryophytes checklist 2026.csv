@@ -1,4 +1,4 @@
-ID,taxon_with_author,TAXON_ID,Rang,KUERZEL,name_ger,klasse,synonym
+id,taxon.authority,taxon.id,rank,source.abbr,vernacular.name,phylum,synonyms
 3034,Abietinella abietina (Hedw.) M.Fleisch. var. abietina,2651,Art,Abie abst,Echtes Tannenmoos,Bryophyta,"Abietinella abietinum (Hedw.) M.Fleisch., Hypnum abietinum Hedw., Leskea abietina (Hedw.) Mitt., Thuidium abietinum (Hedw.) Schimp., Thuidium abietinum (Hedw.) Schimp. var. abietinum"
 3036,Abietinella abietina var. hystricosa (Mitt.) Sakurai,4126,var.,Abie hyst,Langblättriges Tannenmoos,Bryophyta,"Abietinella hystricosa (Mitt.) Broth., Thuidium abietinum subsp. hystricosum (Mitt.) Kindb., Thuidium abietinum var. hystricosum (Mitt.) Loeske & Lande, Thuidium hystricosum Mitt."
 18,Acaulon muticum (Hedw.) Müll.Hal.,1520,Art,Acau muti,Stumpfliches Knospenmoos,Bryophyta,"Acaulon minus (Hook. & Taylor) A.Jaeger, Phascum muticum Hedw."
