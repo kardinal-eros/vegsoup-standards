@@ -1,6 +1,6 @@
 #	2026-12-17
 #	assign EuroVegChecklist alliances occurring in Austria
-#	checklist: EuroVegChecklist version 4 (2025-06-12), file evc1 alliances v4.xlsx, https://floraveg.eu/download/
+#	checklist: EuroVegChecklist version 4 (2025-06-12), file evc alliances v4.xlsx, https://floraveg.eu/download/
 #	distribution: Preislerová et al. 2022, Appl. Veg. Sci. 25: e12642, file evc1 alliances preislerova2022.xlsx
 #	data version 2 (2024-06-12, matches checklist version 3), https://zenodo.org/records/11580949
 
@@ -9,9 +9,9 @@ rm(list = ls())
 library(readxl)
 
 path <- "~/Documents/vegsoup-standards/vegetation of europe"
-file.checklist <- "evc1 alliances v4.xlsx"
+file.checklist <- "evc alliances v4.xlsx"
 file.distribution <- "evc1 alliances preislerova2022.xlsx"
-file.german <- "evc1 alliances bergmeier2020.csv"
+file.german <- "evc alliances bergmeier2020.csv"
 file.out <- "evc1 alliances austria.csv"
 
 #	checklist with classes, orders and alliances; codes come as "AA01A (PAP-01A)"

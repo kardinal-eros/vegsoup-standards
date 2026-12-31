@@ -4,15 +4,23 @@ Classes, orders, alliances, and diagnostic species of the EuroVegChecklist (EVC,
 
 **In short**: use `evc1 alliances austria.csv` for alliances occurring in Austria, `evc1 classes.csv` for the names of class codes, and `evc1 species.csv` for diagnostic species.
 
+## File names
+
+EuroVegChecklist has three parts (Mucina et al. 2016): **EVC1** for vegetation dominated by vascular plants, **EVC2** for bryophyte and lichen vegetation, and **EVC3** for algal vegetation. The number is not a version.
+
+- `evc1 …` contains vegetation dominated by vascular plants only.
+- `evc …` contains all three parts.
+- `v4` is the version of the checklist.
+
 ## Overview
 
 | file | content | rows |
 | --- | --- | --- |
 | **Syntaxa** | | |
 | `evc1 classes.csv` | codes and names of classes | 108 |
-| `evc1 alliances.csv` | classes, orders, and alliances with verbal diagnosis | 1825 |
-| `evc1 alliances bergmeier2020.csv` | the same with German names | 1825 |
-| `evc1 alliances v4.xlsx` | EuroVegChecklist version 4 | |
+| `evc alliances.csv` | classes, orders, and alliances with verbal diagnosis | 1825 |
+| `evc alliances bergmeier2020.csv` | the same with German names | 1825 |
+| `evc alliances v4.xlsx` | EuroVegChecklist version 4 | |
 | `evc1 alliances preislerova2022.xlsx` | occurrence of alliances in Europe | |
 | `evc1 alliances austria.csv` | **alliances occurring in Austria** | 229 |
 | **Species** | | |
@@ -43,19 +51,19 @@ The [current list](../austrian%20standard%20list%202008) contains the classes in
 | **in.checklist** | `TRUE` if the alliance is part of version 4 |
 | **verbal.diagnosis** | description in English |
 
-The file joins `evc1 alliances preislerova2022.xlsx` with `evc1 alliances v4.xlsx` and `evc1 alliances bergmeier2020.csv` by EVC code. Names, authors, classes, orders, and verbal diagnoses follow EuroVegChecklist version 4. The distribution data match version 3. The changes in version 4 (new Caucasian units, renamed Mediterranean units) do not affect alliances occurring in Austria.
+The file joins `evc1 alliances preislerova2022.xlsx` with `evc alliances v4.xlsx` and `evc alliances bergmeier2020.csv` by EVC code. Names, authors, classes, orders, and verbal diagnoses follow EuroVegChecklist version 4. The distribution data match version 3. The changes in version 4 (new Caucasian units, renamed Mediterranean units) do not affect alliances occurring in Austria.
 
-*Sphagno baltici-Trichophorion cespitosi* (`OXY-02C`) occurs in Austria but is missing in `evc1 alliances.csv`.
+*Sphagno baltici-Trichophorion cespitosi* (`OXY-02C`) occurs in Austria but is missing in `evc alliances.csv`.
 
 ## Classes and alliances of Europe
 
 **`evc1 classes.csv`** has the columns `evc.class.code` and `name`. The codes are the ones used in `evc.class.code` of the standard list.
 
-**`evc1 alliances.csv`** has the columns `Syntaxon`, `EVCcode`, `Name`, and `VerbalDiagnosis`. It was downloaded from `https://www.synbiosys.alterra.nl/evc/Docs/EuropeanVegetationClassification.csv`. This link no longer works (checked 2026-12-27).
+**`evc alliances.csv`** has the columns `Syntaxon`, `EVCcode`, `Name`, and `VerbalDiagnosis`. It was downloaded from `https://www.synbiosys.alterra.nl/evc/Docs/EuropeanVegetationClassification.csv`. This link no longer works (checked 2026-12-27).
 
-**`evc1 alliances bergmeier2020.csv`** adds the columns `GermanName` and `GermanNameSource`. The 233 German names follow Bergmeier (2020), Beilage S1.
+**`evc alliances bergmeier2020.csv`** adds the columns `GermanName` and `GermanNameSource`. The 233 German names follow Bergmeier (2020), Beilage S1.
 
-**`evc1 alliances v4.xlsx`** is version 4 (2025-06-12): classes, orders, and alliances according to Mucina et al. (2016) with updates approved by the European Vegetation Classification Committee. It has codes such as `AA01A (PAP-01A)`, names and authors of the original checklist and of version 4, and verbal diagnoses. Renamed from `List_of_European_vegetation_units_version_4.xlsx` ([FloraVeg.EU](https://floraveg.eu/download/)).
+**`evc alliances v4.xlsx`** is version 4 (2025-06-12): classes, orders, and alliances according to Mucina et al. (2016) with updates approved by the European Vegetation Classification Committee. It has codes such as `AA01A (PAP-01A)`, names and authors of the original checklist and of version 4, and verbal diagnoses. Renamed from `List_of_European_vegetation_units_version_4.xlsx` ([FloraVeg.EU](https://floraveg.eu/download/)).
 
 **`evc1 alliances preislerova2022.xlsx`** gives the occurrence of 1115 alliances of vascular plant vegetation (EVC1) in 82 European territorial units (`1` verified, `U` uncertain, empty absent). Data version 2 (2024-06-12), matching EuroVegChecklist version 3. Renamed from `Distribution-maps-of-vegetation-alliances-in-Europe_ver-2_2024-06-12_database.xlsx` ([Zenodo](https://zenodo.org/records/11580949)).
 
