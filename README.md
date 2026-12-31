@@ -57,7 +57,7 @@ All files are encoded as UTF-8. The separator is not the same everywhere:
 
 | separator | files | read in *R* with |
 | --- | --- | --- |
-| semicolon | `austrian standard list 2008.csv`, all files in `red data books`, `c europe.csv`, `austrian syntaxa.csv`, `austrian standard list 2008 evc1.csv` | `read.csv2()` |
+| semicolon | `austrian standard list 2008.csv`, all files in `red data books`, `c europe.csv`, `austrian syntaxa.csv` | `read.csv2()` |
 | comma | all other csv files | `read.csv()` |
 | tab | `austrian syntaxa 2.csv` | `read.delim()` |
 

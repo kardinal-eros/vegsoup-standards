@@ -22,10 +22,8 @@ Classes, orders, alliances, and diagnostic species of the EuroVegChecklist (EVC,
 | **Scripts** | | |
 | `MergeEVC1AlliancesAustria.R` | makes `evc1 alliances austria.csv` | |
 | `MergeEVC1Species.R` | joins the species with the standard list | |
-| **Older copy** | | |
-| `austrian standard list 2008 evc1.csv` | standard list of 2021 joined with the classes | 4885 |
 
-The older copy is not maintained. Use the [current list](../austrian%20standard%20list%202008) instead, it contains the classes in `evc.class.code`.
+The [current list](../austrian%20standard%20list%202008) contains the classes in `evc.class.code`.
 
 ## Alliances occurring in Austria
 

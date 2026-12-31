@@ -104,7 +104,7 @@ The list no longer contains red list status, legal protection, endemism, and ali
 
 <br>
 
-They are still present in `austrian standard list 2008 evc1.csv` in [vegetation of europe](../vegetation%20of%20europe), which is an older copy of the list. The status for Upper Austria is a legacy of Hohla et al. (2009), supplied by M. Hohla, Reichersberg. The status for Salzburg follows Wittmann et al. (1996).
+They are still present in an [older copy of the list](https://github.com/kardinal-eros/vegsoup-standards/blob/a3904f1826d8768b7d9e906fcd1d6f3168a21374/vegetation%20of%20europe/austrian%20standard%20list%202008%20evc1.csv), which was removed in December 2026 and is kept in the git history. The status for Upper Austria is a legacy of Hohla et al. (2009), supplied by M. Hohla, Reichersberg. The status for Salzburg follows Wittmann et al. (1996).
 
 | column | meaning |
 | --- | --- |
