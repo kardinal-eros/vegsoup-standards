@@ -138,7 +138,7 @@ LGBl. Nr. 73/2003. *OÖ Artenschutzverordnung 2003* (idgF.)
 
 MA Fischer, K Oswald, and W Adler (2008). *Exkursionsflora für Österreich, Liechtenstein und Südtirol*, 3rd edition. Biologiezentrum der Oberösterreichischen Landesmuseen, Linz.
 
-W Guttermann and H Niklfeld (1973). *Liste der Gefäßpflanzen Mitteleuropas*, volume 2 (Ehrendorfer, F editor). Gustav Fischer Verlag, Stuttgart.
+W Gutermann and H Niklfeld (1973). *Liste der Gefäßpflanzen Mitteleuropas*, volume 2 (Ehrendorfer, F editor). Gustav Fischer Verlag, Stuttgart.
 
 M Hohla, O Stöhr, G Brandstätter, J Danner, W Diewald, F Essl, H Fiereder, F Grims, F Höglinger, G Kleesadl, A Kraml, F Lenglachner, A Lugmair, K Nadler, H Niklfeld, A Schmalzer, L Schratt-Ehrendorfer, C Schröck, M Strauch, and H Wittmann (2009). *Katalog und Rote Liste der Gefäßpflanzen Oberösterreichs*. In Stapfia, volume 91, pages 324. Biologiezentrum der Oberösterreichischen Landesmuseen.
 
