@@ -602,7 +602,7 @@ Alyssum hirsutum,COR
 Alyssum idaeum,DAP
 Alyssum lassiticum,ASP
 Alyssum lenense,COR+FES
-Alyssum loiseleurii,CRU
+Alyssum loiseleurii,
 Alyssum minutum,TUB
 Alyssum moellendorfianum,ASP
 Alyssum montanum,FES
@@ -1260,7 +1260,7 @@ Armeria platyphylla,ROS
 Armeria pocutica,MOL
 Armeria pseudarmeria,CRI
 Armeria pubigera,CRI
-Armeria pungens,CRI+CRU
+Armeria pungens,CRI
 Armeria rivasmartinezii,THL
 Armeria rouyana,LAV
 Armeria rumelica,SAC
@@ -1278,7 +1278,7 @@ Armeria velutina,LAV
 Armeria vestita,LYG
 Armeria villosa subsp. carratracensis,LAV
 Armeria villosa subsp. longiaristata,ROS
-Armeria welwitschii,CRI+CRU
+Armeria welwitschii,CRI
 Armoracia rusticana,ART
 Arnica montana subsp. atlantica,SCH
 Arnica montana subsp. montana,NAR
@@ -1294,7 +1294,7 @@ Artemisia absinthium,ART
 Artemisia alba,FES+ONO
 Artemisia annua,SIS
 Artemisia arborescens,PEG
-Artemisia arenaria,CRU
+Artemisia arenaria,
 Artemisia argentea,OLE
 Artemisia armeniaca,FES
 Artemisia atrata,SES
@@ -1309,7 +1309,7 @@ Artemisia campestris subsp. alpina,FES
 Artemisia campestris subsp. campestris,COR+FES+SED
 Artemisia campestris subsp. glutinosa,PEG
 Artemisia campestris subsp. inodora,COR+FES+LER
-Artemisia campestris subsp. maritima,CRU
+Artemisia campestris subsp. maritima,
 Artemisia chamaemelifolia subsp. cantabrica,ONO
 Artemisia chamaemelifolia subsp. chamaemelifolia,FES
 Artemisia commutata,FES
@@ -1377,7 +1377,7 @@ Asparagus arborescens,KLE
 Asparagus asparagoides,EPI
 Asparagus fallax,LAU
 Asparagus horridus,PEG+QUI
-Asparagus maritimus,CRU
+Asparagus maritimus,
 Asparagus nesiotes subsp. nesiotes,KLE
 Asparagus nesiotes subsp. purpuriensis,KLE
 Asparagus officinalis subsp. officinalis,FES+PUB
@@ -1403,7 +1403,7 @@ Asperula calabra,ASP
 Asperula capitata,SES
 Asperula cynanchica subsp. brachysiphon,ROS
 Asperula cynanchica subsp. cynanchica,FES
-Asperula cynanchica subsp. occidentalis,CRU
+Asperula cynanchica subsp. occidentalis,
 Asperula cynanchica subsp. paui,ASP
 Asperula deficiens,ASP
 Asperula doerfleri,ASP
@@ -1414,7 +1414,7 @@ Asperula hirsuta,ROS
 Asperula hirta,ASP
 Asperula idaea,DAP
 Asperula laevigata,QUI
-Asperula littoralis,CRU
+Asperula littoralis,
 Asperula lutea,DAP
 Asperula muscosa,THL
 Asperula naufraga,ASP
@@ -1607,9 +1607,9 @@ Astragalus subuliformis,FES
 Astragalus sulcatus,FES
 Astragalus tanaiticus,FES
 Astragalus taygeteus,DAP
-Astragalus tegulensis,CRU
+Astragalus tegulensis,
 Astragalus testiculatus,FES
-Astragalus thermensis,CRU
+Astragalus thermensis,
 Astragalus thracicus subsp. cylleneus,DAP
 Astragalus thracicus subsp. parnassi,DAP
 Astragalus tragacantha,CRI
@@ -1695,7 +1695,7 @@ Aurinia saxatilis subsp. megalocarpa,ASP
 Aurinia saxatilis subsp. orientalis,ASP
 Aurinia saxatilis subsp. saxatilis,FES
 Aurinia sinuata,ASP
-Aurinia uechtritziana,CRU
+Aurinia uechtritziana,
 Avellara fistulosa,MOL
 Avellinia festucoides,TRA+TUB
 Avena barbata subsp. barbata,CHE
@@ -1982,7 +1982,7 @@ Bromus commutatus subsp. commutatus,MOL
 Bromus grossus,PAR
 Bromus hordeaceus subsp. hordeaceus,SED+SIS
 Bromus hordeaceus subsp. pseudothominei,CHE+FES
-Bromus hordeaceus subsp. thominei,COR+CRU
+Bromus hordeaceus subsp. thominei,COR
 Bromus intermedius,CHE+TRA
 Bromus japonicus,SIS
 Bromus lanceolatus,CHE
@@ -2432,7 +2432,7 @@ Carex acutiformis,ALN+PHR
 Carex alba,ERI+FAG
 Carex appropinquata,ALN+PHR
 Carex aquatilis,SCH
-Carex arenaria,COR+CRU
+Carex arenaria,COR
 Carex asturica,ULI
 Carex aterrima,TRI
 Carex atrata,HER+KOB
@@ -2785,7 +2785,7 @@ Centaurea jordaniana subsp. balbisiana,ASP
 Centaurea jordaniana subsp. jordaniana,ROB+THL
 Centaurea jordaniana subsp. verguinii,COR+GER
 Centaurea kartschiana subsp. dalmatica,ASP
-Centaurea kilaea,CRU
+Centaurea kilaea,
 Centaurea konkae,COR
 Centaurea kosaninii,FES+SED
 Centaurea kotschyana,SES
@@ -2815,7 +2815,7 @@ Centaurea nigra subsp. rivularis,MOL
 Centaurea nigrescens subsp. nigrescens,MOL
 Centaurea nigrescens subsp. transalpina,MOL
 Centaurea nigrescens subsp. vochinensis,MOL
-Centaurea odessana,CRU
+Centaurea odessana,
 Centaurea orientalis,FES
 Centaurea ornata subsp. interrupta,IND
 Centaurea ornata subsp. ornata,IND+SAC
@@ -2839,7 +2839,7 @@ Centaurea pseudoleucolepis,SED
 Centaurea pseudomaculosa,FES
 Centaurea pullata,CHE
 Centaurea pulvinata,LYG
-Centaurea pumilio,CRU
+Centaurea pumilio,
 Centaurea ragusina,ASP
 Centaurea raphanina subsp. mixta,DAP
 Centaurea raphanina subsp. raphanina,DAP
@@ -2869,16 +2869,16 @@ Centaurea scabiosa subsp. spinulosa,FES
 Centaurea scabiosa subsp. tematinensis,FES
 Centaurea segariensis,ASP
 Centaurea semijusta,FES
-Centaurea seridis subsp. maritima,CAK+CRU
-Centaurea seridis subsp. sonchifolia,CRU
+Centaurea seridis subsp. maritima,CAK
+Centaurea seridis subsp. sonchifolia,
 Centaurea solstitialis,ART
 Centaurea soskae,PUB
 Centaurea sphaerocephala subsp. malacitana,PHA
 Centaurea sphaerocephala subsp. polyacantha,CAK
-Centaurea sphaerocephala subsp. sphaerocephala,CRU
-Centaurea spinosa,CRI+CRU+ROS
+Centaurea sphaerocephala subsp. sphaerocephala,
+Centaurea spinosa,CRI+ROS
 Centaurea stereophylla,FES
-Centaurea steveniana,CRU
+Centaurea steveniana,
 Centaurea stoebe subsp. australis,FES
 Centaurea stoebe subsp. stoebe,FES+ONO
 Centaurea subjacea,FES
@@ -3421,7 +3421,7 @@ Convolvulus cneorum,ASP
 Convolvulus floridus,OLE
 Convolvulus fruticulosus,OLE
 Convolvulus glandulosus,OLE
-Convolvulus lanatus,CRU
+Convolvulus lanatus,
 Convolvulus lanuginosus,ROS
 Convolvulus lineatus,BUL+TRA
 Convolvulus lopezsocasii,OLE
@@ -3446,7 +3446,7 @@ Corispermum aralocaspicum,KAL
 Corispermum canescens,DIG
 Corispermum filifolium,KAL
 Corispermum hyssopifolium,COR
-Corispermum intermedium,CRU
+Corispermum intermedium,
 Corispermum leptopterum,DIG
 Corispermum marschallii,DIG
 Corispermum nitidum,COR
@@ -3634,7 +3634,7 @@ Crossidium crassinerve,LYG
 Crossidium laevipilum,LYG
 Crucianella angustifolia,TUB
 Crucianella latifolia,THL
-Crucianella maritima,CRU
+Crucianella maritima,
 Crucianella patula,TUB
 Crucianella rupestris,CRI
 Cruciata glabra,FES+GER
@@ -3722,7 +3722,7 @@ Cynomorium coccineum,JUN+LYG+PEG
 Cynosurus cristatus,BUL+MOL
 Cynosurus echinatus,TRA+TUB
 Cynosurus effusus,TRA
-Cyperus capitatus,AMM+CRU
+Cyperus capitatus,AMM
 Cyperus difformis,ORY
 Cyperus distachyos,MOL
 Cyperus eragrostis,MOL
@@ -4017,7 +4017,7 @@ Dianthus guttatus subsp. guttatus,FEP
 Dianthus haematocalyx subsp. pindicola,SES
 Dianthus henteri,ASP+FES
 Dianthus hypanicus,SED
-Dianthus hyssopifolius subsp. gallicus,CRU
+Dianthus hyssopifolius subsp. gallicus,
 Dianthus hyssopifolius subsp. hyssopifolius,FES
 Dianthus integer subsp. minutiflorus,DAP
 Dianthus juniperinus subsp. heldreichii,ASP
@@ -4035,7 +4035,7 @@ Dianthus lusitanus,PHA
 Dianthus marschallii,FES
 Dianthus microlepis,TRI
 Dianthus moravicus,FES
-Dianthus morisianus,CRU
+Dianthus morisianus,
 Dianthus mossanus,ASP
 Dianthus multiceps subsp. multiaffinis,LAV
 Dianthus multiceps subsp. multiceps,ROS
@@ -4390,7 +4390,7 @@ Echium nervosum,OLE
 Echium onosmifolium,CAN
 Echium parviflorum,TRA
 Echium pininana,LAU
-Echium plantagineum,CHE+CRU
+Echium plantagineum,CHE
 Echium pustulatum,ART
 Echium rosulatum,ART
 Echium sabulicola,AMM
@@ -4486,7 +4486,7 @@ Endressia pyrenaica,TRI
 Entodon concinnus,FES
 Entosthodon hungaricus,FEP
 Eokochia saxicola,CRI
-Ephedra distachya subsp. distachya,COR+CRU
+Ephedra distachya subsp. distachya,COR
 Ephedra distachya subsp. helvetica,FES
 Ephedra foeminea,QUI
 Ephedra fragilis subsp. fragilis,QUI
@@ -4649,7 +4649,7 @@ Erodium chrysanthum,DAP
 Erodium ciconium,SIS
 Erodium cicutarium subsp. bipinnatum,COR
 Erodium cicutarium subsp. cicutarium,BUL+SED+SIS
-Erodium cicutarium subsp. dunense,COR+CRU
+Erodium cicutarium subsp. dunense,COR
 Erodium corsicum,CRI
 Erodium crispum,ASP
 Erodium daucoides,ROS
@@ -4694,7 +4694,7 @@ Eryngium galioides,ISO
 Eryngium glaciale,IND
 Eryngium grosii,TUB
 Eryngium ilicifolium,TUB
-Eryngium maritimum,AMM+CRU
+Eryngium maritimum,AMM
 Eryngium planum,FES
 Eryngium pusillum,ISO
 Eryngium serbicum,FES
@@ -4840,7 +4840,7 @@ Euphorbia platyphyllos,PAR
 Euphorbia polychroma,PUB
 Euphorbia polygalifolia,ULI
 Euphorbia polygonifolia,CAK
-Euphorbia portlandica,CRU
+Euphorbia portlandica,
 Euphorbia prostrata,DIG
 Euphorbia pyrenaica,THL
 Euphorbia regis-jubae,KLE
@@ -4952,7 +4952,7 @@ Festuca altopyrenaica,ONO
 Festuca amethystina,ERI
 Festuca ampla subsp. ampla,SAC
 Festuca ampla subsp. simplex,SAC
-Festuca arenaria,CRU
+Festuca arenaria,
 Festuca arvernensis,SED
 Festuca austrodolomitica,THL
 Festuca baffinensis,PAP
@@ -5285,7 +5285,7 @@ Galium album subsp. album,MOL
 Galium album subsp. pycnotrichum,GER
 Galium anisophyllon,SES
 Galium aparine,EPI+POP
-Galium arenarium,CRU
+Galium arenarium,
 Galium aristatum,FAG
 Galium austriacum,ERI
 Galium baldense,THL
@@ -5877,7 +5877,7 @@ Helichrysum errerae,CRI
 Helichrysum gossypinum,AEO
 Helichrysum heldreichii,ASP
 Helichrysum italicum subsp. italicum,ROS
-Helichrysum italicum subsp. picardii,CRU
+Helichrysum italicum subsp. picardii,
 Helichrysum italicum subsp. pseudolitoreum,ASP
 Helichrysum italicum subsp. serotinum,FRA
 Helichrysum litoreum,CRI
@@ -5892,7 +5892,7 @@ Helichrysum orientale,ASP
 Helichrysum pendulum,ASP
 Helichrysum saxatiles subp. morisianum,ASP
 Helichrysum stoechas subsp. barrelieri,CRI+ROS
-Helichrysum stoechas subsp. stoechas,CRI+CRU+PEG+ROS
+Helichrysum stoechas subsp. stoechas,CRI+PEG+ROS
 Helichrysum teydeum,VIO
 Helicodiceros muscivorus,LAV+QUI
 Helictochloa adsurgens subsp. adsurgens,FES
@@ -6490,7 +6490,7 @@ Jasione laevis subsp. laevis,ULI
 Jasione mansanetiana,ASP
 Jasione montana var. bracteosa,TRA
 Jasione montana var. gracilis,TUB
-Jasione montana var. montana,COR+CRU
+Jasione montana var. montana,COR
 Jasione orbiculata,TRI
 Jasione penicillata,TUB
 Jasione sessiliflora,COR+IND+PHA
@@ -6660,7 +6660,7 @@ Kobresia capilliformis,KOB
 Kobresia myosuroides,KOB
 Kobresia schoenoides,KOB
 Kobresia simpliciuscula,SCH
-Koeleria arenaria,CRU
+Koeleria arenaria,
 Koeleria asiatica subsp. ledebourii,TRI
 Koeleria australis,FES+SES
 Koeleria brevis,FES
@@ -7474,8 +7474,8 @@ Lotus corniculatus subsp. carpetanus,IND
 Lotus corniculatus subsp. corniculatus,MOL
 Lotus corniculatus subsp. delortii,ONO
 Lotus corniculatus subsp. glacialis,TRI
-Lotus creticus,CRU
-Lotus cytisoides,CRI+CRU
+Lotus creticus,
+Lotus cytisoides,CRI
 Lotus dumetorum,AEO
 Lotus edulis,CHE+TRA
 Lotus emeroides,AEO+OLE
@@ -7707,7 +7707,7 @@ Medicago citrina,PEG
 Medicago coronata,TRA+TUB
 Medicago disciformis,TRA
 Medicago falcata subsp. falcata,FES
-Medicago falcata subsp. romanica,CRU
+Medicago falcata subsp. romanica,
 Medicago glomerata,GER
 Medicago hispida,CHE
 Medicago intertexta,BUL
@@ -7761,7 +7761,7 @@ Melica monticola,FES
 Melica nutans,BRA+FAG
 Melica picta,FAG
 Melica taurica,DRY
-Melica transsilvanica subsp. klokovii,CRU
+Melica transsilvanica subsp. klokovii,
 Melica transsilvanica subsp. transsilvanica,ART+FES+PUB
 Melica uniflora,FAG
 Melica X thuringiaca,FES
@@ -8318,7 +8318,7 @@ Ononis cephalotes,ROS
 Ononis christii,AEO
 Ononis cintrana,TUB
 Ononis cossoniana,TUB
-Ononis crispa,CRU
+Ononis crispa,
 Ononis cristata,ONO
 Ononis dentata,TUB
 Ononis diffusa,TUB
@@ -8335,7 +8335,7 @@ Ononis pendula subsp. boissieri,TUB
 Ononis pinnata,CHE
 Ononis pubescens,TRA
 Ononis pusilla,FES+ONO
-Ononis ramosissima,CRU
+Ononis ramosissima,
 Ononis reclinata subsp. mollis,TRA
 Ononis reclinata subsp. reclinata,TRA
 Ononis repens,FES
@@ -8619,7 +8619,7 @@ Palustriella decipiens,MON
 Palustriella falcata,MON
 Pancratium canariense,AEO+KLE
 Pancratium illyricum,AMM
-Pancratium maritimum,AMM+CRU
+Pancratium maritimum,AMM
 Panicum capillare,DIG
 Panicum dichotomiflorum,DIG
 Panicum hillmanii,DIG
@@ -8889,7 +8889,7 @@ Peucedanum hispanicum,MOL
 Peucedanum lancifolium,MOL
 Peucedanum latifolium,FEP
 Peucedanum lowei,PHR
-Peucedanum obtusifolium,CRU
+Peucedanum obtusifolium,
 Peucedanum officinale subsp. officinale,GER
 Peucedanum officinale subsp. paniculatum,GEN
 Peucedanum oreoselinum,GER
@@ -8936,7 +8936,7 @@ Phippsia algida subsp. algida,COC
 Phippsia algida subsp. concinna,COC
 Phleum alpinum,SCH
 Phleum ambiguum,FES
-Phleum arenarium,COR+CRU+TRA
+Phleum arenarium,COR+TRA
 Phleum echinatum,TRA
 Phleum exaratum,TRA
 Phleum hirsutum,SES
@@ -10014,7 +10014,7 @@ Reseda valentina subsp. almijarensis,PHA
 Reseda valentina subsp. valentina,THL
 Reseda virgata,IND
 Retama monosperma,CYT+OLE
-Retama raetam subsp. gussonei,CRU
+Retama raetam subsp. gussonei,
 Retama sphaerocarpa,CYT
 Rhagadiolus stellatus,CHE
 Rhamnus alaternus subsp. alaternus,QUI
@@ -10201,7 +10201,7 @@ Rostraria salzmannii,CHE+TUB
 Rotala filiformis,ORY
 Rotala indica,ORY
 Rothmaleria granatensis,ROS
-Rouya polygama,AMM+CRU
+Rouya polygama,AMM
 Rubia agostinhoi,LAU+QUI
 Rubia angustifolia,ASP
 Rubia fruticosa subsp. fruticosa,KLE+OLE
@@ -10578,7 +10578,7 @@ Salvia transsylvanica,FES
 Salvia valentina,FES
 Salvia verbenaca,ART+FES
 Salvia verticillata,ART+FES
-Salvia viridis,CHE+CRU+TRA
+Salvia viridis,CHE+TRA
 Salvia willeana,CYP
 Salvinia molesta,LEM
 Salvinia natans,LEM
@@ -10636,7 +10636,7 @@ Sarcocornia hispanica,SAL
 Sarcocornia perennis subsp. alpini,SAL
 Sarcocornia perennis subsp. perennis,SAL
 Sarcocornia pruinosa,SAL
-Sarcopoterium spinosum,CRU+ROS
+Sarcopoterium spinosum,ROS
 Sarmentypnum exannulatum,SCH
 Sarmentypnum sarmentosum,SCH
 Sarracenia purpurea,OXY
@@ -10843,7 +10843,7 @@ Scabiosa pyrenaica,SES
 Scabiosa silenifolia,SES
 Scabiosa triandra,FES
 Scabiosa triniifolia,FES
-Scabiosa ucrainica,CRU
+Scabiosa ucrainica,
 Scabiosa velenovskyana,SES
 Scabiosa vestina,SES
 Scandix australis subsp. australis,CHE+TRA
@@ -10971,7 +10971,7 @@ Scrophularia bourgeana,THL
 Scrophularia calliantha,OLE
 Scrophularia canina subsp. bicolor,THL
 Scrophularia canina subsp. canina,THL
-Scrophularia canina subsp. frutescens,CRU
+Scrophularia canina subsp. frutescens,
 Scrophularia canina subsp. hoppii,THL
 Scrophularia cretacea,FES
 Scrophularia crithmifolia,PHA+THL
@@ -11422,7 +11422,7 @@ Silene colorata subsp. colorata,TRA+TUB
 Silene colpophylla,FES
 Silene congesta,ASP
 Silene conglomeratica,ASP
-Silene conica,CRU+DRY+SED+TRA
+Silene conica,DRY+SED+TRA
 Silene conoidea,CHE
 Silene cordifolia,ASP
 Silene corinthiaca,ROS
@@ -11587,7 +11587,7 @@ Silene supina,FES
 Silene syreistschikowii,FES
 Silene sytnikii,SED
 Silene tatarica,THL
-Silene thymifolia,CRU
+Silene thymifolia,
 Silene tomentosa,ASP
 Silene tridentata,CHE
 Silene tyrrhenia,CRI
@@ -11902,7 +11902,7 @@ Stachys recta subsp. labiosa,FES
 Stachys recta subsp. recta,FES+GER
 Stachys recta subsp. subcrenata,FES
 Stachys serbica,FES
-Stachys spinosa,CRU+ROS
+Stachys spinosa,ROS
 Stachys spreitzenhoferi,ASP
 Stachys sylvatica,ASA+EPI+FAG+POP
 Staehelina baetica,LAV
@@ -12064,7 +12064,7 @@ Tamarix canariensis,NER
 Tamarix dalmatica,NER
 Tamarix elongata,TAM
 Tamarix gallica,NER+POP
-Tamarix gracilis,CRU
+Tamarix gracilis,
 Tamarix hampeana,NER
 Tamarix hispida,TAM
 Tamarix kotschyi,TAM
@@ -12198,7 +12198,7 @@ Teucrium botrys,THL
 Teucrium brevifolium,ROS
 Teucrium buxifolium,ASP
 Teucrium campanulatum,SAG
-Teucrium capitatum subsp. capitatum,CRU+DRY+ROS
+Teucrium capitatum subsp. capitatum,DRY+ROS
 Teucrium capitatum subsp. gracillimum,ROS
 Teucrium capitatum subsp. gypsicola,ROS
 Teucrium carolipaui subsp. carolipaui,ROS
@@ -12214,7 +12214,7 @@ Teucrium compactum subsp. rixanense,ROS
 Teucrium cuneifolium,ASP
 Teucrium cyprium,CYP
 Teucrium divaricatum,ROS
-Teucrium dunense,CRU
+Teucrium dunense,
 Teucrium eriocephalum subsp. almeriense,ROS
 Teucrium eriocephalum subsp. eriocephalum,ROS
 Teucrium eriocephalum subsp. serranum,ROS
@@ -12252,7 +12252,7 @@ Teucrium murcicum subsp. hieronymi,ROS
 Teucrium murcicum subsp. murcicum,ROS
 Teucrium oxylepis,ROS
 Teucrium polium subsp. clapae,ONO
-Teucrium polium subsp. polium,CRU
+Teucrium polium subsp. polium,
 Teucrium polium subsp. purpurascens,ROS
 Teucrium pseudochamaepitys,LYG
 Teucrium pseudoscorodonia,QUI
@@ -12488,7 +12488,7 @@ Torilis elongata,CHE
 Torilis japonica,EPI
 Torilis leptophylla,CHE+TRA
 Torilis nodosa,CHE
-Tortella flavovirens,CRU+SAG
+Tortella flavovirens,SAG
 Tortella inclinata,SED
 Tortella nitida,FES
 Tortella rigens,SED
@@ -12503,7 +12503,7 @@ Tortula systylia,THL
 Tortula ucrainica,JUN
 Tozzia alpina,MUL
 Trachelium caeruleum,ADI+CYM
-Trachomitum sarmatiense,CRU
+Trachomitum sarmatiense,
 Trachycarpus fortunei,FAG
 Trachynia distachya,TRA
 Trachystemon orientalis,FAG
@@ -12899,7 +12899,7 @@ Verbascum orientale,FES
 Verbascum ovalifolium,ASP
 Verbascum phlomoides,ART
 Verbascum phoeniceum,FES
-Verbascum pinnatifidum,CRU
+Verbascum pinnatifidum,
 Verbascum plantagineum,THL
 Verbascum pulverulentum,ART
 Verbascum purpureum,COR
@@ -12908,7 +12908,7 @@ Verbascum roripifolium,ASP
 Verbascum rotundifolium subsp. ripacurcicum,ART
 Verbascum rotundifolium subsp. rotundifolium,ART
 Verbascum simplex,ART
-Verbascum sinuatum,ART+CRU+LYG
+Verbascum sinuatum,ART+LYG
 Verbascum speciosum,ART+FES
 Verbascum spinosum,ROS
 Verbascum thapsus subsp. montanum,ART
@@ -13150,7 +13150,7 @@ Viola selkirkii,MUL
 Viola suavis,FAG+PUB
 Viola thomasiana,SAB
 Viola tricolor subsp. alpestris,MOL+SED
-Viola tricolor subsp. curtisii,COR+CRU
+Viola tricolor subsp. curtisii,COR
 Viola tricolor subsp. tricolor,COR+MOL
 Viola valderia,THL
 Viscaria alpina,TRI

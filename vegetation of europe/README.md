@@ -17,7 +17,7 @@ EuroVegChecklist has three parts (Mucina et al. 2016): **EVC1** for vegetation d
 | file | content | rows |
 | --- | --- | --- |
 | **Syntaxa** | | |
-| `evc1 classes.csv` | codes and names of classes | 108 |
+| `evc1 classes.csv` | codes and names of classes | 109 |
 | `evc alliances.csv` | classes, orders, and alliances with verbal diagnosis | 1825 |
 | `evc alliances bergmeier2020.csv` | the same with German names | 1825 |
 | `evc alliances v4.xlsx` | EuroVegChecklist version 4 | |
@@ -25,7 +25,7 @@ EuroVegChecklist has three parts (Mucina et al. 2016): **EVC1** for vegetation d
 | `evc1 alliances austria.csv` | **alliances occurring in Austria** | 229 |
 | **Species** | | |
 | `evc1 species original.csv` | diagnostic species of classes, original data | 15714 |
-| `evc1 species.csv` | the same with one row per taxon | 13230 |
+| `evc1 species.csv` | the same with one row per taxon, without class `CRU`, which is not part of version 4 | 13230 |
 | `taxon2standard.csv` | links the names of the standard list to `evc1 species.csv` | 4071 |
 | **Scripts** | | |
 | `MergeEVC1AlliancesAustria.R` | makes `evc1 alliances austria.csv` | |

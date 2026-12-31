@@ -995,7 +995,7 @@ vascular plants;Asparagaceae;conv maja maja;Convallaria majalis ssp. majalis;4;x
 vascular plants;Orchidaceae;cora trif;Corallorhiza trifida;2;4;6;5;4;3;Karrer2024;;sensu Fischer et al. 2008;;Europäische Korallenwurz;Corallorhiza trifida;PIC
 vascular plants;Compositae;core lanc;Coreopsis lanceolata;7;8;5;4;5;5;Karrer2024;;sensu Fischer et al. 2008;;Lanzett-Mädchenauge;;
 vascular plants;Compositae;core tinc;Coreopsis tinctoria;7;9;5;5;5;5;Karrer2024;;sensu Fischer et al. 2008;;Färber-Mädchenauge;;
-vascular plants;Amaranthaceae;cori pall;Corispermum pallasii;9;7;6;2;7;4;Karrer2024;;sensu Fischer et al. 2008;;Schmalflügliger Wanzensame;Corispermum intermedium;CRU
+vascular plants;Amaranthaceae;cori pall;Corispermum pallasii;9;7;6;2;7;4;Karrer2024;;sensu Fischer et al. 2008;;Schmalflügliger Wanzensame;Corispermum intermedium;
 vascular plants;Apiaceae;cori sati;Coriandrum sativum;8;8;6;4;5;4;Karrer2024;;sensu Fischer et al. 2008;;Echter Koriander;Coriandrum sativum;PAR
 vascular plants;Cornaceae;corn alba;Cornus alba s. propr. non auct.;5;6;6;6;5;5;Karrer2024;;sensu Fischer et al. 2008;;Tataren-Hartriegel;Cornus sericea;POP
 vascular plants;Cornaceae;corn mas;Cornus mas;6;7;6;4;8;4;Karrer2024;;sensu Fischer et al. 2008;;Gelber Hartriegel;Cornus mas;PUB
@@ -1271,7 +1271,7 @@ vascular plants;Boraginaceae;echi ital;Echium italicum;9;9;6;3;7;4;Karrer2024;;s
 vascular plants;Cucurbitaceae;echi loba;Echinocystis lobata;6;8;6;8;7;8;Karrer2024;;sensu Fischer et al. 2008;;Igelgurke;Echinocystis lobata;EPI+POP
 vascular plants;Boraginaceae;echi macu;Echium maculatum;9;8;8;3;8;3;Karrer2024;as Pontechium maculatum;sensu Fischer et al. 2008;;Roter Natternkopf;;
 vascular plants;Poaceae;echi muri;Echinochloa muricata;7;9;3;4;6;7;Karrer2024;;sensu Fischer et al. 2008;;Stachel-Hühnerhirse;Echinochloa muricata;BID
-vascular plants;Boraginaceae;echi plan;Echium plantagineum;9;9;5;2;7;6;Karrer2024;;sensu Fischer et al. 2008;;Wegerichblättriger Natternkopf;Echium plantagineum;CHE+CRU
+vascular plants;Boraginaceae;echi plan;Echium plantagineum;9;9;5;2;7;6;Karrer2024;;sensu Fischer et al. 2008;;Wegerichblättriger Natternkopf;Echium plantagineum;CHE
 vascular plants;Compositae;echi purp;Echinacea purpurea;7;8;4;5;5;5;Karrer2024;;sensu Fischer et al. 2008;;Purpur-Igelkopf;;
 vascular plants;Compositae;echi spha;Echinops sphaerocephalus;8;7;6;4;7;6;Karrer2024;;sensu Fischer et al. 2008;;Bienen-Kugeldistel;Echinops sphaerocephalus;ART
 vascular plants;Boraginaceae;echi vulg;Echium vulgare ssp. vulgare;9;6;x;4;7;4;Karrer2024;as Echium vulgare;sensu Fischer et al. 2008;;Gewöhnlicher Natternkopf;Echium vulgare subsp. vulgare;ART+COR
@@ -2012,7 +2012,7 @@ vascular plants;Cyperaceae;isol flui;Isolepis fluitans;-;-;-;-;-;-;;;sensu Fisch
 vascular plants;Cyperaceae;isol seta;Isolepis setacea;7;5;x;9;5;3;Karrer2024;;sensu Fischer et al. 2008;;Borsten-Moorbinse;Isolepis setacea;ISO
 vascular plants;Ranunculaceae;isop thal;Isopyrum thalictroides;4;6;5;6;7;5;Karrer2024;;sensu Fischer et al. 2008;;Wiesenrauten-Muschelblümchen;Isopyrum thalictroides;FAG
 vascular plants;Compositae;iva xant;Iva xanthiifolia;9;8;8;4;7;6;Karrer2024;;sensu Fischer et al. 2008;;Rispenkraut;Iva xanthiifolia;SIS
-vascular plants;Campanulaceae;jasi mont mont;Jasione montana ssp. montana;8;6;4;3;3;2;Karrer2024;as Jasione montana;sensu Fischer et al. 2008;;Berg-Sandknöpfchen;Jasione montana var. montana;COR+CRU
+vascular plants;Campanulaceae;jasi mont mont;Jasione montana ssp. montana;8;6;4;3;3;2;Karrer2024;as Jasione montana;sensu Fischer et al. 2008;;Berg-Sandknöpfchen;Jasione montana var. montana;COR
 vascular plants;Crassulaceae;jovi glob aren;Jovibarba globifera ssp. arenaria;9;6;6;1;8;2;Karrer2024;;sensu Fischer et al. 2008;;Tauern-Kugel-Fransenhauswurz;Sempervivum globiferum subsp. arenarium;ASP+COR
 vascular plants;Crassulaceae;jovi glob glob;Jovibarba globifera ssp. globifera;9;6;6;1;6;1;Karrer2024;;sensu Fischer et al. 2008;;Ausläufer-Kugel-Fransenhauswurz;Sempervivum globiferum subsp. globiferum;SED
 vascular plants;Crassulaceae;jovi glob hirt;Jovibarba globifera ssp. hirta;9;6;6;1;7;1;Karrer2024;;sensu Fischer et al. 2008;;Kurzhaarige Kugel-Fransenhauswurz;Sempervivum globiferum subsp. hirtum;FES+SED
@@ -3614,7 +3614,7 @@ vascular plants;Caryophyllaceae;sile acau exsc;Silene acaulis ssp. exscapa;9;1;6
 vascular plants;Caryophyllaceae;sile acau long;Silene acaulis ssp. longiscapa;9;2;3;4;8;1;Karrer2024;;sensu Fischer et al. 2008;;Kalk-Polster-Leimkraut;Silene acaulis subsp. acaulis;KOB
 vascular plants;Caryophyllaceae;sile acau slat;Silene acaulis s.lat.;9;2;x;4;x;1;Karrer2024;as Silene acaulis;sensu Fischer et al. 2008;;;;
 vascular plants;Caryophyllaceae;sile bacc;Silene baccifera;6;6;6;7;7;7;Karrer2024;;sensu Fischer et al. 2008;;Hühnerbiss;Silene baccifera;EPI+POP
-vascular plants;Caryophyllaceae;sile coni;Silene conica;9;7;6;2;6;2;Karrer2024;;sensu Fischer et al. 2008;;Kegel-Leimkraut;Silene conica;CRU+DRY+SED+TRA
+vascular plants;Caryophyllaceae;sile coni;Silene conica;9;7;6;2;6;2;Karrer2024;;sensu Fischer et al. 2008;;Kegel-Leimkraut;Silene conica;DRY+SED+TRA
 vascular plants;Caryophyllaceae;sile cono;Silene conoidea;9;8;5;2;6;5;Karrer2024;;sensu Fischer et al. 2008;;Großkegel-Leimkraut;Silene conoidea;CHE
 vascular plants;Caryophyllaceae;sile dich;Silene dichotoma;7;7;8;4;7;6;Karrer2024;;sensu Fischer et al. 2008;;Gabel-Leimkraut;Silene dichotoma;CHE+FES+TUB
 vascular plants;Caryophyllaceae;sile dioi;Silene dioica;5;4;4;6;7;7;Karrer2024;;sensu Fischer et al. 2008;;Rotes Leimkraut;Silene dioica var. dioica;EPI+MOL+MUL
