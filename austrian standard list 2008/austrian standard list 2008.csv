@@ -170,6 +170,7 @@ vascular plants;Amaryllidaceae;alli scor;Allium scorodoprasum s.str.;6;6;6;6;7;7
 vascular plants;Amaryllidaceae;alli spec ies;Allium sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;Lauch-Art;;
 vascular plants;Amaryllidaceae;alli spha;Allium sphaerocephalon s.str.;9;8;5;2;8;2;Karrer2024;;sensu Fischer et al. 2008;;Kugel-Lauch;Allium sphaerocephalon;FES+ONO+SED
 vascular plants;Amaryllidaceae;alli stri;Allium strictum;9;6;8;2;6;2;Karrer2024;;sensu Fischer et al. 2008;;;Allium strictum;FES
+vascular plants;Amaryllidaceae;alli suav;Allium suaveolens;9;6;5;8;9;2;Karrer2024;;;;;Allium suaveolens;MOL
 vascular plants;Amaryllidaceae;alli subh;Allium subhirsutum;8;9;4;2;4;2;Karrer2024;;sensu Fischer et al. 2008;;Wimper-Lauch;Allium subhirsutum;PUB
 vascular plants;Amaryllidaceae;alli ursi ursi;Allium ursinum ssp. ursinum;3;6;4;x;7;6;Karrer2024;as Allium ursinum;sensu Fischer et al. 2008;;Bär-Lauch;Allium ursinum;FAG+POP
 vascular plants;Amaryllidaceae;alli vict vict;Allium victorialis;6;3;4;5;7;5;Karrer2024;;sensu Fischer et al. 2008;;Allermannsharnisch;Allium victorialis;MUL
@@ -312,6 +313,7 @@ vascular plants;Araliaceae;aral spin;Aralia spinosa;-;-;-;-;-;-;;;sensu Fischer 
 vascular plants;Ericaceae;arct alpi;Arctostaphylos alpinus;7;2;6;5;7;2;Karrer2024;;sensu Fischer et al. 2008;;Alpen-Bärentraube;Arctostaphylos alpina;LOI
 vascular plants;Compositae;arct lapp;Arctium lappa;8;6;x;5;7;8;Karrer2024;;sensu Fischer et al. 2008;;Große Klette;Arctium lappa;ART
 vascular plants;Compositae;arct minu;Arctium minus s.str.;8;5;x;5;7;8;Karrer2024;;sensu Fischer et al. 2008;;Kleine Klette;Arctium minus;ART
+vascular plants;Compositae;arct minu aggr;Arctium minus agg.;8;5;x;5;7;8;Karrer2024;as Arctium minus;sensu Ehrendorfer 1973;;;Arctium minus;ART
 vascular plants;Compositae;arct nemo;Arctium nemorosum;5;6;4;7;7;8;Karrer2024;;sensu Fischer et al. 2008;;Auen-Klette;Arctium nemorosum;EPI
 vascular plants;Compositae;arct pube;Arctium pubens;5;6;4;6;7;8;Karrer2024;;sensu Fischer et al. 2008;;Flaum-Klette;;
 vascular plants;Compositae;arct spec ies;Arctium sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;Klette;;
@@ -344,6 +346,7 @@ vascular plants;Compositae;arte eria;Artemisia eriantha;-;-;-;-;-;-;;;Ten.;;;Art
 vascular plants;Compositae;arte geni;Artemisia genipi;9;1;7;3;7;2;Karrer2024;;sensu Fischer et al. 2008;;;Artemisia genipi;THL
 vascular plants;Compositae;arte mute;Artemisia mutellina;9;1;6;3;7;2;Karrer2024;;sensu Fischer et al. 2008;;;Artemisia umbelliformis subsp. umbelliformis;ASP
 vascular plants;Compositae;arte pont;Artemisia pontica;9;7;8;3;8;4;Karrer2024;;sensu Fischer et al. 2008;;Pontischer Wermut;Artemisia pontica;FES
+vascular plants;Compositae;arte sant;Artemisia santonicum;9;7;8;5;8;7;Karrer2024;as Artemisia santonicum subsp. pannonica;;;;Artemisia santonicum;FEP
 vascular plants;Compositae;arte scop;Artemisia scoparia;9;6;8;4;7;3;Karrer2024;;sensu Fischer et al. 2008;;Besen-Wermut;Artemisia scoparia;ART+FES+PYR
 vascular plants;Compositae;arte spec ies;Artemisia sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Compositae;arte verl;Artemisia verlotiorum;8;6;5;5;7;8;Karrer2024;;sensu Fischer et al. 2008;;Kamtschatka-Beifuß;Artemisia verlotiorum;ART
@@ -406,6 +409,7 @@ vascular plants;Apiaceae;astr mino;Astrantia minor;-;-;-;-;-;-;;;sensu Fischer e
 vascular plants;Leguminosae;astr norv;Astragalus norvegicus;7;2;7;5;7;3;Karrer2024;;sensu Fischer et al. 2008;;;Astragalus norvegicus;KOB
 vascular plants;Leguminosae;astr onob;Astragalus onobrychis;8;7;7;2;9;2;Karrer2024;;sensu Fischer et al. 2008;;Langfahniger Tragant;Astragalus onobrychis;DRY+FES+PYR
 vascular plants;Leguminosae;astr pend;Astragalus penduliflorus;7;3;7;4;7;2;Karrer2024;;sensu Fischer et al. 2008;;Astragalus penduliflorus;Astragalus penduliflorus;SES
+vascular plants;Leguminosae;astr sulc;Astragalus sulcatus;8;7;7;3;7;2;Karrer2024;;;;;Astragalus sulcatus;FES
 vascular plants;Leguminosae;astr spec ies;Astragalus sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Apiaceae;atha cret;Athamanta cretensis;9;3;4;3;9;2;Karrer2024;;sensu Fischer et al. 2008;;Alpen-Augenwurz;Athamanta cretensis;THL
 vascular plants;Woodsiaceae;athy dist;Athyrium distentifolium;6;3;5;6;4;4;Karrer2024;;sensu Fischer et al. 2008;;Gebirgs-Frauenfarn;Athyrium distentifolium;MUL
@@ -546,9 +550,11 @@ vascular plants;Brassicaceae;buni orie;Bunias orientalis;7;6;6;5;7;6;Karrer2024;
 vascular plants;Compositae;buph sali;Buphthalmum salicifolium;8;x;4;4;8;3;Karrer2024;;sensu Fischer et al. 2008;;Rindsauge;Buphthalmum salicifolium subsp. salicifolium;ERI+FES+GER+SES
 vascular plants;Apiaceae;bupl falc falc;Bupleurum falcatum;6;6;6;3;7;3;Karrer2024;as Bupleurum falcatum subsp. falcatum;sensu Fischer et al. 2008;;Sichel-Hasenohr;Bupleurum falcatum subsp. falcatum;GER
 vascular plants;Apiaceae;bupl long;Bupleurum longifolium;6;x;6;4;8;5;Karrer2024;;sensu Fischer et al. 2008;;Langblättriges Hasenohr;Bupleurum longifolium;GER+SES
+vascular plants;Apiaceae;bupl prae;Bupleurum praealtum;7;8;7;4;8;3;Karrer2024;;;;;Bupleurum praealtum;GER
 vascular plants;Apiaceae;bupl ranu;Bupleurum ranunculoides;9;2;3;5;9;3;Karrer2024;as Bupleurum ranunculoides subsp. ranunculoides;sensu Fischer et al. 2008;;;Bupleurum ranunculoides subsp. ranunculoides;SES+THL
 vascular plants;Apiaceae;bupl spec ies;Bupleurum sp.;-;-;-;-;-;-;;;;;Hasenohr;;
 vascular plants;Apiaceae;bupl rotu;Bupleurum rotundifolium;8;7;5;4;9;4;Karrer2024;;sensu Fischer et al. 2008;;Durchwachsenes Hasenohr;Bupleurum rotundifolium;PAR
+vascular plants;Apiaceae;bupl tenu;Bupleurum tenuissimum;9;8;6;6;8;4;Karrer2024;;;;;Bupleurum tenuissimum;FEP+JUN+SAG
 vascular plants;Butomaceae;buto umbe;Butomus umbellatus;7;6;5;10;7;7;Karrer2024;;sensu Fischer et al. 2008;;Schwanenblume;Butomus umbellatus;PHR
 vascular plants;Buxaceae;buxu semp;Buxus sempervirens;4;8;2;4;8;4;Karrer2024;;sensu Fischer et al. 2008;;Immergrüner Buchs;Buxus sempervirens;PUB
 vascular plants;Poaceae;cala arun;Calamagrostis arundinacea;6;5;4;5;4;5;Karrer2024;;sensu Fischer et al. 2008;;Wald-Reitgras;Calamagrostis arundinacea;BRA+MUL
@@ -692,6 +698,7 @@ vascular plants;Cyperaceae;care cary;Carex caryophyllea;8;x;x;4;x;3;Karrer2024;;
 vascular plants;Cyperaceae;care cesp;Carex cespitosa;6;6;7;9;6;4;Karrer2024;;sensu Fischer et al. 2008;;Rasen-Segge;Carex cespitosa;MOL+PHR
 vascular plants;Cyperaceae;care chor;Carex chordorrhiza;9;5;6;9;3;2;Karrer2024;;sensu Fischer et al. 2008;;Strick-Segge;Carex chordorrhiza;SCH
 vascular plants;Cyperaceae;care cris;Carex cristatella;7;7;3;8;5;4;Karrer2024;;sensu Fischer et al. 2008;;Kämmchen-Segge;;
+vascular plants;Cyperaceae;care curv;Carex curvata;6;7;7;5;5;4;Karrer2024;;;;;Carex curvata;EPI
 vascular plants;Cyperaceae;care curv slat;Carex curvula s.lat.;9;1;5;4;x;2;Karrer2024;as Carex curvula;sensu Fischer et al. 2008;;;;
 vascular plants;Cyperaceae;care curv curv;Carex curvula ssp. curvula;9;1;5;4;3;2;Karrer2024;;sensu Fischer et al. 2008;;(Silikat-)Krumm-Segge;Carex curvula subsp. curvula;TRI
 vascular plants;Cyperaceae;care curv rose;Carex curvula ssp. rosea;9;1;5;4;7;2;Karrer2024;as Carex curvula subsp. rosae;sensu Fischer et al. 2008;;;Carex curvula subsp. rosae;KOB
@@ -716,6 +723,7 @@ vascular plants;Cyperaceae;care flav slat;Carex flava s.lat.;8;5;x;9;7;3;Karrer2
 vascular plants;Cyperaceae;care flav alpi;Carex flava var. alpina;8;3;x;9;7;2;Karrer2024;;sensu Fischer et al. 2008;Carex flavella Krecz.;Hochgebirgsrasse der Großen Gelb-Segge;;
 vascular plants;Cyperaceae;care flav flav;Carex flava var. flava;8;5;x;9;7;3;Karrer2024;;sensu Fischer et al. 2008;;Gewöhnliche Große Gelb-Segge;Carex flava subsp. flava;SCH
 vascular plants;Cyperaceae;care frig;Carex frigida;8;2;3;8;7;3;Karrer2024;;sensu Fischer et al. 2008;;Kälte-Segge;Carex frigida;SCH
+vascular plants;Cyperaceae;care frit;Carex fritschii;6;7;6;4;4;4;Karrer2024;;;;;Carex fritschii;PUB
 vascular plants;Cyperaceae;care fuli;Carex fuliginosa;9;2;5;7;3;2;Karrer2024;;sensu Fischer et al. 2008;;Ruß-Segge;Carex fuliginosa subsp. fuliginosa;TRI
 vascular plants;Cyperaceae;care hall;Carex halleriana;6;8;5;2;9;3;Karrer2024;;sensu Fischer et al. 2008;;Haller-Segge;Carex halleriana;FES+PUB+QUI
 vascular plants;Cyperaceae;care hart;Carex hartmanii;7;6;7;8;x;3;Karrer2024;as Carex hartmaniorum;sensu Fischer et al. 2008;;Hartman-Segge;Carex hartmanii;MOL+SCH
@@ -825,6 +833,7 @@ vascular plants;Compositae;cent scab alpe;Centaurea scabiosa ssp. alpestris;8;3;
 vascular plants;Compositae;cent scab bade;Centaurea scabiosa ssp. badensis;7;7;6;2;9;2;Karrer2024;;sensu Fischer et al. 2008;;Badener Skabiosen-Flockenblume;Centaurea scabiosa subsp. badensis;FES
 vascular plants;Compositae;cent scab scab;Centaurea scabiosa ssp. scabiosa;7;6;x;3;8;4;Karrer2024;;sensu Fischer et al. 2008;;Gewöhnliche Skabiosen-Flockenblume;Centaurea scabiosa subsp. scabiosa;FES
 vascular plants;Compositae;cent sols;Centaurea solstitialis;8;8;x;3;7;6;Karrer2024;;sensu Fischer et al. 2008;;Sonnwend-Flockenblume;Centaurea solstitialis;ART
+vascular plants;Compositae;cent sten;Centaurea stenolepis;7;6;6;4;7;4;Karrer2024;;;;;;
 vascular plants;Compositae;cent spec ies;Centaurea sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Compositae;cent stoe slat;Centaurea stoebe s.lat.;8;7;x;2;7;3;Karrer2024;as Centaurea stoebe;sensu Fischer et al. 2008;;;;
 vascular plants;Compositae;cent stoe aust;Centaurea stoebe ssp. australis;8;7;7;2;7;2;Karrer2024;;sensu Fischer et al. 2008;;;Centaurea stoebe subsp. australis;FES
@@ -932,6 +941,7 @@ vascular plants;Onagraceae;circ lute quad;Circaea lutetiana ssp. quadrisulcata;4
 vascular plants;Compositae;cirs spec ies;Cirsium sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Compositae;cirs acau;Cirsium acaule;8;5;5;3;7;3;Karrer2024;;sensu Fischer et al. 2008;;;Cirsium acaulon subsp. acaulon;FES
 vascular plants;Compositae;cirs arve;Cirsium arvense;8;x;x;x;6;7;Karrer2024;;sensu Fischer et al. 2008;;Acker-Kratzdistel;Cirsium arvense;PAR+SIS
+vascular plants;Compositae;cirs brac;Cirsium brachycephalum;8;7;7;8;7;6;Karrer2024;;;;;Cirsium brachycephalum;FEP
 vascular plants;Compositae;cirs canu;Cirsium canum;8;7;7;7;7;6;Karrer2024;;sensu Fischer et al. 2008;;Graue Kratzdistel;Cirsium canum;MOL
 vascular plants;Compositae;cirs carn;Cirsium carniolicum;6;4;5;6;8;7;Karrer2024;;sensu Fischer et al. 2008;;Krainer Kratzdistel;Cirsium carniolicum subsp. carniolicum;MUL
 vascular plants;Compositae;cirs diss;Cirsium dissectum;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Englische Kratzdistel;Cirsium dissectum;MOL
@@ -1085,6 +1095,7 @@ vascular plants;Plantaginaceae;cymb mura;Cymbalaria muralis;7;6;5;3;7;5;Karrer20
 vascular plants;Poaceae;cyno cris;Cynosurus cristatus;8;5;4;5;5;4;Karrer2024;;sensu Fischer et al. 2008;;Wiesen-Kammgras;Cynosurus cristatus;BUL+MOL
 vascular plants;Poaceae;cyno dact;Cynodon dactylon;8;7;x;3;6;5;Karrer2024;;sensu Fischer et al. 2008;;Finger-Hundszahngras;Cynodon dactylon;DIG+POL
 vascular plants;Poaceae;cyno echi;Cynosurus echinatus;9;8;4;3;5;4;Karrer2024;;sensu Fischer et al. 2008;;Grannen-Kammgras;Cynosurus echinatus;TRA+TUB
+vascular plants;Boraginaceae;cyno germ;Cynoglossum germanicum;6;6;4;5;7;7;Karrer2024;;;;;;
 vascular plants;Boraginaceae;cyno offi;Cynoglossum officinale;8;6;x;4;7;7;Karrer2024;;sensu Fischer et al. 2008;;Echte Hundszunge;Cynoglossum officinale;ART
 vascular plants;Cyperaceae;cype escu;Cyperus esculentus;8;9;3;8;6;6;Karrer2024;;sensu Fischer et al. 2008;;Erdmandel;Cyperus esculentus;CHE
 vascular plants;Cyperaceae;cype flav;Cyperus flavescens;9;6;6;8;6;4;Karrer2024;;sensu Fischer et al. 2008;;Gelbes Zypergras;Pycreus flavescens;ISO
@@ -1429,6 +1440,7 @@ vascular plants;Euphorbiaceae;euph heli;Euphorbia helioscopia;7;6;x;5;7;7;Karrer
 vascular plants;Euphorbiaceae;euph humi;Euphorbia humifusa;9;7;7;4;7;5;Karrer2024;;sensu Fischer et al. 2008;;Boden-Wolfsmilch;Euphorbia humifusa;DIG
 vascular plants;Orobanchaceae;euph kern;Euphrasia kerneri;8;6;6;8;8;3;Karrer2024;;sensu Fischer et al. 2008;;Kerners Augentrost;Euphrasia kerneri;MOL
 vascular plants;Euphorbiaceae;euph lath;Euphorbia lathyris;6;7;x;4;7;6;Karrer2024;;sensu Fischer et al. 2008;;Spring-Wolfsmilch;Euphorbia lathyris;PAR
+vascular plants;Euphorbiaceae;euph luci;Euphorbia lucida;7;7;7;8;7;6;Karrer2024;;;;;;
 vascular plants;Euphorbiaceae;euph macu;Euphorbia maculata;9;8;x;3;7;6;Karrer2024;;sensu Fischer et al. 2008;;Gefleckte Wolfsmilch;Euphorbia maculata;DIG
 vascular plants;Euphorbiaceae;euph marg;Euphorbia marginata;6;7;5;6;7;7;Karrer2024;;sensu Fischer et al. 2008;;Weißrandige Wolfsmilch;;
 vascular plants;Orobanchaceae;euph micr;Euphrasia micrantha;8;5;3;4;2;1;Karrer2024;;sensu Fischer et al. 2008;;Schlanker Augentrost;Euphrasia micrantha;ULI
@@ -1555,6 +1567,7 @@ vascular plants;Rosaceae;frag vesc;Fragaria vesca;7;x;x;5;x;5;Karrer2024;;sensu 
 vascular plants;Rosaceae;frag virg;Fragaria virginiana;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Virginische Erdbeere;;
 vascular plants;Rosaceae;frag viri viri;Fragaria viridis ssp. viridis;8;6;6;4;7;4;Karrer2024;as Fragaria viridis;sensu Fischer et al. 2008;;Knack-Erdbeere;Fragaria viridis;FES
 vascular plants;Rhamnaceae;fran alnu;Frangula alnus;6;6;x;x;x;4;Karrer2024;eiv.f is b (bimodal) in source;sensu Fischer et al. 2008;;Faulbaum;Frangula alnus subsp. alnus;ALN+LON
+vascular plants;Oleaceae;frax angu danu;Fraxinus angustifolia ssp. danubialis;6;7;7;7;7;6;Karrer2024;as Fraxinus angustifolia subsp. danubialis;;;;;
 vascular plants;Oleaceae;frax exce;Fraxinus excelsior;6;5;3;x;7;x;Karrer2024;;sensu Fischer et al. 2008;;Edel-Esche;Fraxinus excelsior subsp. excelsior;FAG
 vascular plants;Oleaceae;frax ornu;Fraxinus ornus;6;8;6;3;8;3;Karrer2024;as Fraxinus ornus subsp. ornus;sensu Fischer et al. 2008;;Blumen-Esche;Fraxinus ornus;PUB
 vascular plants;Oleaceae;frax penn;Fraxinus pennsylvanica;6;8;x;6;8;5;Karrer2024;;sensu Fischer et al. 2008;;Rot-Esche;;
@@ -2023,6 +2036,7 @@ vascular plants;Juncaceae;junc cong;Juncus conglomeratus;8;5;x;8;4;4;Karrer2024;
 vascular plants;Juncaceae;junc effu;Juncus effusus ssp. effusus;8;x;x;8;5;4;Karrer2024;as Juncus effusus;sensu Fischer et al. 2008;;Flatter-Simse;Juncus effusus;MOL
 vascular plants;Juncaceae;junc ensi;Juncus ensifolius;7;5;7;8;3;5;Karrer2024;;sensu Fischer et al. 2008;;Schwertblättrige Simse;Juncus ensifolius;MOL
 vascular plants;Juncaceae;junc fili;Juncus filiformis;7;4;6;8;3;3;Karrer2024;;sensu Fischer et al. 2008;;Faden-Simse;Juncus filiformis;SCH
+vascular plants;Juncaceae;junc gera;Juncus gerardii;8;7;8;7;8;4;Karrer2024;;;;;;
 vascular plants;Juncaceae;junc infl;Juncus inflexus;8;5;x;8;8;5;Karrer2024;;sensu Fischer et al. 2008;;Graue Simse;Juncus inflexus;MOL
 vascular plants;Juncaceae;junc jacq;Juncus jacquinii;9;2;6;5;5;4;Karrer2024;;sensu Fischer et al. 2008;;Jacquin-Simse;Juncus jacquinii;TRI
 vascular plants;Juncaceae;junc minu;Juncus minutulus;7;5;5;7;5;5;Karrer2024;;sensu Fischer et al. 2008;;Winzige Simse;Juncus minutulus;ISO
@@ -2228,6 +2242,7 @@ vascular plants;Caprifoliaceae;loni pile;Lonicera pileata;2;8;5;5;5;5;Karrer2024
 vascular plants;Caprifoliaceae;loni tata;Lonicera tatarica;6;8;7;4;5;5;Karrer2024;;sensu Fischer et al. 2008;;Tataren-Heckenkirsche;Lonicera tatarica;POP
 vascular plants;Caprifoliaceae;loni xylo;Lonicera xylosteum;4;6;5;5;7;5;Karrer2024;;sensu Fischer et al. 2008;;Gewöhnliche Heckenkirsche;Lonicera xylosteum;FAG+RHA
 vascular plants;Loranthaceae;lora euro;Loranthus europaeus;8;6;6;x;x;x;Karrer2024;;sensu Fischer et al. 2008;;Riemenmistel;Loranthus europaeus;PUB
+vascular plants;Leguminosae;lotu borb;Lotus borbasii;8;7;6;3;9;3;Karrer2024;;;;;Lotus borbasii;FES
 vascular plants;Leguminosae;lotu corn;Lotus corniculatus s.str.;7;x;x;4;7;4;Karrer2024;;sensu Fischer et al. 2008;;Gewöhnlicher Hornklee;Lotus corniculatus subsp. corniculatus;MOL
 vascular plants;Leguminosae;lotu corn alpi;Lotus corniculatus var. alpicola s.lat.;7;x;x;4;7;4;Karrer2024;as Lotus corniculatus;sensu Fischer et al. 2008;Lotus corniculatus spp. alpestris;Ostalpen Wiesen-Hornklee;Lotus corniculatus subsp. glacialis;TRI
 vascular plants;Leguminosae;lotu corn corn;Lotus corniculatus var. corniculatus s.lat.;7;x;x;4;7;4;Karrer2024;as Lotus corniculatus;sensu Fischer et al. 2008;Lotus corniculatus spp. corniculatus s.lat.;Gewöhnlicher Wiesen-Hornklee;Lotus corniculatus subsp. corniculatus;MOL
@@ -2254,6 +2269,7 @@ vascular plants;Juncaceae;luzu luzu ina;Luzula luzulina;3;4;4;5;5;4;Karrer2024;;
 vascular plants;Juncaceae;luzu luzu rube;Luzula luzuloides var. rubella;6;3;5;5;3;3;Karrer2024;;sensu Fischer et al. 2008;;;Luzula luzuloides subsp. rubella;MUL
 vascular plants;Juncaceae;luzu mult;Luzula multiflora s.str.;7;x;x;5;4;3;Karrer2024;;sensu Fischer et al. 2008;;Vielblütige Hainsimse ieS;Luzula multiflora subsp. multiflora;NAR+TRI+ULI
 vascular plants;Juncaceae;luzu nive;Luzula nivea;4;4;4;5;5;3;Karrer2024;;sensu Fischer et al. 2008;;Schneeweiße Hainsimse;Luzula nivea;FAG
+vascular plants;Juncaceae;luzu pall;Luzula pallidula;7;6;7;5;4;3;Karrer2024;;;;;;
 vascular plants;Juncaceae;luzu pilo;Luzula pilosa;3;x;x;5;5;4;Karrer2024;;sensu Fischer et al. 2008;;Wimper-Hainsimse;Luzula pilosa;BRA+FAG
 vascular plants;Juncaceae;luzu spec ies;Luzula sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Juncaceae;luzu spic cong;Luzula spicata ssp. conglomerata;9;2;5;4;4;1;Karrer2024;;sensu Fischer et al. 2008;;Veränderliche Ähren-Hainsimse;Luzula spicata subsp. conglomerata;TRI
@@ -2349,6 +2365,7 @@ vascular plants;Lamiaceae;ment spec ies;Mentha sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.
 vascular plants;Lamiaceae;ment spic;Mentha spicata s.str.;7;7;4;7;7;7;Karrer2024;;sensu Fischer et al. 2008;;Speer-Minze;Mentha spicata;ART
 vascular plants;Lamiaceae;ment suav;Mentha suaveolens;8;7;3;8;6;5;Karrer2024;;sensu Fischer et al. 2008;;Falsche Rundblättrige Minze;Mentha suaveolens;MOL
 vascular plants;Lamiaceae;ment vert;Mentha × verticillata s.str.;7;5;x;8;6;5;Karrer2024;;sensu Fischer et al. 2008;;Quirl-Minze;;
+vascular plants;Lamiaceae;ment vert aggr;Mentha verticillata agg.;7;5;x;8;6;5;Karrer2024;as Mentha x verticillata agg.;sensu Fischer et al. 2008;;;;
 vascular plants;Lamiaceae;ment vill;Mentha × villosa;7;8;5;6;5;7;Karrer2024;;sensu Fischer et al. 2008;;Apfel-Minze;;
 vascular plants;Menyanthaceae;meny trif;Menyanthes trifoliata;8;4;x;10;4;3;Karrer2024;;sensu Fischer et al. 2008;;Bitterklee;Menyanthes trifoliata;ALN+SCH
 vascular plants;Euphorbiaceae;merc annu;Mercurialis annua;7;7;x;4;7;7;Karrer2024;;sensu Fischer et al. 2008;;Einjahrs-Bingelkraut;Mercurialis annua;PAR
@@ -2387,6 +2404,7 @@ vascular plants;Caryophyllaceae;moeh dive;Moehringia diversifolia;5;4;5;3;4;2;Ka
 vascular plants;Caryophyllaceae;moeh musc;Moehringia muscosa;5;4;5;5;9;2;Karrer2024;;sensu Fischer et al. 2008;;Moos-Nabelmiere;Moehringia muscosa;ASP+POD
 vascular plants;Caryophyllaceae;moeh trin;Moehringia trinervia;4;5;x;5;6;6;Karrer2024;;sensu Fischer et al. 2008;;Dreinervige Nabelmiere;Moehringia trinervia;FAG
 vascular plants;Caryophyllaceae;moen erec;Moenchia erecta;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Aufrechte Weißmiere;Moenchia erecta;COR+TUB
+vascular plants;Caryophyllaceae;moen mant;Moenchia mantica;8;7;3;5;6;3;Karrer2024;;;;;Moenchia mantica;COR
 vascular plants;Poaceae;moli arun;Molinia arundinacea;6;6;5;6;x;4;Karrer2024;;sensu Fischer et al. 2008;;Großes Pfeifengras;Molinia arundinacea;ERI+FAG+FES+MOL+QUE+SES
 vascular plants;Poaceae;moli caer;Molinia caerulea s.str.;7;x;x;7;x;2;Karrer2024;;sensu Fischer et al. 2008;;Kleines Pfeifengras;Molinia caerulea;ALN+MOL
 vascular plants;Poaceae;moli caer aggr;Molinia caerulea agg.;7;x;x;7;x;2;Karrer2024;;sensu Fischer et al. 2008;;Pfeifengras;;
@@ -2545,6 +2563,7 @@ vascular plants;Apiaceae;orla gran;Orlaya grandiflora;8;7;5;3;9;4;Karrer2024;;se
 vascular plants;Leguminosae;orni perp;Ornithopus perpusillus;7;7;2;3;3;2;Karrer2024;;sensu Fischer et al. 2008;;;;
 vascular plants;Asparagaceae;orni dive;Ornithogalum divergens;7;8;6;3;7;5;Karrer2024;;sensu Fischer et al. 2008;;Spreizender Dolden-Milchstern;Ornithogalum divergens;CHE
 vascular plants;Asparagaceae;orni koch;Ornithogalum kochii;8;8;4;2;7;3;Karrer2024;;sensu Fischer et al. 2008;;Kochs Dolden-Milchstern;Ornithogalum orthophyllum subsp. kochii;FES
+vascular plants;Asparagaceae;orni pann;Ornithogalum pannonicum;9;8;6;2;8;1;Karrer2024;;;;;Ornithogalum pannonicum;FES
 vascular plants;Asparagaceae;orni umbe aggr;Ornithogalum umbellatum agg.;5;6;6;5;7;7;Karrer2024;as Ornithogalum umbellatum;sensu Fischer et al. 2008;;;;
 vascular plants;Asparagaceae;orni spec ies;Ornithogalum sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Asparagaceae;orni umbe;Ornithogalum umbellatum s.str.;5;6;6;5;7;7;Karrer2024;;sensu Fischer et al. 2008;;Eigentlicher Dolden-Milchstern;Ornithogalum umbellatum;MOL+PAR
@@ -2807,8 +2826,10 @@ vascular plants;Poaceae;poa laxa;Poa laxa;8;1;5;5;3;2;Karrer2024;;sensu Fischer 
 vascular plants;Poaceae;poa mino;Poa minor;8;2;3;5;8;3;Karrer2024;;sensu Fischer et al. 2008;;Kleine Rispe;Poa minor;ASP+HER+THL
 vascular plants;Poaceae;poa moli;Poa molinieri;9;5;5;2;6;2;Karrer2024;as Poa molinerii;sensu Fischer et al. 2008;;;Poa molinerii;FES+SES
 vascular plants;Poaceae;poa nemo;Poa nemoralis;6;x;x;5;x;4;Karrer2024;;sensu Fischer et al. 2008;;Hain-Rispe;Poa nemoralis subsp. nemoralis;BRA+FAG+GER+PUB
+vascular plants;Poaceae;poa nemo aggr;Poa nemoralis agg.;6;x;x;5;x;4;Karrer2024;as Poa nemoralis;sensu Ehrendorfer 1973;;;;
 vascular plants;Poaceae;poa palu;Poa palustris;7;5;7;8;7;6;Karrer2024;;sensu Fischer et al. 2008;;Sumpf-Rispe;Poa palustris;MOL+PHR
 vascular plants;Poaceae;poa prat;Poa pratensis;7;5;x;x;x;x;Karrer2024;;sensu Fischer et al. 2008;;Wiesen-Rispe;Poa pratensis subsp. pratensis;MOL
+vascular plants;Poaceae;poa prat aggr;Poa pratensis agg.;7;5;x;x;x;x;Karrer2024;as Poa pratensis;sensu Ehrendorfer 1973;;;;
 vascular plants;Poaceae;poa remo;Poa remota;5;4;7;7;6;7;Karrer2024;;sensu Fischer et al. 2008;;Lockere Rispe;Poa remota;POP
 vascular plants;Poaceae;poa stir;Poa stiriaca;5;4;6;4;6;4;Karrer2024;;sensu Fischer et al. 2008;;Steirische Rispe;Poa stiriaca;FAG
 vascular plants;Poaceae;poa supi;Poa supina;8;4;6;6;6;7;Karrer2024;;sensu Fischer et al. 2008;;Läger-Rispe;Ochlopoa supina;MOL
@@ -2829,6 +2850,7 @@ vascular plants;Polygonaceae;poly avic avic;Polygonum aviculare ssp. aviculare;8
 vascular plants;Polygonaceae;poly avic depr;Polygonum aviculare ssp. depressum s.lat.;8;6;x;5;6;7;Karrer2024;as Polygonum aviculare;sensu Fischer et al. 2008;;Gleichblättriger Vogelknöterich;Polygonum aviculare;DIG+POL
 vascular plants;Polygonaceae;poly avic ruri;Polygonum aviculare ssp. rurivagum;8;6;x;4;6;7;Karrer2024;;sensu Fischer et al. 2008;;Vagabunden-Vogelknöterich;Polygonum aviculare;DIG+POL
 vascular plants;Polygonaceae;poly avic slat;Polygonum aviculare s.lat.;8;6;x;5;6;7;Karrer2024;as Polygonum aviculare;sensu Fischer et al. 2008;;Gewöhnlicher Vogelknöterich iwS;Polygonum aviculare;DIG+POL
+vascular plants;Polygonaceae;poly bell;Polygonum bellardii;9;8;6;3;7;4;Karrer2024;;;;;Polygonum bellardii;FEP
 vascular plants;Dryopteridaceae;poly brau;Polystichum braunii;3;4;4;6;6;6;Karrer2024;;sensu Fischer et al. 2008;;Schuppen-Schildfarn;Polystichum braunii;FAG
 vascular plants;Dryopteridaceae;poly seti;Polystichum setiferum;3;7;3;6;6;5;Karrer2024;;sensu Fischer et al. 2008;;;Polystichum setiferum;FAG+LAU+POP
 vascular plants;Polygalaceae;poly cham;Polygala chamaebuxus;6;5;4;3;x;2;Karrer2024;eiv.r is b (bimodal) in source;sensu Fischer et al. 2008;;Buchs-Kreuzblume;Polygala chamaebuxus;ERI
@@ -2836,6 +2858,7 @@ vascular plants;Polygalaceae;poly como;Polygala comosa;8;6;6;3;8;3;Karrer2024;as
 vascular plants;Asparagaceae;poly lati;Polygonatum latifolium;4;7;5;5;8;5;Karrer2024;;sensu Fischer et al. 2008;;Breitblättrige Weißwurz;Polygonatum latifolium;FAG
 vascular plants;Dryopteridaceae;poly lonc;Polystichum lonchitis;5;3;x;5;8;4;Karrer2024;;sensu Fischer et al. 2008;;Lanzen-Schildfarn;Polystichum lonchitis;THL
 vascular plants;Polygalaceae;poly majo;Polygala major;8;7;7;3;8;3;Karrer2024;;sensu Fischer et al. 2008;;Große Kreuzblume;Polygala major;DRY+FES
+vascular plants;Polygalaceae;poly serp;Polygala serpyllifolia;8;4;2;6;2;2;Karrer2024;;;;;Polygala serpyllifolia;NAR
 vascular plants;Amaranthaceae;poly maju;Polycnemum majus;9;8;6;3;8;4;Karrer2024;;sensu Fischer et al. 2008;;Großes Knorpelkraut;Polycnemum majus;DIG
 vascular plants;Poaceae;poly mons;Polypogon monspeliensis;8;8;3;8;7;6;Karrer2024;;sensu Fischer et al. 2008;;Gewöhnliches Bürstengras;Polypogon monspeliensis;BID+CRY
 vascular plants;Asparagaceae;poly mult;Polygonatum multiflorum;3;6;x;5;6;5;Karrer2024;;sensu Fischer et al. 2008;;Wald-Weißwurz;Polygonatum multiflorum;FAG+GER
@@ -2910,6 +2933,7 @@ vascular plants;Rosaceae;pote incl;Potentilla inclinata;9;7;6;3;6;2;Karrer2024;;
 vascular plants;Rosaceae;pote indi;Potentilla indica;6;6;3;5;7;7;Karrer2024;;sensu Fischer et al. 2008;;Scheinerdbeere;;
 vascular plants;Rosaceae;pote inte;Potentilla intermedia;8;6;5;3;7;4;Karrer2024;;sensu Fischer et al. 2008;;Mittleres Fingerkraut;;
 vascular plants;Rosaceae;pote micr;Potentilla micrantha;5;6;5;4;8;4;Karrer2024;;sensu Fischer et al. 2008;;Kleinblütiges Fingerkraut;Potentilla micrantha;GER+PUB
+vascular plants;Rosaceae;pote negl;Potentilla neglecta;8;6;5;3;6;2;Karrer2024;;;;;;
 vascular plants;Rosaceae;pote neum;Potentilla neumanniana;8;6;5;2;6;2;Karrer2024;as Potentilla verna;sensu Fischer et al. 2008;;Eigentliches Frühlings-Fingerkraut;;
 vascular plants;Rosaceae;pote nive;Potentilla nivea;9;1;6;3;6;2;Karrer2024;;sensu Fischer et al. 2008;;;Potentilla nivea;KOB+SES
 vascular plants;Rosaceae;pote niti;Potentilla nitida;9;2;4;3;9;2;Karrer2024;;sensu Fischer et al. 2008;;;Potentilla nitida;ASP
@@ -2970,6 +2994,7 @@ vascular plants;Rosaceae;prun pers;Prunus persica;7;7;4;3;6;5;Karrer2024;;sensu 
 vascular plants;Rosaceae;prun sero;Prunus serotina;6;7;x;5;4;4;Karrer2024;;sensu Fischer et al. 2008;;Herbst-Traubenkirsche;Prunus serotina;QUE
 vascular plants;Rosaceae;prun spec ies;Prunus sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;kirsche;;
 vascular plants;Rosaceae;prun spin;Prunus spinosa;7;6;x;4;6;x;Karrer2024;;sensu Fischer et al. 2008;;Schlehdorn;Prunus spinosa;RHA
+vascular plants;Rosaceae;prun spin aggr;Prunus spinosa agg.;7;6;x;4;6;x;Karrer2024;as Prunus spinosa;;;;Prunus spinosa;RHA
 vascular plants;Lamiaceae;prun vulg;Prunella vulgaris;7;x;x;6;6;x;Karrer2024;;sensu Fischer et al. 2008;;Kleine Brunelle;Prunella vulgaris;MOL
 vascular plants;Plantaginaceae;pseu barr barr;Pseudolysimachion barrelieri ssp. barrelieri;7;8;6;2;7;2;Karrer2024;as Veronica barrelieri;(Roem. & Schult.) Holub;;;Veronica barrelieri subsp. barrelieri;GER
 vascular plants;Plantaginaceae;pseu barr nite;Pseudolysimachion barrelieri ssp. nitens;7;8;6;2;7;2;Karrer2024;as Veronica barrelieri;(Host) M. A.Fischer;;;Veronica barrelieri subsp. nitens;GER
@@ -2981,6 +3006,8 @@ vascular plants;Pinaceae;pseu menz;Pseudotsuga menziesii;7;6;x;5;3;3;Karrer2024;
 vascular plants;Brassicaceae;pseu turr;Pseudoturritis turrita;6;6;5;3;8;4;Karrer2024;;sensu Fischer et al. 2008;;Bogenkresse;Pseudoturritis turrita;GER+PUB
 vascular plants;Dennstaedtiaceae;pter aqui;Pteridium aquilinum;6;x;x;5;3;3;Karrer2024;;sensu Fischer et al. 2008;;Adlerfarn;Pteridium aquilinum subsp. aquilinum;CYT+LON+NAR+QUE
 vascular plants;Poaceae;pucc dist;Puccinellia distans s.str.;9;6;x;6;7;6;Karrer2024;;sensu Fischer et al. 2008;;Ruderal-Salzschwaden;Puccinellia distans subsp. distans;CRY+FEP
+vascular plants;Poaceae;pucc limo;Puccinellia limosa;9;7;7;7;7;5;Karrer2024;;;;;;
+vascular plants;Poaceae;pucc peis;Puccinellia peisonis;9;7;6;7;7;4;Karrer2024;;;;;Puccinellia peisonis;FEP
 vascular plants;Compositae;puli dyse dyse;Pulicaria dysenterica ssp. dysenterica;8;6;x;7;7;6;Karrer2024;;sensu Fischer et al. 2008;;Großes Flohkraut;Pulicaria dysenterica;EPI+MOL+PHR
 vascular plants;Compositae;puli vulg;Pulicaria vulgaris;9;7;x;8;6;7;Karrer2024;;sensu Fischer et al. 2008;;Kleines Flohkraut;Pulicaria vulgaris;BID+ISO
 vascular plants;Boraginaceae;pulm angu;Pulmonaria angustifolia;6;7;6;4;6;3;Karrer2024;;sensu Fischer et al. 2008;;Schmalblättriges Lungenkraut;Pulmonaria angustifolia;GER+PUB
@@ -3112,9 +3139,11 @@ vascular plants;Cyperaceae;rhyn alba;Rhynchospora alba;8;5;x;9;3;2;Karrer2024;;s
 vascular plants;Cyperaceae;rhyn fusc;Rhynchospora fusca;8;5;4;9;2;2;Karrer2024;;sensu Fischer et al. 2008;;Braune Schnabelbinse;Rhynchospora fusca;SCH
 vascular plants;Cyperaceae;rhyn spec ies;Rhynchospora sp.;-;-;-;-;-;-;;;;;Schnabelbinse;;
 vascular plants;Grossulariaceae;ribe alpi;Ribes alpinum;5;4;5;5;8;6;Karrer2024;;sensu Fischer et al. 2008;;Alpen-Ribisel;Ribes alpinum;FAG+MUL+RHA
+vascular plants;Grossulariaceae;ribe aure;Ribes aureum;7;7;5;5;7;6;Karrer2024;;;;;Ribes aureum;RHA
 vascular plants;Grossulariaceae;ribe nigr;Ribes nigrum;4;6;6;8;6;5;Karrer2024;;sensu Fischer et al. 2008;;Schwarze Ribisel;Ribes nigrum;ALN
 vascular plants;Grossulariaceae;ribe petr;Ribes petraeum;5;4;x;5;6;6;Karrer2024;;sensu Fischer et al. 2008;;Felsen-Ribisel;Ribes petraeum;ASA+MUG+MUL+VIR
 vascular plants;Grossulariaceae;ribe rubr;Ribes rubrum;4;6;4;6;6;6;Karrer2024;;sensu Fischer et al. 2008;;Rote Ribisel;Ribes rubrum;POP
+vascular plants;Grossulariaceae;ribe sang;Ribes sanguineum;5;7;3;6;6;5;Karrer2024;;;;;Ribes sanguineum;RHA
 vascular plants;Grossulariaceae;ribe spec ies;Ribes sp.;n.a.;n.a.;n.a.;n.a.;n.a.;n.a.;;;L.;;;;
 vascular plants;Grossulariaceae;ribe spic;Ribes spicatum;4;6;6;6;6;7;Karrer2024;;sensu Fischer et al. 2008;;Ähren-Ribisel;Ribes spicatum;MUL+POP
 vascular plants;Grossulariaceae;ribe uvac gros;Ribes uva-crispa ssp. grossularia;4;5;4;4;6;6;Karrer2024;as Ribes uva-crispa;sensu Fischer et al. 2008;;Drüsenborstige Stachelbeere;Ribes uva-crispa;POP+RHA
@@ -3208,6 +3237,7 @@ vascular plants;Rosaceae;rubu hebe;Rubus hebecaulis;-;-;-;-;-;-;;;sensu Fischer 
 vascular plants;Rosaceae;rubu helv;Rubus helveticus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Laubköpfige Brombeere;;
 vascular plants;Rosaceae;rubu herc;Rubus hercynicus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Harz-Brombeere;;
 vascular plants;Rosaceae;rubu hirt;Rubus hirtus s.str.;6;4;5;6;5;5;Karrer2024;as Rubus hirtus s. lat.;sensu Fischer et al. 2008;;Haar-Brombeere (ieS);Rubus hirtus;RHA
+vascular plants;Rosaceae;rubu hirt slat;Rubus hirtus s.lat.;6;4;5;6;5;5;Karrer2024;as Rubus hirtus s. lat.;sensu Ehrendorfer 1973;;Haar-Brombeere (ieS);Rubus hirtus;RHA
 vascular plants;Rosaceae;rubu humi;Rubus humifusus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Liegende Brombeere;;
 vascular plants;Rosaceae;rubu idae;Rubus idaeus;7;4;5;6;5;6;Karrer2024;;sensu Fischer et al. 2008;;Himbeere;Rubus idaeus;LON+ROB
 vascular plants;Rosaceae;rubu indu;Rubus indusiatus;-;-;-;-;-;-;;;sensu Fischer et al. 2008;;Chiemgauer Brombeere;;
@@ -3460,6 +3490,7 @@ vascular plants;Asparagaceae;scil sard;Scilla sardensis;5;7;5;3;7;5;Karrer2024;;
 vascular plants;Asparagaceae;scil sieh;Scilla siehei;5;7;5;5;7;5;Karrer2024;;sensu Fischer et al. 2008;;Siehe-Schneestolz;;
 vascular plants;Asparagaceae;scil spec ies;Scilla sp.;-;-;-;-;-;-;;;;;Blaustern;;
 vascular plants;Asparagaceae;scil tmol;Scilla tmoli;5;7;5;5;7;5;Karrer2024;;sensu Fischer et al. 2008;;Tmolus-Schneestolz;;
+vascular plants;Asparagaceae;scil vind;Scilla vindobonensis;5;6;6;6;8;6;Karrer2024;;sensu Fischer et al. 2008;;;Scilla vindobonensis;POP
 vascular plants;Cyperaceae;scir holo;Scirpoides holoschoenus;8;7;x;8;7;6;Karrer2024;;sensu Fischer et al. 2008;;Kugelbinse;Scirpoides holoschoenus;JUN+MOL
 vascular plants;Cyperaceae;scir radi;Scirpus radicans;7;6;7;9;7;6;Karrer2024;;sensu Fischer et al. 2008;;Wurzelnde Waldbinse;Scirpus radicans;PHR
 vascular plants;Cyperaceae;scir sylv;Scirpus sylvaticus;6;5;x;8;x;5;Karrer2024;;sensu Fischer et al. 2008;;Gewöhnliche Waldbinse;Scirpus sylvaticus;MOL
@@ -3514,6 +3545,7 @@ vascular plants;Crassulaceae;sedu vill;Sedum villosum;9;5;6;9;3;1;Karrer2024;;se
 vascular plants;Selaginellaceae;sela helv;Selaginella helvetica;6;x;5;5;8;2;Karrer2024;;sensu Fischer et al. 2008;;Schweizer Moosfarn;Selaginella helvetica;TRI
 vascular plants;Selaginellaceae;sela sela;Selaginella selaginoides;8;2;x;6;7;3;Karrer2024;;sensu Fischer et al. 2008;;Alpen-Moosfarn;Selaginella selaginoides;SES
 vascular plants;Apiaceae;seli carv;Selinum carvifolia;7;5;5;7;6;4;Karrer2024;;sensu Fischer et al. 2008;;Kümmelsilge;Selinum carvifolia;ALN+MOL
+vascular plants;Apiaceae;seli dubi;Selinum dubium;7;7;7;7;6;5;Karrer2024;;;Cnidium dubium;;Selinum dubium;MOL
 vascular plants;Crassulaceae;semp arac;Sempervivum arachnoideum;9;x;4;1;x;1;Karrer2024;;sensu Fischer et al. 2008;;Spinnweben-Hauswurz;Sempervivum arachnoideum subsp. arachnoideum;SED
 vascular plants;Crassulaceae;semp mont;Sempervivum montanum;9;2;4;3;2;1;Karrer2024;;sensu Fischer et al. 2008;;;Sempervivum montanum subsp. montanum;SED
 vascular plants;Crassulaceae;semp stir;Sempervivum stiriacum;9;2;4;3;2;1;Karrer2024;as Sempervivum montanum;sensu Fischer et al. 2008;;Steirische Berg-Hauswurz;Sempervivum montanum subsp. stiriacum;SED
@@ -3591,6 +3623,7 @@ vascular plants;Caryophyllaceae;sile haye;Silene hayekiana;-;-;-;-;-;-;;;sensu F
 vascular plants;Caryophyllaceae;sile lati alba;Silene latifolia ssp. alba;8;6;x;4;7;7;Karrer2024;;sensu Fischer et al. 2008;;Weißes Leimkraut;Silene latifolia subsp. alba;ART+GER
 vascular plants;Caryophyllaceae;sile lini;Silene linicola;8;7;4;4;6;5;Karrer2024;;sensu Fischer et al. 2008;;Flachs-Leimkraut;Silene linicola;PAR
 vascular plants;Caryophyllaceae;sile nemo;Silene nemoralis;7;6;6;3;8;3;Karrer2024;;Waldst. & Kit.;;;Silene nemoralis;GER
+vascular plants;Caryophyllaceae;sile mult;Silene multiflora;8;8;6;4;8;3;Karrer2024;;;;;Silene multiflora;FEP+MOL
 vascular plants;Caryophyllaceae;sile noct;Silene noctiflora;7;6;5;4;8;6;Karrer2024;;sensu Fischer et al. 2008;;Nacht-Leimkraut;Silene noctiflora;CHE
 vascular plants;Caryophyllaceae;sile nuta slat;Silene nutans s.lat.;6;x;x;3;x;3;Karrer2024;as Silene nutans;sensu Fischer et al. 2008;;;;
 vascular plants;Caryophyllaceae;sile nuta nuta;Silene nutans ssp. nutans;6;x;x;3;x;3;Karrer2024;;sensu Fischer et al. 2008;;Nickendes Leimkraut;Silene nutans subsp. nutans;BRA+GER
@@ -3725,6 +3758,7 @@ vascular plants;Poaceae;stip penn;Stipa pennata s.str.;8;7;7;2;7;2;Karrer2024;;s
 vascular plants;Poaceae;stip pulc pulc;Stipa pulcherrima ssp. pulcherima;9;7;7;2;8;2;Karrer2024;as Stipa pulcherrima;sensu Fischer et al. 2008;;;Stipa pulcherrima subsp. pulcherrima;FES
 vascular plants;Hydrocharitaceae;stra aloi;Stratiotes aloides;7;7;6;11;8;6;Karrer2024;;sensu Fischer et al. 2008;;Krebsschere;Stratiodes aloides;LEM
 vascular plants;Asparagaceae;stre ampl;Streptopus amplexifolius;5;3;x;6;6;6;Karrer2024;;sensu Fischer et al. 2008;;Europäischer Knotenfuß;Streptopus amplexifolius;MUL+VIR
+vascular plants;Amaranthaceae;suae pann;Suaeda pannonica;9;8;8;8;8;7;Karrer2024;;;;;Suaeda pannonica;FEP+THE
 vascular plants;Caprifoliaceae;succ infl;Succisella inflexa;8;7;6;8;6;3;Karrer2024;;sensu Fischer et al. 2008;;Kahler Sumpfabbiss;Succisella inflexa;MOL
 vascular plants;Caprifoliaceae;succ prat;Succisa pratensis;7;5;x;7;x;3;Karrer2024;;sensu Fischer et al. 2008;;Teufelsabbiss;Succisa pratensis;ALN+BRA+NAR+SCH
 vascular plants;Gentianaceae;swer pere;Swertia perennis;8;4;5;9;6;3;Karrer2024;;sensu Fischer et al. 2008;;Sumpf-Tarant;Swertia perennis;MUL+SCH
@@ -3910,6 +3944,7 @@ vascular plants;Juncaginaceae;trig palu;Triglochin palustre;8;5;x;9;7;2;Karrer20
 vascular plants;Leguminosae;trig proc;Trigonella procumbens;8;8;6;4;7;4;Karrer2024;;sensu Fischer et al. 2008;;Wilder Schabzigerklee;;
 vascular plants;Apiaceae;trin glau;Trinia glauca;9;8;5;2;8;2;Karrer2024;as Trinia glauca subsp. glauca;sensu Fischer et al. 2008;;Kleiner Faserschirm;Trinia glauca subsp. glauca;FES
 vascular plants;Compositae;trip inod;Tripleurospermum inodorum;8;6;x;5;6;7;Karrer2024;;sensu Fischer et al. 2008;;Geruchlose Ruderalkamille;Tripleurospermum inodorum;PAR+SIS
+vascular plants;Compositae;trip pann;Tripolium pannonicum;8;7;8;6;7;4;Karrer2024;as Tripolium pannonicum subsp. pannonicum;;Aster tripolium;;;
 vascular plants;Poaceae;tris alpe;Trisetum alpestre;8;3;6;3;8;3;Karrer2024;as Trisetaria alpestris;sensu Fischer et al. 2008;;Alpen-Goldhafer;Trisetum alpestre;ASP+SES
 vascular plants;Poaceae;tris arge;Trisetum argenteum;9;3;4;4;9;2;Karrer2024;as Trisetaria argentea;sensu Fischer et al. 2008;;;Trisetum argenteum;THL
 vascular plants;Poaceae;tris dist;Trisetum distichophyllum s.str.;9;2;5;5;9;3;Karrer2024;as Trisetaria distichophylla;sensu Fischer et al. 2008;;Fächer-Goldhafer;Trisetum distichophyllum;THL
@@ -4178,6 +4213,7 @@ lichen;Caliciaceae;buel gris;Buellia griseovirens;-;-;-;-;-;-;;;(Turner & Borrer
 lichen;Caliciaceae;buel scha;Buellia schaereri;-;-;-;-;-;-;;;De Not.;;;;
 lichen;Caliciaceae;buel spec ies;Buellia sp.;-;-;-;-;-;-;;;De Not.;;;;
 lichen;Candelariaceae;cand effl;Candelariella efflorescens auct.;-;-;-;-;-;-;;;non R.C. Harris & W.r. Buck;;;;
+lichen;Candelariaceae;cand medi;Candelariella medians;-;-;-;-;-;-;;;;;;;
 lichen;Candelariaceae;cand refl;Candelariella reflexa;-;-;-;-;-;-;;;(Nyl.) Lettau;;;;
 lichen;Candelariaceae;cand xant;Candelariella xanthostigma;-;-;-;-;-;-;;;(Ach.) Lettau;;;;
 lichen;Caliciaceae;cali deni;Calicium denigratum;-;-;-;-;-;-;;;(Vainio) Tibell;;;;

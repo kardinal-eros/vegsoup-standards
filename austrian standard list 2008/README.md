@@ -8,11 +8,11 @@ A work-in-progress list of vascular plants, bryophytes, and lichens for Austria 
 
 | `level` | taxa | with indicator values | with EuroVegChecklist class |
 | --- | --- | --- | --- |
-| `vascular plants` | 4149 | 3617 | 3141 |
+| `vascular plants` | 4184 | 3652 | 3164 |
 | `bryophytes` | 1247 | 22 | 163 |
-| `lichen` | 332 | – | 42 |
+| `lichen` | 333 | – | 42 |
 | others (algae, fungi, morphospecies such as *acrocarp mosses*, and `null null` for *no organism present*) | 15 | – | – |
-| **total** | **5743** | **3639** | **3346** |
+| **total** | **5779** | **3674** | **3369** |
 
 (as of December 2026)
 
